@@ -1,0 +1,77 @@
+\section{Long visits, attraction and switching}\label{sec:attraction}
+In this section and the next the parameters and the cell are fixed. Constants may depend on them, but not on the solution or its phases. Time is slow time until Section~\ref{sec:averages}.
+
+\subsection{Passage near a circle of rolls}
+Near $\mathcal C_i$ let $l=\abs{z_{i-1}}$, $v=\abs{z_{i+1}}$ and $y=\abs{z_i}-\varrho_i$. The letter $l$ stands for the previous, disappearing roll and $v$ for the next one. In a neighbourhood of $\mathcal C_i$
+\begin{equation}\label{local}
+\begin{aligned}
+ (\log l)^{\textstyle\cdot}&=-s_i+O(\abs y+l+v),\qquad (\log v)^{\textstyle\cdot}=e_i+O(\abs y+l+v),\\
+ \abs y^{\textstyle\cdot}&\le-a\abs y+C(l^2+v^2),\qquad a>0 ,
+\end{aligned}
+\end{equation}
+where the first two hold for $l>0$, $v>0$, and the third for the upper derivative if $y=0$. To see this, write the component $i-1$ of the vector field as the integral of its derivative in $z_{i-1}$ along the segment from $0$ to $z_{i-1}$. At $\mathcal C_i$ this derivative is multiplication by $-s_i$, for all phases, and it is Lipschitz continuous. The same argument gives the second formula. For the third, the radial part of the component $i$ is even in $z_{i-1}$ and in $z_{i+1}$ separately, by \eqref{flip}. So it has no terms of first order in these variables, and on the axis its derivative at $\varrho_i$ is negative.
+
+Consider the box $N_i=\{\abs y\le h_0,\ l\le\delta_0,\ v\le\delta_0\}$. We choose $h_0$ and then $\delta_0$ so small that in all three boxes
+\[
+ -2s_i\le(\log l)^{\textstyle\cdot}\le-\tfrac12s_i,\qquad \tfrac12e_i\le(\log v)^{\textstyle\cdot}\le2e_i,\qquad
+ \abs y^{\textstyle\cdot}<0\ \text{ if } \abs y=h_0 .
+\]
+A solution in $N_i$ can then leave only through $v=\delta_0$.
+
+\begin{lemma}\label{lem:passage}
+A solution that starts in $N_i$ with $0<v(0)<\delta_0$ leaves $N_i$ after a finite time $T$, with $v(T)=\delta_0$, and
+\begin{equation}\label{passage}
+ \int_0^T(\abs y+l+v)\dd t\le C,\qquad e_iT=\log\frac{\delta_0}{v(0)}+O(1),\qquad l(T)=l(0)\,\ee^{-s_iT+O(1)} .
+\end{equation}
+\end{lemma}
+\begin{proof}
+$v$ grows at least like $\ee^{e_it/2}$, so $T$ is finite. We have $l(t)\le\delta_0\ee^{-s_it/2}$ and $v(t)\le\delta_0\ee^{-e_i(T-t)/2}$, so the integrals of $l,v,l^2,v^2$ are bounded. Integration of the third line of \eqref{local} gives $a\int\abs y\le h_0+C\int(l^2+v^2)$. The other two statements follow by integrating the first line.
+\end{proof}
+The bounds hold for arbitrarily long visits, and nothing is assumed about the phases of the small amplitudes.
+
+\subsection{From one circle to the next}
+Let $j=i+1$ and consider the connections from $\mathcal C_i$ to $\mathcal C_j$. All of them have the same radii $r_i(t)$, $r_j(t)$. Near the start of a connection \eqref{local} holds with $l=0$, and $\abs{y(t)}\le C\int_{-\infty}^t\ee^{-a(t-r)}v(r)^2\dd r\le C'v(t)^2$. So, if $\delta_0$ is small compared with $h_0$, the connection leaves $N_i$ at $v=\delta_0$ with $\abs y<h_0/2$. Let $\mathcal O_i$ be the compact set of these points, for all phases. For the circle $\mathcal C_j$ the amplitude $z_i$ has the role of $l$ and $z_{i-1}=z_{j+1}$ that of $v$. Along a connection $r_i\to0$ and $r_j\to\varrho_j$. After decreasing $\delta_0$, with $h_0$ fixed, the connection takes the value $r_i=\delta_0$ exactly once, in its final part where $r_i$ decreases, and at that moment $\abs{r_j-\varrho_j}<h_0/2$. It then stays in $N_j$. So the flight from $\mathcal O_i$ to the entry face $\{l=\delta_0\}$ of $N_j$ takes a fixed time.
+
+\begin{lemma}\label{lem:exit}
+For every $\nu>0$ there is $s>0$ such that each solution starting in $N_i$ with $0<v(0)<s$ leaves $N_i$ at a distance less than $\nu$ from $\mathcal O_i$.
+\end{lemma}
+\begin{proof}
+Otherwise there are solutions with $v_n(0)\to0$ which leave at distance at least $\nu$. By \eqref{passage} their exit times $T_n$ tend to infinity. Shift time so that the exit is at $t=0$. A subsequence converges, uniformly on compact time intervals, to a solution in $N_i$ for $t\le0$, with $v(0)=\delta_0$. The estimates in the proof of Lemma~\ref{lem:passage} give $l=0$ and $v(t)\le\delta_0\ee^{e_it/2}$. From \eqref{local}, $\abs{y(t)}\le\ee^{-a(t-t')}h_0+C\int_{t'}^t\ee^{-a(t-r)}v(r)^2\dd r$ for $t'<t$. Let $t'\to-\infty$; so $y(t)\to0$ as $t\to-\infty$. The phases are constant because $z_{i-1}=0$. Thus the limit is a solution with $z_i,z_{i+1}\ne0$ that converges to a point of $\mathcal C_i$ as $t\to-\infty$. By Proposition~\ref{prop:connect} it is a connection, and it leaves $N_i$ in $\mathcal O_i$. This is a contradiction.
+\end{proof}
+
+\begin{lemma}[One step]\label{lem:step}
+There are $s_0,K>0$ with the following property. A solution starting in $N_i$ with $0<v(0)\le s_0$ leaves $N_i$ and reaches the entry face of $N_{i+1}$ after a flight of duration at most $K$, with $\abs y<h_0$ there. Its new value $v'$ of the variable $v$ satisfies
+\begin{equation}\label{step}
+ K^{-1}l(T)\le v'\le K\,l(T),\qquad\text{and}\qquad v'\le K\,v(0)^{1.1}\le\tfrac12v(0).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The connections cross the entry face of $N_{i+1}$ transversally with $\abs y<h_0/2$. By continuous dependence and compactness, all solutions starting near $\mathcal O_i$ reach this face in bounded time with $\abs y<h_0$. By Lemma~\ref{lem:exit} this applies if $v(0)$ is small. During the flight the amplitude $\abs{z_{i-1}}$ changes by a bounded factor, since its logarithmic derivative is bounded, or it is zero throughout. This is the first part of \eqref{step}. By \eqref{passage} and $s_i>1.1e_i$ (Lemma~\ref{lem:rolls}), $l(T)\le C\ee^{-s_iT}\le C\,(v(0)/\delta_0)^{s_i/e_i}\le C'v(0)^{1.1}$. The last inequality in \eqref{step} holds for small $s_0$.
+\end{proof}
+
+\subsection{Attraction and switching on the graph}
+\begin{proposition}\label{prop:attract}
+The set $\cyc_0$ is asymptotically stable for the reduced equation \eqref{main}. Every solution that starts near $\cyc_0$ with $z_1z_2z_3\ne0$ visits $N_1,N_2,N_3$ in cyclic order for ever. If $T_n$ is the duration of its $n$-th visit, to $N_i$ say, then $T_n\to\infty$ and $T_{n+1}/T_n\to p_i=s_i/e_{i+1}$.
+\end{proposition}
+\begin{proof}
+\emph{Stability.} Let $W$ be a neighbourhood of $\cyc_0$. Choose the boxes inside $W$. By continuous dependence there is $\nu>0$ such that solutions starting within $\nu$ of $\mathcal O_i$ stay in $W$ during their flight. Take $s\le s_0$ as in Lemma~\ref{lem:exit} and consider $\mathsf Q_i=\{\abs y<h_0,\ l<\delta_0,\ v<s\}$, a neighbourhood of $\mathcal C_i$. We claim that solutions starting in $\mathsf Q_i$ stay in $W$ for ever. If $v(0)=0$, then $v=0$ and the solution stays in $N_i$ and converges to $\mathcal C_i$ by \eqref{local}. If $v(0)>0$, it leaves $N_i$ near $\mathcal O_i$, stays in $W$ during the flight, and enters $N_{i+1}$ with the new value $v'\le v(0)/2$. If $l(0)=0$, then $v'=0$ and the solution converges to $\mathcal C_{i+1}$. Otherwise the argument is repeated, with ever smaller values of $v$.
+
+Every point of $\cyc_0$ reaches one of the sets $\mathsf Q_1,\mathsf Q_2,\mathsf Q_3$ in finite time. Points of a circle lie in one of them. A point of a connection to $\mathcal C_j$ lies in $\mathsf Q_j$ if it is beyond the entry face, and otherwise reaches this set shortly after crossing the face, since $v=0$ there. By continuous dependence, each point of $\cyc_0$ has a neighbourhood whose solutions stay in $W$ until they are in some $\mathsf Q_i$. Finitely many of these neighbourhoods cover $\cyc_0$. Their union is a neighbourhood whose solutions stay in $W$ for ever.
+
+\emph{Attraction.} Let a solution start in that neighbourhood. Either it converges to a circle, or it makes infinitely many visits with the values $v_n$ at entry satisfying $v_{n+1}\le v_n/2$. In the second case let $z(t_k)$, $t_k\to\infty$, be a convergent sequence. We show that its limit is in $\cyc_0$. By Lemma~\ref{lem:exit} the exit points approach the sets $\mathcal O_i$, and by continuous dependence the flights and the next entry points approach the corresponding parts of $\cyc_0$. This settles the case in which infinitely many $t_k$ belong to flights, or to visits at a bounded time after entry or before exit. In the remaining case the times since entry and until exit are unbounded, and we may assume that they tend to infinity. Then $l\to0$ and $v\to0$ exponentially in these times, and the integrated third line of \eqref{local} gives $y\to0$. So the limit is on a circle.
+
+\emph{Durations.} Let $v_n$ be the value of $v$ at entry to the $n$-th visit, in $N_i$, and $l_n$ that of $l$ at its exit. By \eqref{passage}, with $l=\delta_0$ at entry, and by \eqref{step},
+\[
+ e_{i+1}T_{n+1}=-\log v_{n+1}+O(1)=-\log l_n+O(1)=s_iT_n+O(1).
+\]
+Since $v_n\to0$ we have $T_n\to\infty$, and the ratio converges to $p_i$. For $z_1z_2z_3\neq0$ no amplitude ever vanishes, so the second case occurs.
+\end{proof}
+
+\subsection{The full equations}
+\begin{proof}[Proof of Theorem~\ref{thm:cycle}\textnormal{(i)--(iii)}]
+Let $\cyc\subset\Vs$ be the image of $\cyc_0$ under $z\mapsto\mathsf Ha+\Gamma(a,\mu)$ with \eqref{scaling}. It is compact and lies in $\norm F_\Vs<\rho/4$, where the cut-off is inactive. A point of $\mathcal C_i$ is a stationary solution, invariant under the translations that leave $q_i\cdot y$ fixed, because these fix $a$ and the graph map commutes with them. The point is not the zero state, because $\Pi F=a\ne0$. Moreover its vertical velocity is not zero; the leading part is $a_iW_i$. For if a stationary field without mean motion has $w=0$, the energy identities give first $\theta=0$ and then $u=0$. So it is a roll.
+
+Let $\mathsf r$ be the map of Proposition~\ref{prop:graph}(iv) for \eqref{cutoff} with $\zeta=\mu/\rho$, in the variable $F=\rho Y$. It is continuous and equal to the identity on $\cyc$. If $F(0)$ is close to $\cyc$, then $\mathsf r(F(0))$ is close to $\cyc$, and so is the bracket in \eqref{tracking} to zero. The solution on the graph starting at $\mathsf r(F(0))$ stays near $\cyc$ and converges to it, by Proposition~\ref{prop:attract}. By \eqref{tracking} the same is true for $F(t)$. In particular $\norm{F(t)}_\Vs<\rho/2$, so $F$ solves the original equation \eqref{evolution} for all time. This proves (i).
+
+Let $\mathcal S$ be the set of points of the graph near $\cyc$ with $z_1z_2z_3\ne0$ from which Proposition~\ref{prop:attract} gives perpetual switching. It is open in the graph, and it meets every neighbourhood of $\cyc$. Let $\mathcal U$ be the intersection of $\mathsf r^{-1}(\mathcal S)$ with a small neighbourhood of $\cyc$ in $\Vs$. It is open, and it contains $\mathcal S$ near $\cyc$ since $\mathsf r$ is the identity on the graph. In a rectangle it contains states with arbitrary, sufficiently small additional modes. Solutions starting in $\mathcal U$ exist and are bounded for all time and approach solutions on the graph which start in $\mathcal S$ at an exponential rate. This proves (ii), and (iii) with the durations of Proposition~\ref{prop:attract}, multiplied by the constant factor between slow and physical time. The visits of $F(t)$ itself are defined by the crossings of $\Pi F(t)$ through the faces of the boxes. The difference between $\Pi F(t)$ and the companion solution on the graph tends to zero. Their time derivatives also approach one another, by $\Pi\Lo=0$, \eqref{tracking} and the local Lipschitz continuity of $\Pi[\mu\,\mathcal DF+\bil(F,F)]$. So the convergence near the compact sets of transversal crossings is in $C^1$. There are no additional crossings after a finite time, and the crossing times differ by quantities that tend to zero. The inequality $p_i>\frac32$ is in Lemma~\ref{lem:rolls}.
+\end{proof}

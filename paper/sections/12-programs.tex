@@ -1,0 +1,27 @@
+\section{The programs}\label{app:programs}
+The programs for Sections~\ref{sec:verification}, \ref{sec:heat} and \ref{sec:limit} accompany the paper (\href{https://doi.org/10.5281/zenodo.25748603}{doi:10.5281/zenodo.25748603}). They are also on GitHub, in the repository \href{https://github.com/ipitchford/rotating-convection-no-average-heat-flux}{ipitchford/rotating-convection-no-average-heat-flux}. They use Python 3.13 and \texttt{python-flint} 0.9.0, which provides the ball arithmetic of Arb \cite{Arb}. They need no input data. The bounds used in the proofs are tested with ball arithmetic or exact rational arithmetic. Floating-point numbers guide the choice of trial functions, pivots and starting values, and appear in the diagnostic output.
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+statement & first program & second program\\\midrule
+Table~\ref{tab:numbers} and \eqref{common}, rigid, $k_*=5$ & \texttt{strip.py} & \texttt{certify.py strip}\\
+the same at the minimum & \texttt{minimum.py} & \texttt{certify.py minimum}\\
+the same for stress-free plates, $b+c>2.8$ & \texttt{slip.py} & \texttt{certify.py slip}\\
+Proposition~\ref{prop:addthr} & \texttt{rectangle.py} & \texttt{rect.py all}\\
+last statement of Proposition~\ref{prop:numbers} & \texttt{strip.py}, \texttt{centre.py} & \texttt{certify.py example}\\
+Table~\ref{tab:examples}, rectangular cell & \texttt{centre.py} & \texttt{rect.py all}\\
+Table~\ref{tab:examples}, triangular cell & \texttt{centre.py} & \texttt{certify.py example}\\
+inequalities \eqref{tie} & \texttt{tie.py} & \texttt{rect.py all}\\
+elementary comparisons in the text & \texttt{constants.py} & in part\\
+\bottomrule
+\end{tabular}
+\end{center}
+The programs in the first column are in the directory \texttt{first}; \texttt{minimum.py} and \texttt{centre.py} use \texttt{shooting.py}. Those in the second column are in the directory \texttt{second}, with the common part \texttt{exact.py}. The command \texttt{run.py} runs everything and compares the output with the files supplied. A program stops with an error if an inequality is not proved.
+
+Both sets of programs are also applied to statements that are false, to data that have been changed on purpose, or to enclosures that are deliberately too coarse, $27$ cases in all, and every one has to be refused. A refusal means that the program did not prove the statement. In some cases, such as an interval of rotation rates that was made too wide on purpose, the reason is that the enclosure is not sharp enough, and not that the inequality is false. Examples are the claims $b<0.70$ at $\tau=100$ and $K_H>0.00040$, a reversed rotation, a left null vector without the reflection $S$, a missing cubic term, and a neutral value shifted by $10^{-6}$. For $\Pran=10$, $\tau=100$, $k_*=5$ the methods of Sections~\ref{sec:strip}, \ref{sec:minimum} and \ref{sec:second} have been compared directly. All three give
+\[
+ R_*=4728.08349358\ldots,\ \ b=0.73020166\ldots,\ \ c=2.08433200\ldots,\ \ K_H=0.00036726749\ldots
+\]
+Figure~\ref{fig} is drawn in ordinary floating-point arithmetic by \texttt{figure.py} and is not part of the proof.
+
+The text, the programs and their recorded output are released under the CC0 1.0 public domain dedication.

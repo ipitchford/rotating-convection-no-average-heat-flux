@@ -1,0 +1,87 @@
+{
+ "schemaVersion": "1.0",
+ "release": "rotating-convection-no-average-heat-flux",
+ "version": "0.1.0-candidate",
+ "doi": "10.5281/zenodo.25748603",
+ "conceptDoi": "10.5281/zenodo.25748602",
+ "authors": [
+  "Anonymous"
+ ],
+ "status": "unrefereed candidate; AI-assisted; computer-assisted proof (written mathematics and inequalities proved in interval arithmetic); not peer reviewed; not formally verified",
+ "setting": "Three-dimensional rotating Boussinesq equations in a layer between two plates at fixed temperatures, horizontally periodic. Units: layer depth and thermal diffusion time. tau = 2 Omega d^2/nu; Prandtl number Pr; Rayleigh number R = R_* + mu with R_* = R_c(5, tau), the neutral value at horizontal wavenumber 5. Threshold distances d_i = (R - R_c(|q_i|, tau))/mu for the three waves q_1 = q_A, q_2 = q_C, q_3 = q_B with q_A + q_B + q_C = 0. The phase space is a Hilbert space of all fields in the periodic cell; no symmetry is imposed.",
+ "claims": [
+  {
+   "id": "theorem-heat-rectangle",
+   "paperLocation": "Theorem A",
+   "statement": "Rigid plates. There is mu0 > 0 (one may take 10^-600) such that for all 95 <= tau <= 105, 5 <= Pr < infinity and 0 < mu <= mu0 the side lengths of rectangular cells with 0.95 < d_1 < 0.96 and 1.04 < d_2 = d_3 < 1.05 form a nonempty open set, and for each of them there is a nonempty open set of initial states whose solutions stay bounded and for which the set of limit points of the running average is one and the same compact interval [m_-, m_+] for the volume average 1 + <w theta>, the heat currents through both plates and the thermal dissipation. m_- > 1, m_+ - m_- > 6.3e-6 mu and (m_+ - m_-)/(m_+ - 1) > 0.0200.",
+   "evidence": "written proof, Sections 2 to 9 and Appendix A; inequalities in interval arithmetic, Section 3"
+  },
+  {
+   "id": "theorem-switching",
+   "paperLocation": "Theorem B",
+   "statement": "For the same tau, Pr, mu and rectangular or triangular cells with 0.95 <= d_i <= 1.05: three circles of rolls and connecting orbits between them form a compact set that is asymptotically stable in the phase space. An open set of solutions visits the circles in cyclic order for ever. The ratios of successive durations tend to p_i = s_i/e_{i+1} > 3/2. For a continuous observable that is invariant under horizontal translations the set of limit points of the running average is the union of three segments whose vertices are given by an explicit formula.",
+   "evidence": "written proof, Sections 6 to 9; inequalities in interval arithmetic"
+  },
+  {
+   "id": "theorem-heat-triangular",
+   "paperLocation": "Theorem C",
+   "statement": "The assertions of Theorem A hold for the open set of triangular cells with 0.95 < d_1 < 0.96, 0.995 < d_2 < 1.005, 1.04 < d_3 < 1.05, with the bounds 4e-6 mu and 0.0152.",
+   "evidence": "as for Theorem A"
+  },
+  {
+   "id": "equal-wavelengths",
+   "paperLocation": "Section 1.3, after Theorem B",
+   "statement": "If all three wavelengths agree, the three rolls carry the same heat and the average heat current converges, although the rolls still switch. The strict order Q_1 < Q_2 = Q_3 of the heat currents is claimed for the rectangles of Theorem A, not for every rectangle.",
+   "evidence": "written proof, Section 9"
+  },
+  {
+   "id": "theorem-further-cases",
+   "paperLocation": "Theorem D",
+   "statement": "The same holds (a) for vanishing inertia; (b) at a local minimum of the neutral curve for rigid plates and tau = 100; (c) for stress-free plates, for rectangles only when 95 <= tau < tau_x = 103.936129..., with a range of mu that shrinks as tau approaches tau_x; for finite Pr the set of rolls and connections in (c) is asymptotically stable in the space of fields without mean horizontal motion, and stable but not attracting for fields with such a motion; the statements on the heat current hold for an open set in the full space.",
+   "evidence": "written proof, Section 10; inequalities in interval arithmetic"
+  },
+  {
+   "id": "proposition-limit",
+   "paperLocation": "Proposition 1.1",
+   "statement": "For stress-free plates and the rectangles of Theorem A, with fixed tau_x < tau <= 105 and 0 <= 1/Pr <= 1/5, or tau = tau_x and 1/50 <= 1/Pr <= 1/5, the set of rolls and connections is not stable for sufficiently small mu.",
+   "evidence": "written proof, Section 10.2; inequalities in interval arithmetic"
+  },
+  {
+   "id": "example",
+   "paperLocation": "Table 2",
+   "statement": "For Pr = 10, tau = 100 and rigid plates, (m_+ - m_-)/(m_+ - 1) tends, as mu -> 0, to a number in (0.0604167, 0.0604168) for d = (0.955, 1.045, 1.045) and to a number in (0.05830, 0.05831) for d = (0.955, 1, 1.045).",
+   "evidence": "interval arithmetic, by both sets of programs"
+  }
+ ],
+ "illustrationsNotProofs": [
+  "Figure 1 of the paper and the picture on the web page: floating-point integration of the leading-order amplitude equations."
+ ],
+ "notClaimed": [
+  "A prediction for a laboratory layer, for the climate or for turbulent convection.",
+  "Anything for a layer with side walls, with noise, or with disturbances longer than the periodic cell; any of these may restore a well-defined average.",
+  "A result for one fixed cell and all small mu; the cell is tuned to mu, and more finely as mu decreases.",
+  "A realistic range of mu; 10^-600 only shows that the smallness can be made effective.",
+  "That a large part of the total heat is affected. Percentages refer to the part of the heat that the motion carries, which is small near the onset compared with conduction.",
+  "Anything about solutions that start far from the cycle.",
+  "That the switching of rolls, or the non-convergence of averages along such cycles in ordinary differential equations, is new.",
+  "That chaos is absent from the equations elsewhere. The mechanism described here does not need it.",
+  "Absolute priority. The paper says what it knows of no earlier proof of; the searches had a limited scope, and the thesis of Clune (1993) has not been read.",
+  "Formal verification."
+ ],
+ "dependencies": [
+  {
+   "name": "python-flint 0.9.0 (Arb/FLINT)",
+   "role": "ball arithmetic used by both sets of programs"
+  }
+ ],
+ "verification": {
+  "command": "python3 -B package/run.py NEW_DIRECTORY --workers 2",
+  "expectedFinalLine": "ALL PROGRAMS PASSED, 27 control cases refused, (time) s",
+  "expectedExitStatus": 0,
+  "approximateTime": "25 minutes with two processes, 35 minutes with one",
+  "shortCommand": "python3 -I -B short_check.py NEW_DIRECTORY",
+  "shortExpectedFinalLine": "SHORT CHECK PASSED: 15 of 16 programs; second/certify.py strip was not run",
+  "shortTime": "about two minutes",
+  "boundary": "The programs prove the inequalities for the vertical profiles and the elementary comparisons. No program checks the analysis."
+ }
+}

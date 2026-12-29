@@ -1,0 +1,145 @@
+\section{Introduction}
+\subsection{The question}
+Warm a layer of fluid from below, cool it from above, and let it rotate. How much heat passes through the layer on average? In practice one records the heat current for a long time and divides by the time. If one could measure for ever, one would expect the quotient to settle at a number.
+
+This paper describes an exact case in which it does not settle. The fluid moves in long parallel rolls. For a while the rolls have one direction, then they are replaced by rolls in a second direction, then in a third, and then again in the first. The order of replacement is fixed. Successive durations eventually grow; in the example of Figure~\ref{fig} their ratios tend to three values between $3.2$ and $6.4$, which recur cyclically. The arrangements do not all carry the same amount of heat. Each long visit gives the current rolls a substantial share of the entire observation time, in the limit at least one third at the end of the visit. So the average is pulled towards the heat current of the present rolls, and then towards that of the next ones. It never stops moving between two fixed values. This mechanism requires no chaotic motion.
+
+\emph{How large is the effect?} At rest the layer still conducts heat. The motion adds a \emph{convective} part, and all percentages here refer to that part. In the rectangles considered here two of the three roll patterns carry the same heat and the third carries less. To leading order the difference is $8$ to $10$ per cent of the convective current of a reference roll, the quantity $K_H\mu$ defined below. The interval over which the running average wanders is wider than $2$ per cent of the largest limiting convective current, and about $6$ per cent wide in the example.
+
+\emph{Where does it happen?} The regime is extremely close to the onset of motion, where the convective part is itself small compared with conduction. The horizontal cell is a periodic rectangle, and its side lengths are tuned to the excess over the threshold: the closer to onset, the finer the tuning. We do not treat side walls, noise, or disturbances longer than the cell, and any of these may restore a well-defined average. The result is therefore a statement about what the equations allow, and not a prediction for a laboratory tank.
+
+The statement matters because the long-time mean of the heat transport, the Nusselt number, is usually taken for granted. Careful authors have avoided the assumption. Doering and Constantin define the mean as a limit and fall back on an upper limit in case the limit does not exist \cite{DoeringConstantin}. Ding, Jin, Li and Wen use an upper limit, in order not to assume that the average exists \cite[(3)]{Ding}. For a layer with random forcing F\"oldes and Park take the lower limit of the \emph{expected} average, for a similar reason \cite[(1.14)]{FoldesPark}. Welter \cite[\S3.1]{Welter} studies rotating convection with stress-free plates and fields independent of one horizontal variable. He proves that these equations have a compact global attractor, and concludes from it that the Nusselt number, defined there by an infinite-time limit, is well defined. The present example shows that compactness alone does not give this conclusion for a general system. It does not decide the question for his equations, which are not covered here, and it does not affect the existence of the attractor.
+
+\begin{figure}[t]
+\centering\includegraphics[width=.82\textwidth]{figures/figure}
+\caption{Illustration from the leading-order amplitude equations (equation \eqref{main} without its error term) at Prandtl number $10$ and rotation coefficient $100$, with threshold distances $d=(0.955,1.045,1.045)$, as in a rectangular cell. At time $0$ the logarithms of the amplitudes of the rolls $A,C,B$ are $-0.1,-3,-8$. Above: the squared amplitudes of the three families of rolls. Below: the running average of the convective heat current, in units of $K_H\mu$ (see \eqref{KH}), with the integral starting at time $0$. The ratios of successive visits tend to $3.35$, $6.37$ and $3.26$ in turn. The dashed lines are the limiting extreme values $0.9786$ and $1.0415$; they are not bounds at finite times. The time axis is logarithmic and starts at $10$. The figure is not used in the proof.}\label{fig}
+\end{figure}
+
+\subsection{Equations and cells}
+Lengths are measured in units of the depth $d$ and time in units of the thermal diffusion time. Let $\In=1/\Pran$, let $\tau=2\Omega d^2/\nu$ and let $R$ be the Rayleigh number. Write the temperature as $T=1-z+\theta$, $0\le z\le1$. The velocity $u=(u_h,w)$ and $\theta$ satisfy
+\begin{equation}\label{eqs}
+\In(u_t+u\cdot\nabla u)+\tau e_z\times u=\Delta u-\nabla p+R\theta e_z,\qquad
+\theta_t+u\cdot\nabla\theta=\Delta\theta+w,\qquad \nabla\cdot u=0 .
+\end{equation}
+The plates are rigid and have fixed temperatures: $u=0$ and $\theta=0$ at $z=0,1$. The state $u=0$, $\theta=0$ is called \emph{conduction}. All fields, including the pressure, are periodic in the horizontal variable $y\in\R^2$.
+
+\paragraph{Rectangular cells.} Let the periods be $L_1$ and $L_2$. Put
+\begin{equation}\label{rectq}
+ q_A=\Big(\frac{4\pi}{L_1},0\Big),\qquad q_B=\Big(-\frac{2\pi}{L_1},\frac{2\pi}{L_2}\Big),\qquad q_C=\Big(-\frac{2\pi}{L_1},-\frac{2\pi}{L_2}\Big).
+\end{equation}
+These are wave vectors of the cell, $q_A+q_B+q_C=0$, and $\abs{q_B}=\abs{q_C}$. If $L_1/L_2=\sqrt3$ they form a regular triangle. A roll pattern with wave vector $q$ has wavelength $2\pi/\abs q$, so $L_1$ is two wavelengths of the rolls $A$, and $L_2$ is close to $2/\sqrt3$ wavelengths. The cell has many Fourier modes that are not sums of multiples of $q_A,q_B,q_C$, for example $(2\pi/L_1,0)$. They will be called \emph{additional modes}.
+
+\paragraph{Triangular cells.} More generally we consider periodicity with respect to a lattice whose reciprocal lattice is $\Z q_A+\Z q_B$, where $q_A,q_B$ is a positively oriented basis, and put $q_C=-q_A-q_B$. Here the three lengths may all be different, and there are no additional modes.
+
+In both cases the vectors will be close, up to a rotation, to the regular ones of length $k_*$,
+\begin{equation}\label{regular}
+ A=k_*(1,0),\qquad B=k_*(-\tfrac12,\tfrac{\sqrt3}2),\qquad C=-A-B .
+\end{equation}
+We use the indices $1,2,3$ for the three waves \emph{in the order $A,C,B$}, and read them cyclically. This is the order in which the rolls will be visited.
+
+\paragraph{Threshold distances.} For $k>0$ let $R_c(k)=R_c(k,\tau)$ be the smallest $R$ for which the linearised equations have a stationary solution with horizontal wavenumber $k$; see Section~\ref{sec:neutral}. Fix
+\[
+ k_*=5,\qquad R_*=R_c(k_*,\tau),\qquad R=R_*+\mu ,
+\]
+and define, for $\abs{q_i}$ near $k_*$,
+\begin{equation}\label{dist}
+ d_i=\frac{R-R_c(\abs{q_i},\tau)}{\mu},\qquad i=1,2,3 .
+\end{equation}
+In the regular cell with $\abs{q_i}=5$ all three are $1$. In a rectangular cell $d_2=d_3$. We shall use the rectangular cells with
+\begin{equation}\label{rectcells}
+ 0.95<d_1<0.96,\qquad 1.04<d_2=d_3<1.05 ,
+\end{equation}
+and the triangular cells with
+\begin{equation}\label{cells}
+ 0.95<d_1<0.96,\qquad 0.995<d_2<1.005,\qquad 1.04<d_3<1.05 .
+\end{equation}
+Since $R_c'(5)>90$, the wavelengths then differ by amounts proportional to $\mu$. The rectangle has sides close to $4\pi/5\approx2.51$ and $4\pi/(5\sqrt3)\approx1.45$ layer depths. The cell has to be chosen after $\mu$, and more finely as $\mu$ decreases. No fixed cell satisfies the conditions for all small $\mu$. Once $\mu$ and the cell are chosen they stay fixed, and time tends to infinity.
+
+\subsection{Results}
+Write $\ang\cdot$ for the mean over the layer and $\ang\cdot_h$ for the horizontal mean at a given height. The phase space is a Hilbert space $\Vs$ of divergence-free velocities and temperatures in the given cell which satisfy the boundary conditions, with one gradient and two further horizontal derivatives in $L^2$; see \eqref{norms}. All Fourier modes of the cell and all horizontal phases are allowed.
+
+\begin{theorem}[Heat current in a rectangle]\label{thm:heat}
+There is $\mu_0>0$ such that the following holds for all $95\le\tau\le105$, all $5\le\Pran<\infty$ and all $0<\mu\le\mu_0$. The pairs of side lengths $(L_1,L_2)$ with \eqref{rectcells} form a nonempty open set. For each of them there is a nonempty open set $\mathcal U\subset\Vs$ of initial states whose solutions exist and stay bounded for all time and have the following property. The set of limit points, as $t\to\infty$, of the running average $t^{-1}\int_0^tF(s)\dd s$ is one and the same compact interval $[m_-,m_+]$ for each of the four quantities
+\begin{equation}\label{four}
+ F=1+\ang{w\theta},\qquad F=-\ang{\partial_zT}_h\big|_{z=0},\qquad F=-\ang{\partial_zT}_h\big|_{z=1},\qquad F=\ang{\abs{\nabla T}^2}.
+\end{equation}
+The interval does not depend on the solution. It satisfies $m_->1$ and
+\begin{equation}\label{widths}
+ m_+-m_->6.3\cdot10^{-6}\mu,\qquad\qquad \frac{m_+-m_-}{m_+-1}>0.0200 .
+\end{equation}
+One may take $\mu_0=10^{-600}$.
+\end{theorem}
+
+The four quantities are the volume average of the vertical heat current, the heat currents through the two plates, both counted upwards, and the thermal dissipation. The number $1$ is the value for conduction, so the second bound in \eqref{widths} compares the width with the largest limiting convective part. The denominator is not the reference value $K_H\mu$. As a fraction of the \emph{total} heat transport the width tends to zero with $\mu$. The ordinary infinite-time Nusselt number does not exist along the solutions starting in $\mathcal U$. Instantaneous values, upper and lower limits, and averages with respect to an invariant probability measure keep their meaning. For $\Pran=10$, $\tau=100$ and $d=(0.955,1.045,1.045)$ the fraction in \eqref{widths} tends to a number between $0.0604167$ and $0.0604168$ as $\mu\to0$ (Section~\ref{sec:heat}).
+
+The explicit value of $\mu_0$ only shows that the smallness can be made effective. It is not a realistic estimate of the range in which the phenomenon occurs, and we have not tried to improve it.
+
+The mechanism is described by the next theorem, which covers both kinds of cells. A \emph{roll} is a stationary solution which depends on $z$ and on only one of the phases $q_i\cdot y$. Its translates form a circle.
+
+\begin{theorem}[Switching]\label{thm:cycle}
+Let $\tau,\Pran,\mu$ be as in Theorem~\ref{thm:heat}, and consider a rectangular or a triangular cell. Suppose only that $0.95\le d_i\le1.05$ for $i=1,2,3$; some or all of the $d_i$ may be equal.
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item There are circles $\mathcal C_1,\mathcal C_2,\mathcal C_3$ of rolls in the three directions, and connecting orbits from $\mathcal C_i$ to $\mathcal C_{i+1}$, whose union $\cyc$ is compact and asymptotically stable in $\Vs$.
+\item For an open set $\mathcal U\subset\Vs$ of initial states, which contains points in every neighbourhood of $\cyc$, the solution approaches $\cyc$ and visits the neighbourhoods of $\mathcal C_1,\mathcal C_2,\mathcal C_3$ in cyclic order for ever. A visit to $\mathcal C_i$ is the time between an inward crossing of the face $l=\delta_0$ and the next outward crossing of the face $v=\delta_0$ of the box $N_i$ of Section~\ref{sec:attraction}, for the projection of the solution to the three amplitudes. An initial partial visit is not counted.
+\item Let $e_i>0$ and $-s_i<0$ be the linear growth rates at $\mathcal C_i$ of the rolls $i+1$ and $i-1$, measured in the slow time \eqref{scaling} (in physical time both have the additional factor $\mu P/M$), and put $p_i=s_i/e_{i+1}$. Then $p_i>3/2$, and for solutions starting in $\mathcal U$ the ratio of the duration of a visit to $\mathcal C_{i+1}$ to that of the preceding visit to $\mathcal C_i$ tends to $p_i$.
+\item Let $F:\Vs\to\R^n$ be continuous and invariant under horizontal translations, with value $F_i$ on $\mathcal C_i$. For solutions starting in $\mathcal U$ the set of limit points of $t^{-1}\int_0^tF$ is $[V_3,V_1]\cup[V_1,V_2]\cup[V_2,V_3]$, a union of three segments, where
+\begin{equation}\label{vertices}
+ V_i=\frac{p_{i-2}p_{i-1}F_i+p_{i-2}F_{i-1}+F_{i-2}}{p_{i-2}p_{i-1}+p_{i-2}+1}.
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+For the heat current one inserts the values $F_i=Q_i$ of $1+\ang{w\theta}$ on the three rolls. In every rectangle $Q_2=Q_3$. In the rectangles of Theorem~\ref{thm:heat}, \eqref{rectcells} gives $Q_1<Q_2=Q_3$, so $m_-=V_1$ and $m_+=V_3$. If all three wavelengths agree, the three rolls are rotations of one another and carry the same heat. Then the average heat current converges in either type of cell, although the rolls still switch. What fails to converge there is the average energy in each direction (Remark~\ref{rem:triangle}). The different lengths of the waves are what makes the switching visible in the heat current.
+
+\begin{theorem}[Heat current in triangular cells]\label{thm:tri}
+In the situation of Theorem~\ref{thm:heat}, consider instead the triangular cells with \eqref{cells}. They form a nonempty open set of lattices, and all assertions of Theorem~\ref{thm:heat} hold for them, with \eqref{widths} replaced by
+\begin{equation}\label{triwidths}
+ m_+-m_->4\cdot10^{-6}\mu,\qquad\qquad \frac{m_+-m_-}{m_+-1}>0.0152 .
+\end{equation}
+\end{theorem}
+For $\Pran=10$, $\tau=100$ and $d=(0.955,1,1.045)$ the fraction in \eqref{triwidths} tends to a number between $0.05830$ and $0.05831$. The two numerical examples belong to rigid plates with $k_*=5$, and are not part of the statements for the cases that follow.
+
+\begin{theorem}[Further cases]\label{thm:variants}
+Theorems~\ref{thm:heat}, \ref{thm:cycle} and \ref{thm:tri}, including the bounds \eqref{widths}, \eqref{triwidths} and the value of $\mu_0$, hold with the following changes.
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item \emph{Vanishing inertia:} $\In=0$, the momentum equation being stationary. The state is the temperature alone.
+\item \emph{A minimum of the neutral curve:} rigid plates and $\tau=100$. The function $R_c(\cdot,100)$ has a local minimum at some $k_*\in(4.78484,4.78485)$, with $4712<R_*<4713$. Take $R=R_*+1.1\mu$, and define $d_i$ by \eqref{dist} with this $R$ and the divisor $\mu$. Each length may be chosen on either side of $k_*$; in a rectangle there are two lengths, $\abs{q_A}$ and $\abs{q_B}=\abs{q_C}$. The lengths then differ from $k_*$ by amounts of order $\sqrt\mu$.
+\item \emph{Stress-free plates:} $w=\partial_zu_h=0$ at $z=0,1$, with $k_*=5$. For triangular cells the ranges of $\tau,\Pran$ are the same. For rectangular cells $\tau$ is restricted to $95\le\tau<\tau_\times$, where $\tau_\times=103.936129\ldots$ is the rotation coefficient with $R_c(\tfrac{5\sqrt7}2,\tau_\times)=R_c(5,\tau_\times)$. There one may take $\mu_0=10^{-600}$ for $\tau\le103.5$, and in general $\mu_0=10^{-600}\eta^{20}$ with $\eta=\min\{1,\frac1{12}(R_c(\tfrac{5\sqrt7}2,\tau)-R_c(5,\tau))\}$. For $\In>0$ let $U\in\R^2$ be the volume mean of $u_h$. The space $\Vs$ is then the product of the space of fields with $U=0$ and of $\R^2$, with the norm \eqref{product}. The set $\cyc$ is asymptotically stable in the space $U=0$. In the product space it is stable, but it does not attract solutions with $U\ne0$. The open sets in the statements on switching and averages are open in the product space. For $U\ne0$ these statements concern the heat current, or the field from which the mean motion has been removed as in \eqref{frame}.
+\end{enumerate}
+\end{theorem}
+
+The restriction in (c) cannot be removed. For stress-free plates, for each fixed $\tau>\tau_\times$ and all sufficiently small $\mu$ depending on $\tau$, certain additional modes of the rectangle become unstable before the three rolls appear.
+
+\begin{proposition}[Limits of the rectangular case]\label{prop:limit}
+Consider stress-free plates, $k_*=5$ and rectangular cells with \eqref{rectcells}. Let either $\tau_\times<\tau\le105$ and $0\le\In\le\frac15$, or $\tau=\tau_\times$ and $\frac1{50}\le\In\le\frac15$. Then there is $\mu_1>0$, depending on $\tau$ and $\In$, such that for $0<\mu<\mu_1$ the set $\cyc$ of rolls and connections is not (Lyapunov) stable in the space of all fields with vanishing mean motion.
+\end{proposition}
+For $\tau=\tau_\times$ and $\In<\frac1{50}$ we make no statement.
+
+\subsection{What is not shown}\label{sec:not}
+\begin{itemize}[leftmargin=*]
+\item \emph{Large layers.} The horizontal domain is one periodic cell, about two wavelengths long. Stability is stability within that cell. A larger cell admits more Fourier modes, and they may destroy the pattern; Proposition~\ref{prop:limit} is an example of this kind. Nor do we show that the three waves are selected from a continuum of directions.
+\item \emph{Walls and noise.} The connections are protected by exact horizontal periodicity and by the equality of the two plates. In experiments the rolls appear in patches and the switching times stay bounded; see the discussion in \cite[\S10]{Krupa}. With bounded switching times the average may well converge.
+\item \emph{Fixed cells.} The distortion of the cell shrinks with $\mu$. In a fixed cell in which not all three thresholds agree, at least one of the three waves is damped just above the first of them.
+\item \emph{Arbitrary data.} Nothing is said about solutions that start far from the cycle.
+\item \emph{Turbulent convection,} where the Nusselt number is mostly used, is not touched.
+\end{itemize}
+The result is consistent with theorems in which averages do converge. For an integrable observable, the pointwise ergodic theorem gives convergence almost everywhere for an invariant probability measure. A point of a connecting orbit is not recurrent, so by Poincar\'e's recurrence theorem every invariant probability measure on $\cyc$ is carried by the three circles, and the switching solutions near $\cyc$ are not seen by it. For weak solutions of the three-dimensional Navier--Stokes equations, a different setting, convergence almost everywhere with respect to stationary statistical solutions is proved in \cite{FoiasRosaTemam}.
+
+\subsection{Earlier work and credit}\label{sec:credit}
+\emph{The switching.} That rolls in a rotating layer can be unstable to rolls in another direction is due to K\"uppers and Lortz \cite{KuppersLortz}. The cyclic replacement of three roll patterns, with a model of three amplitudes, is due to Busse and Heikes \cite{BusseHeikes}. Goldstein, Knobloch and Silber \cite{GKS} derived the amplitude equations on the hexagonal lattice, showed the connections between the rolls and computed coefficients for stress-free plates. For rigid plates the coefficients that give a stable cycle were computed in the thesis of Clune \cite{Clune}, according to Krupa's survey \cite[\S10]{Krupa}. \emph{We have not been able to consult the thesis, and credit it through the survey.} Of the related article \cite{CluneKnobloch} we have seen only the abstract. Chossat, Krupa, Melbourne and Scheel \cite{CKMS} start from the attracting cycle in the convection equations with stress-free plates in their study of dynamos. Robust cycles in the corresponding real system were treated by Guckenheimer and Holmes \cite{GuckenheimerHolmes}.
+
+\emph{The averages.} That time averages do not converge along orbits approaching such a cycle, and that their limit points form a polygon, is due to Gaunersdorfer \cite{Gaunersdorfer}, see also \cite[Lemma 1]{GaunersdorferHofbauer}, and was studied further by Takens \cite{Takens}. Labouriau and Rodrigues \cite{LabouriauRodrigues} prove this for open sets of initial data near networks in three-dimensional differential equations. For geometric Lorenz flows, a residual set of initial states has non-convergent averages \cite{KirikiLiSoma}. Krupa's survey contains both the statement on averages and the description of the cycle in rotating convection, though it does not combine them. For the regular hexagon the switching of the averages in the \emph{amplitude equations} is thus a corollary of known results.
+
+\emph{What is new.} We know of no earlier proof, for the Boussinesq equations or any other convection problem, that the long-time mean heat transport can fail to exist for an open set of initial states. The new elements are the unequal wavelengths, which make the switching rolls carry different heat while the connections stay protected, and the proof in the full equations, with all phases and all Fourier modes of a rectangle included and with explicit inequalities for rigid plates.
+
+\subsection{Outline of the proof}
+\emph{Neutral waves (Sections~\ref{sec:neutral}--\ref{sec:cells}).} The linear problem at one wavenumber and the cubic interaction coefficients reduce to ordinary differential equations in $z$. The strict inequalities needed for them are stated in Proposition~\ref{prop:numbers} and proved with interval arithmetic in Section~\ref{sec:verification}. The thresholds of the additional modes are bounded in Proposition~\ref{prop:addthr}, in the same way. The computer is used otherwise only for the examples of Table~\ref{tab:examples}, for the inequalities \eqref{tie} in the proof of Proposition~\ref{prop:limit}, and to confirm elementary numerical comparisons.
+
+\emph{Reduction (Sections~\ref{sec:evolution}, \ref{sec:reduction}).} At each admissible cell we split the linear operator into a part with an exact six-dimensional kernel, spanned by the three complex waves, and a correction of size $\mu$. All other modes decay at a fixed rate, uniformly in the Prandtl number. For the modes generated by the three waves this is a direct energy estimate. The additional modes of a rectangle need a different argument, since some of them have thresholds only slightly above $R_*$ (Section~\ref{sec:additional}). A Lyapunov--Perron argument then gives an attracting six-dimensional invariant graph. In a rectangle the graph contains none of the additional modes, although general solutions near it do. On it the equations are, after scaling,
+\[
+ \dot z_i=z_i\big(d_i-\abs{z_i}^2-b\abs{z_{i-1}}^2-c\abs{z_{i+1}}^2\big)+\text{small terms},\qquad b<1<c .
+\]
+
+\emph{Cycle and averages (Sections~\ref{sec:cycle}--\ref{sec:heat}).} Horizontal translations combined with the exchange of the two plates change the sign of any single $z_i$. They do not need equal wavelengths. They keep the planes $z_i=0$ invariant and so protect the connections. Estimates for long passages near the circles of rolls, which are uniform in the phases, give the ratios of the visits and the limit points of the averages. Finally the heat currents of the rolls are computed to leading order, and conservation of heat shows that the averages at the two plates agree.
+
+Section~\ref{sec:variants} treats the variants, and Appendix~\ref{app:explicit} makes the smallness of $\mu$ explicit. Constants $C,c>0$ depend only on the ranges of the parameters and on the case considered, unless we say otherwise.

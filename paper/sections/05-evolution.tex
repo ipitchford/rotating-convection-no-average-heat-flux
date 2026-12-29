@@ -1,0 +1,231 @@
+\section{The evolution and its decaying part}\label{sec:evolution}
+\subsection{Phase space}
+We fix one of the cases and an admissible cell, triangular or rectangular, with reciprocal lattice $\Lambda$. Fields are expanded in the Fourier functions $\ee^{\ii q\cdot y}$, $q\in\Lambda$, with coefficients $F_q(z)$, and $F_{-q}=\overline{F_q}$. With the notation of Section~\ref{sec:cells} let $\omega_q=1+\abs{\bar q}^2/k_*^2$, which is comparable to $1+\abs q^2$. Let $\Xs$ be the space of pairs $(u,\theta)$ with $\nabla\cdot u=0$, $w=0$ at the plates in the sense of traces, and finite norm
+\begin{equation}\label{norms}
+ \norm F_\Xs^2=\sum_{q\in\Lambda}\omega_q^2\norm{F_q}_{L^2(0,1)}^2,\qquad\text{and}\qquad
+ \norm F_\Vs^2=\sum_{q\in\Lambda}\omega_q^2E_{\abs q}(F_q)^2 ,
+\end{equation}
+where $\Vs\subset\Xs$ consists of the fields with finite second norm, $\theta=0$ at the plates, and $u=0$ (rigid) or $w=0$ (stress-free) at the plates. The numbers $\omega_q$ depend on $q$ only through its position in the lattice. For a rectangular cell, the subspace of fields without additional modes is the space of the corresponding triangular cell, with the same norms. For stress-free plates let $U=\ang{u_h}\in\R^2$ be the volume mean. The second expression in \eqref{norms} vanishes for a constant horizontal velocity. So we use \eqref{norms} on the space of fields with $U=0$, and on the space of all fields
+\begin{equation}\label{product}
+ \norm F_\Vs^2:=\norm{F-(U,0,0)}_\Vs^2+\abs U^2 ,
+\end{equation}
+where $(U,0,0)$ is the field with constant horizontal velocity $U$ and without vertical velocity and temperature. This is the product of the space $U=0$ and of $\R^2$. Until Section~\ref{sec:variants} we assume $U=0$. Section~\ref{sec:bulk} shows that this is preserved, and treats $U\ne0$. For $\In=0$ the state is $\theta$ alone, with the same norms, and $u$ is determined by $\theta$ through the stationary momentum equation.
+
+Every component of a mode has a zero trace, or vertical mean zero, or a horizontal frequency larger than $2.3$. So
+\begin{equation}\label{poincare}
+ E(F_q)\ge2\norm{F_q},\qquad \sup_z\abs{u_q(z)}\le2E(u_q) ,
+\end{equation}
+and $E(F_q)\ge3\norm{F_q}$ if $q\in\Lambda_0$. The embedding $\Vs\subset\Xs$ is compact: the $\Vs$-norm controls the tail in $q$, and in each mode one has Rellich's theorem.
+
+\subsection{A splitting adapted to the cell}
+The following change of the thermal variable makes the three waves simultaneously neutral. Let $k_i=\abs{q_i}$. For the six primary vectors $\pm q_i$ let $\sigma_{\pm q_i}=\sigma_i=\sqrt{R_c(k_i)}$, for the others let $\sigma_q=\sqrt R$. Put
+\begin{equation}\label{alpha}
+ h_q=\alpha_q\theta_q,\qquad\alpha_q=R/\sigma_q.
+\end{equation}
+The buoyancy is then exactly $R\theta_q=\sigma_qh_q$. The linear source in the thermal equation is $\alpha_qw_q$, which equals $\sigma_qw_q$ except for the primary waves, where
+\[
+ \alpha_i-\sigma_i=\frac{R-R_c(k_i)}{\sigma_i}=\frac{\mu d_i}{\sigma_i}.
+\]
+So the equations have the form
+\begin{equation}\label{evolution}
+ F_t=\Lo F+\mu\,\mathcal D F+\bil(F,F),\qquad F=(u,h).
+\end{equation}
+Here $\Lo$ acts on the mode $q$ by the form $a$ of \eqref{form} with $k=\abs q$, $\sigma=\sigma_q$. The operator $\mathcal D$ adds $d_iw_i/\sigma_i$ to the thermal equation of the primary waves and nothing else. The bilinear term $\bil(F,G)$ consists of $-\mathbb P(u_F\cdot\nabla)u_G$, where $\mathbb P$ is the orthogonal projection onto divergence-free fields, and in the thermal component of
+\begin{equation}\label{ratio}
+ -\sum_{q'+q''=q}\frac{\alpha_q}{\alpha_{q''}}\,(u_{F,q'}\cdot\nabla)h_{G,q''}
+\end{equation}
+in the mode $q$. The ratios are $1+O(\mu)$. Thus $\Lo$ has a kernel of real dimension six, spanned by the three neutral waves and their conjugates, \emph{at every admissible cell}, although the three thresholds are different. We could not have obtained this by perturbing the regular cell, because a change of the lattice changes the highest derivatives. For $\In=0$ we eliminate the velocity from $\Lo$ and in \eqref{ratio}.
+
+\begin{lemma}\label{lem:bilinear}
+$\norm{\bil(F,G)}_\Xs\le C\norm F_\Vs\norm G_\Vs$ and $\norm{\mathcal DF}_\Xs\le C\norm F_\Vs$, with $C$ independent of $\In\in[0,\frac15]$ and of the admissible cell.
+\end{lemma}
+\begin{proof}
+$\mathbb P$ acts in each mode as an orthogonal projection. By \eqref{poincare}, one product of modes has $L^2$ norm at most $2E(u_{F,q'})E(G_{q''})$. Now $\omega_{q'+q''}\le2(\omega_{q'}+\omega_{q''})$. Young's inequality for convolutions bounds the weighted sum by a multiple of $\norm F_\Vs\sum_qE(G_q)+\norm G_\Vs\sum_qE(u_{F,q})$, and $\sum E(G_q)\le(\sum\omega_q^{-2})^{1/2}\norm G_\Vs$ with a convergent series. For $\In=0$ the velocity satisfies $E(u_q)\le\sigma_q\norm{h_q}/2$, as one sees by testing the momentum equation with $u$.
+\end{proof}
+
+\begin{lemma}\label{lem:stokes}
+Let $\mathcal A$ be the positive self-adjoint operator in $\Xs$ defined by the diffusion form $\norm\cdot_\Vs^2$. Then $D(\mathcal A^{1/2})=\Vs$. The domain $D(\mathcal A)$ consists of the fields with two derivatives in $L^2$ (with the same horizontal weights) that satisfy the boundary conditions, including $\partial_zu_h=0$ for stress-free plates, and $\norm{\mathcal AF}_\Xs$ is equivalent to the corresponding $H^2$ norm. The same is true without the weights $\omega_q$.
+\end{lemma}
+\begin{proof}
+The first statement is the representation theorem for closed forms. For the second consider a mode with $k=\abs{q}>0$ and a divergence-free load $f$ with $f_w=0$ at the plates. Let $u$ be the solution. Testing with $u$ gives $k^2\norm u\le\norm f$ and $k\norm{u'}\le\norm f$. Since $w'=-\ii q\cdot u_h$, also $\norm{w''}\le k\norm{u_h'}\le\norm f$. There is a pressure $p$ with $k^2u-u''+(\ii qp,p')=f$ in the sense of distributions: transverse tests give the transverse equation, the longitudinal equation defines $p$, and tests $(\ii q W'/k^2,W)$ with compact support give the vertical one. Therefore $\norm{p'}\le3\norm f$. Taking the divergence, $p''=k^2p$, so $p$ is a combination of $\cosh k(z-\frac12)$ and $\sinh k(z-\frac12)$. For these two functions, and hence for $p$ by parity,
+\[
+ k^2\norm p^2\le\frac{\sinh k+k}{\sinh k-k}\,\norm{p'}^2 .
+\]
+The factor is bounded for $k>2$, and all $q\ne0$ in $\Lambda$ satisfy $\abs q>2$. Now the horizontal equation bounds $\norm{u_h''}$ by $C\norm f$, uniformly in $k$. At $k=0$ and for the temperature one has scalar equations. In the stress-free case, integration by parts with free tangential test values gives $\partial_zu_h=0$. Conversely, a field with these properties is in $D(\mathcal A)$ by integration by parts. Summation over the modes with weights finishes the proof.
+\end{proof}
+
+\begin{proposition}\label{prop:wellposed}
+For fixed parameters, \eqref{evolution} generates a local semiflow on $\Vs$, which is smooth in the initial state. A solution exists as long as its $\Vs$-norm stays bounded. For $t>0$ it is a strong solution in $\Xs$, smooth in time. A forward solution that is bounded in $\Vs$ has a relatively compact orbit for $t\ge1$. The heat flux at each plate is continuous for $t>0$ and $O(t^{-3/8})$ as $t\to0$.
+\end{proposition}
+\begin{proof}
+This is the standard theory of semilinear parabolic equations \cite[Chapter~3]{Henry}; we recall the points that are used. For $\In>0$ the operator $\Lo+\mu\mathcal D$ is $-D_\In^{-1}\mathcal A$ plus a bounded operator on $\Xs$, where $D_\In$ is the constant mass on velocity and temperature. For $\In=0$ it is the Dirichlet Laplacian plus a bounded operator, because the velocity depends boundedly on $h$. So it generates an analytic semigroup, and
+\[
+ \norm{\ee^{t(\Lo+\mu\mathcal D)}}_{\Xs\to\Vs}\le C_T(1+t^{-1/2}),\qquad 0<t\le T .
+\]
+By Lemma~\ref{lem:bilinear} the integral equation
+\[
+ F(t)=\ee^{t(\Lo+\mu\mathcal D)}F(0)+\int_0^t\ee^{(t-s)(\Lo+\mu\mathcal D)}\bil(F(s),F(s))\dd s
+\]
+is a contraction in $C([0,t_0],\Vs)$ for small $t_0$ depending on $\norm{F(0)}_\Vs$. The implicit function theorem gives smooth dependence on $F(0)$, and with the time interval rescaled to $[0,1]$ smoothness in $t>0$. For $\frac12<\nu<1$ the same formula with $\norm{\mathcal A^\nu\ee^{-s\mathcal A}}\le Cs^{-\nu}$ bounds $F(t)$ in $D(\mathcal A^\nu)$ for $t\ge1$ along a bounded solution, and $D(\mathcal A^\nu)$ is compactly embedded in $\Vs$. With $\nu=\frac78$ the sine expansion $\theta=\sum\theta_n\sin n\pi z$ satisfies $\sum n\abs{\theta_n}\le(\sum n^{2-4\nu})^{1/2}\norm{\mathcal A^\nu\theta}\cdot C$, so $\partial_z\theta$ is continuous up to the plates with values in $L^2$ in $y$. For data in $\Vs=D(\mathcal A^{1/2})$ the norm in $D(\mathcal A^{7/8})$ is $O(t^{-3/8})$ as $t\to0$.
+\end{proof}
+\begin{remark}[Pressure]
+For $t>0$ the solution is strong, and the residual of the momentum equation before the projection $\mathbb P$ is orthogonal to all divergence-free fields. In each horizontal mode it is therefore a gradient, and this defines the periodic pressure. We fix it by zero spatial mean. In the mode $q=0$ the gradient is vertical, and there is no imposed horizontal pressure drop. No condition on the pressure or on the normal derivative of the temperature is imposed at $t=0$. In the proof of Lemma~\ref{lem:stokes} the pressure is harmonic, because the load there is divergence-free. The pressure of a solution of the nonlinear equations need not be.
+\end{remark}
+
+\subsection{The spectral gap}
+On the primary wave $q_i$ let $U_i$ be the neutral profile at length $k_i$, and $P_i,M_i$ the integrals \eqref{PM}. By Lemma~\ref{lem:smooth} they are within $C\Delta$ of their values at $k_*$. Define $\Pi:\Xs\to\C^3$ and $\mathsf H:\C^3\to\Vs$ by
+\begin{equation}\label{projections}
+ (\Pi F)_i=M_i^{-1}(SU_i,D_\In F_{q_i}),\qquad \mathsf Ha=\sum_i\big(a_iU_i\,\ee^{\ii q_i\cdot y}+\text{complex conjugate}\big),
+\end{equation}
+where profiles are read as fields as in Section~\ref{sec:neutral}. Let $\Pp=\mathsf H\Pi$ and $\Qq=I-\Pp$. By Lemma~\ref{lem:projection}, $\Pi\mathsf H=I$, $\Lo\Pp=\Pp\Lo=0$ and $\Pi\ee^{t\Lo}=\Pi$. For $\In=0$ only thermal components enter.
+
+\begin{lemma}\label{lem:coercive}
+For small $\mu$, all $\In\in[0,\frac15]$ and every mode $F=F_q$, $q$ in the class (A) or (C), of a field in $\Qq\Vs$ (for $\In=0$ with the velocity determined by $h$),
+\begin{equation}\label{coercive}
+ \Ree a(F,F)\ge0.01\,E(F)^2 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+At $q=0$ there is no coupling. For $k=\abs q>0$ expand $W=\sum W_n\sqrt2\sin n\pi z$ and $h$ in the same way. The energy of $(W_n'/k,W_n)$ is $A_n^2=k^{-2}(k^2+n^2\pi^2)^2\abs{W_n}^2$, that of $h_n$ is $B_n^2=(k^2+n^2\pi^2)\abs{h_n}^2$, and the coupling is
+\begin{equation}\label{Cn}
+ 2\sigma\abs{\Ree\overline{W_n}h_n}\le2C_nA_nB_n,\qquad C_n=\frac{\sigma k}{(k^2+n^2\pi^2)^{3/2}} .
+\end{equation}
+In all cases $\sigma<77.9$, and $\sigma<70.4$ for rigid plates. In the class (C), $k\ge8.6$ or $k\ge8.2$, and $C_n\le C_1<0.91$, which proves \eqref{coercive} there. For the primary waves $C_2<0.77$ and $C_3<0.33$. The opposite parity involves even $n$ only and is settled by $C_2$. Consider the primary parity, which involves odd $n$. Here $C_1<1.92$, and the condition $\Pi F=0$ is needed.
+
+Let $U=(u_*,h_*)$ be the neutral profile and $a_0=E(u_*)=E(h_*)$; the equality was shown in the proof of Lemma~\ref{lem:osc}. The neutral thermal equation is $(k^2+n^2\pi^2)h_{*,n}=\sigma W_{*,n}$. In terms of energies it says $B_{*,n}=C_nA_{*,n}$. Hence the part $h_{*,\ge3}$ of index at least three has $E(h_{*,\ge3})\le0.33a_0$, and
+\[
+ (k^2+\pi^2)\abs{h_{*,1}}^2\ge(1-0.33^2)a_0^2 .
+\]
+Let $A=E(u)$ and $B=E(h_{\ge3})$ for the profile $F=(u,h)$. The condition $(SU,D_\In F)=0$ reads
+\[
+ \overline{h_{*,1}}h_1=-\In(Su_*,u)-(h_{*,\ge3},h_{\ge3}).
+\]
+In the primary parity $X,Y$ are odd about the midplane, so for both kinds of plates $\norm u^2\le E(u)^2/(k^2+\pi^2)$, and the same for $u_*$. Also $\norm{h_{\ge3}}^2\le B^2/(k^2+9\pi^2)$. With $\In\le0.2$ and $(k^2+\pi^2)/(k^2+9\pi^2)<0.31$ we get
+\begin{equation}\label{h1}
+ \sqrt{k^2+\pi^2}\,\abs{h_1}\le\frac{0.2\,A+0.31\cdot0.33\,B}{\sqrt{1-0.33^2}}\le0.212\,A+0.109\,B .
+\end{equation}
+By \eqref{Cn} the coupling is at most $2\cdot1.92\,A_1(0.212A+0.109B)+2\cdot0.33\,(\sum_{n\ge3}A_n^2)^{1/2}B$. By the Cauchy--Schwarz inequality for the two parts of the velocity this is at most
+\[
+ 2(1.92)(0.212)A^2+2\beta AB,\qquad\beta^2=(1.92\cdot0.109)^2+0.33^2<0.153 .
+\]
+The form $0.99(A^2+B^2)$ minus this expression is nonnegative, because $0.99\,(0.99-2\cdot1.92\cdot0.212)>0.174>\beta^2$. The remaining energy $(k^2+\pi^2)\abs{h_1}^2$ has not been used. This proves \eqref{coercive}. For $\In=0$ the velocity satisfies its own equation, and the argument applies without the term $0.2A$.
+\end{proof}
+
+The bounds on $C_n$ are elementary. For $k_*=5$, for instance, $C_1\le77.9\cdot5.001/(5^2+\pi^2)^{3/2}\cdot1.001<1.90$.
+
+\subsection{The additional modes of a rectangle}\label{sec:additional}
+For the ten low additional vectors, class (B), there is no common coercivity estimate like \eqref{coercive}. For some of them the form is coercive; for $N=9$ and rigid plates with $k_*=5$, for instance, $C_1<0.981$. But for $N=3$ in the regular rectangle, where $k^2=\frac{75}4$, it is not. Take $W=z^2(1-z)^2$, $Y=0$ and $h=\sigma W/(k^2+12)$. Then $\norm{W'}^2=12\norm W^2$, $\norm{W''}^2=504\norm W^2$, and
+\[
+ \Ree a(F,F)=\Big(\frac{504}{k^2}+24+k^2-\frac{R}{k^2+12}\Big)\norm W^2<0\qquad\text{for } R>2141.1225 .
+\]
+We only know that their thresholds are above $R$ (Lemma~\ref{lem:margin}), in one case by little. We show that this is enough for decay, uniformly in the Prandtl number. The idea is to measure the velocity relative to the velocity that the present temperature would produce in a stationary state.
+
+Fix such a $q$, let $k=\abs q$, $L=k^2+\pi^2$, and work in $L^2(0,1)$. The mode of the linear equation $F_t=\Lo F$ is
+\begin{equation}\label{modeeq}
+ \In u_t=-\mathsf Au+\mathsf B^*h,\qquad h_t=-\mathsf Dh+\mathsf Bu .
+\end{equation}
+Here $\mathsf Bu=\sqrt R\,W$ acts on the closed space of divergence-free profiles $u=(W'/k,Y,W)$ with $W=0$ at the plates, $\mathsf B^*$ is its adjoint, that is, $\sqrt R$ times the projection of the vertical force $(0,0,h)$, $\mathsf D=-\partial_z^2+k^2$ with Dirichlet conditions, and $\mathsf A$ is the operator of the form
+\[
+ (G',u')+k^2(G,u)+\tau[(G_Y,X)-(G_X,Y)] .
+\]
+For stress-free plates the part of $Y$ that is constant in $z$ decouples, because $\int W'=0$, and is multiplied by $\ee^{-k^2t/\In}$. We leave it aside and return to it in the proof of Proposition~\ref{prop:gap}. On the rest
+\begin{equation}\label{ABbounds}
+ \Ree(u,\mathsf Au)\ge L\norm u^2,\qquad\norm{\mathsf Bu}^2\le\frac{Rk^2}L\norm u^2 ,
+\end{equation}
+where the second inequality follows from \eqref{Wbound} with $p\le1$.
+
+\begin{lemma}\label{lem:relative}
+Let $q$ be a low additional vector and $R_c(k)-R\ge10\eta$ with $0<\eta\le1$. Put $\mathsf U=\mathsf A^{-1}\mathsf B^*$, $\mathsf K=\mathsf D-\mathsf B\mathsf U$ and $v=u-\mathsf Uh$. Then $\mathsf K$ is self-adjoint, and $10^{-3}\eta\,\mathsf D\le\mathsf K\le\mathsf D$ in the sense of forms. If $\In>0$, the functional
+\begin{equation}\label{lyap}
+ \mathscr E=(h,\mathsf Kh)+2L\norm v^2
+\end{equation}
+satisfies $\mathscr E(t)\le\ee^{-0.004\,\eta t}\mathscr E(0)$ along \eqref{modeeq}. If $\In=0$, then $h_t=-\mathsf Kh$ and $(h,\mathsf Kh)$ has the same decay.
+\end{lemma}
+\begin{proof}
+\emph{The operator $\mathsf K$.} $\mathsf Uh$ is the stationary velocity produced by $h$. Eliminating its transverse component as in Lemma~\ref{lem:quotient}, we see that its vertical component $W$ is determined by
+\[
+ \mathsf J(G,W)=\sqrt R\,(G,h)\qquad\text{for all vertical profiles }G,
+\]
+where $\mathsf J$ is the positive symmetric form of the numerator in \eqref{quotient}. Hence $\mathsf B\mathsf U=R\,\mathsf S$, where $\mathsf S:h\mapsto W/\sqrt R$ solves $\mathsf J(G,\mathsf Sh)=(G,h)$. The operator $\mathsf S$ is self-adjoint and positive. If $\mathsf I$ is the embedding of the form domain, with the scalar product $\mathsf J$, into $L^2$, then $\mathsf S=\mathsf I\mathsf I^*$, and
+\[
+ \norm{\mathsf D^{-1/2}\mathsf S\mathsf D^{-1/2}}=\norm{\mathsf D^{-1/2}\mathsf I}^2=\sup_W\frac{(W,\mathsf D^{-1}W)}{\mathsf J(W,W)}=\frac1{R_c(k)} .
+\]
+So $0\le\mathsf B\mathsf U\le\frac R{R_c(k)}\mathsf D$, and $1-R/R_c(k)\ge10\eta/(R+10\eta)>10^{-3}\eta$ since $R\le6061$.
+
+\emph{Decay.} Let $\In>0$. By definition $\mathsf A\mathsf U=\mathsf B^*$, so \eqref{modeeq} becomes
+\[
+ h_t=-\mathsf Kh+\mathsf Bv,\qquad v_t=-\tfrac1\In\mathsf Av-\mathsf Uh_t .
+\]
+Let $\mathscr J=\norm{h_t}^2+\frac{2L^2}\In\norm v^2$. Since $\Ree(h_t,\mathsf Kh)=\Ree(h_t,\mathsf Bv)-\norm{h_t}^2$, we get with \eqref{ABbounds}
+\begin{equation}\label{lyap1}
+ \tfrac12\mathscr E_t\le-\mathscr J+\Ree\big(v,(\mathsf B^*-2L\mathsf U)h_t\big).
+\end{equation}
+For every $f$ we have $\Ree(\mathsf Uf,\mathsf B^*f)=\Ree(\mathsf Uf,\mathsf A\mathsf Uf)\ge L\norm{\mathsf Uf}^2$. Therefore
+\[
+ \norm{(\mathsf B^*-2L\mathsf U)f}^2=\norm{\mathsf B^*f}^2-4L\Ree(\mathsf Uf,\mathsf B^*f)+4L^2\norm{\mathsf Uf}^2\le\norm{\mathsf B^*f}^2 .
+\]
+So the last term in \eqref{lyap1} is at most
+\[
+ \norm v\,\Big(\frac{Rk^2}L\Big)^{1/2}\norm{h_t}\le\Big(\frac{R\,\In\,k^2}{8L^3}\Big)^{1/2}\mathscr J<\tfrac12\mathscr J ,
+\]
+where the last step uses $\frac18R\In\le152$ and $L^3/k^2>657$, as in \eqref{cube}. Hence $\mathscr E_t\le-\mathscr J$.
+
+Next, $\mathsf Kh=\mathsf Bv-h_t$ and the Cauchy--Schwarz inequality give
+\[
+ \norm{\mathsf Kh}^2\le\Big(1+\frac{R\,\In\,k^2}{2L^3}\Big)\mathscr J\le2\mathscr J .
+\]
+From $\mathsf K\ge10^{-3}\eta\mathsf D\ge10^{-3}\eta L$ we have $(h,\mathsf Kh)\le\frac{1000}{\eta L}\norm{\mathsf Kh}^2$. With $L>\pi^2$ we obtain
+\[
+ \mathscr E\le\Big(\frac{2000}{\eta L}+\frac\In L\Big)\mathscr J\le\frac{223}\eta\mathscr J ,
+\]
+and $\frac1{223}>0.004$. For $\In=0$ the velocity is $\mathsf Uh$, so $h_t=-\mathsf Kh$. Then $\frac{\dd}{\dd t}(h,\mathsf Kh)=-2\norm{\mathsf Kh}^2\le-0.018\,\eta\,(h,\mathsf Kh)$. The computations are justified for $t>0$, where the solutions are smooth, and extend to $t=0$ by density.
+\end{proof}
+The estimate gives a second proof that these modes have no spectrum in the closed right half-plane. Its rate does not degenerate for small $\In$. The solutions may grow by a constant factor before they decay.
+
+\subsection{Uniform decay}
+\begin{proposition}[Uniform gap]\label{prop:gap}
+There are constants $C$ and $\gamma>0$, independent of $\In\in[0,\frac15]$, of small $\mu$ and of the admissible cell, such that $S_f(t)=\ee^{t\Lo}\Qq$ satisfies
+\begin{equation}\label{gap}
+ \norm{S_f(t)}_{\Xs\to\Vs}\le C(1+t^{-1/2})\ee^{-\gamma t},\qquad \norm{S_f(t)}_{\Vs\to\Vs}\le C\ee^{-\gamma t}\qquad(t>0).
+\end{equation}
+For triangular cells one can take $\gamma=0.04$. For rectangular cells one can take $\gamma=0.002\,\eta$ with $\eta$ from Lemma~\ref{lem:margin}, and $C=C_0/\eta$ with $C_0$ independent of $\tau$.
+\end{proposition}
+\begin{proof}
+The estimate is made for each mode, with constants independent of the mode, and then summed with the weights $\omega_q^2$.
+
+\emph{Decay in $\Xs$: classes (A) and (C).} Let $F=(u,h)$ solve $F_t=\Lo F$ with $\Pi F=0$. By \eqref{weak}, Lemma~\ref{lem:coercive} and $E\ge3\norm\cdot$, the quantity $\mathsf N^2=\In\norm u^2+\norm h^2$ satisfies $\frac{\dd}{\dd t}\mathsf N^2\le-0.02E(F)^2\le-0.18\,\mathsf N^2$. (In the class (C) also $E\ge3\norm\cdot$ holds, for all vectors of $\Lambda$.) So $\norm{h(t)}\le\ee^{-0.09t}\mathsf N(0)$. This does not control $u$ when $\In$ is small. We therefore test the momentum equation with $u$. Rotation drops out, and
+\begin{equation}\label{ulag}
+ \In\frac{\dd}{\dd t}\norm u\le-9\norm u+80\norm h .
+\end{equation}
+Integrating, and using $\int_0^t\In^{-1}\ee^{-9(t-s)/\In}\ee^{-0.05s}\dd s\le\ee^{-0.05t}/(9-0.05\In)$, we get
+\begin{equation}\label{Xdecay}
+ \norm{F(t)}\le20\,\ee^{-0.05t}\norm{F(0)} .
+\end{equation}
+
+\emph{Decay in $\Xs$: class (B).} We compare $\sqrt{\mathscr E}$ with the usual norms. By \eqref{ABbounds}, $\norm{\mathsf U}\le80/L$. Since $\sqrt L\norm\cdot\le E$, this gives $\sqrt{\mathscr E}\le20E(F)$. Conversely $E(h)^2=(h,\mathsf Dh)\le10^3\eta^{-1}\mathscr E$, $\norm v^2\le\mathscr E$ and $\norm u\le\norm v+9\norm h$. By Lemma~\ref{lem:relative}
+\begin{equation}\label{VtoX}
+ \norm{F(t)}\le C\eta^{-1/2}\ee^{-0.002\,\eta t}E(F(0)).
+\end{equation}
+To start from $L^2$ we need a short initial interval $[0,t_0]$, $t_0=10^{-4}$. By \eqref{ulag}, which holds here too since $L>9$, and by the thermal equation,
+\[
+ \sup_{[0,t_0]}\norm u\le\norm{u(0)}+9\sup_{[0,t_0]}\norm h,\qquad \sup_{[0,t_0]}\norm h\le\norm{h(0)}+80t_0\sup_{[0,t_0]}\norm u ,
+\]
+so $\norm F\le30\norm{F(0)}$ on $[0,t_0]$. The smoothing argument below, applied on $[0,t_0]$, bounds $E(F(t_0))$ by $C\norm{F(0)}$. With \eqref{VtoX} from $t_0$ on, $\norm{F(t)}\le C\eta^{-1/2}\ee^{-0.002\,\eta t}\norm{F(0)}$ for all $t>0$. Here the part of $Y$ that is constant in $z$, for stress-free plates, is again excluded.
+
+\emph{Smoothing.} Let $m=\In$ for the velocity and $m=1$ for the temperature, and treat rotation and coupling as sources: $F$ satisfies $mF_t=-\mathcal AF+J$ with $\norm J\le200\norm F$. Let the part of $Y$ that is constant in $z$ be excluded in the class (B) for stress-free plates. Then $\mathcal A\ge9$ in all the modes considered, and
+\[
+ \norm{\ee^{-t\mathcal A/m}}_{\Xs\to\Vs}\le\Big(\frac tm\Big)^{-1/2}\ee^{-4t/m},\qquad \norm{\ee^{-t\mathcal A/m}}_{\Vs\to\Vs}\le\ee^{-9t/m}.
+\]
+If $\norm{F(t)}\le C_1\ee^{-\gamma't}\norm{F(0)}$ with $\gamma'\le0.05$, the source contributes at most
+\[
+ \int_0^t\Big(\frac{t-s}m\Big)^{-1/2}\ee^{-4(t-s)/m}\,200\,C_1\ee^{-\gamma's}\norm{F(0)}\frac{\dd s}m
+ \le200\,C_1\ee^{-\gamma't}\norm{F(0)}\int_0^\infty v^{-1/2}\ee^{-3v}\dd v ,
+\]
+where $v=(t-s)/m$. The factor $1/m$ has disappeared. Together with $(t/m)^{-1/2}\le t^{-1/2}$ and the bounded projection $\Qq$ this gives \eqref{gap}. For $\In=0$ the argument applies to the temperature, with the coupling through the velocity as a bounded source.
+
+\emph{The excluded part.} On the constant part of $Y$ at a low additional vector the operator $\mathcal A$ is multiplication by $k^2$, which for $N=1$ is only about $6.25$. This part is not coupled to the others, for $\In=0$ it is absent, and for $\In>0$ the evolution multiplies it by $\ee^{-k^2t/\In}$. Its energy norm is $k$ times its $L^2$ norm, and
+\[
+ k\,\ee^{-k^2t/\In}\le(t/\In)^{-1/2}\ee^{-k^2t/(2\In)}\le t^{-1/2}\ee^{-t}.
+\]
+So \eqref{gap} holds for it as well.
+\end{proof}

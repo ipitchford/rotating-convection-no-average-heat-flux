@@ -1,0 +1,169 @@
+\section{Proof of the numerical inequalities}\label{sec:verification}
+We use interval (ball) arithmetic \cite{Arb}: every number is replaced by an interval that contains it, and all operations preserve the inclusion. An inequality counts as proved if it holds for all elements of the computed intervals. The programs are described in Appendix~\ref{app:programs}. This section contains the estimates which turn a finite computation into a statement about the differential equations. No assumption is made on how accurate the approximate solutions are; their residuals are computed and bounded.
+
+\subsection{Rigid plates on the strip $95\le\tau\le105$}\label{sec:strip}
+Here $k_*=5$.
+
+\paragraph{Coercivity.} Let $\sigma\le74$. We claim
+\begin{equation}\label{quarter}
+ \Ree a_{k,\sigma}(F,F)\ge\tfrac14E(F)^2
+\end{equation}
+\emph{(i)} for $k=5$ and $F$ of the primary parity with $W(\frac12)=0$, and \emph{(ii)} for $k\in\{5,\sqrt{75},10\}$ and $F$ of the opposite parity. The rotation terms do not contribute to the real part.
+
+(i) On $[0,\frac12]$ the function $W$ vanishes at both ends, so $\norm{W'}\ge2\pi\norm W$. The function $W'$ vanishes at $0$ since $W$ is clamped, and at $\frac12$ since $W$ is even, and has integral zero. So it is periodic with mean zero on an interval of length $\frac12$, and $\norm{W''}\ge4\pi\norm{W'}$. Hence the energy of $(W'/5,W)$ satisfies
+\[
+ \tfrac1{25}\norm{W''}^2+2\norm{W'}^2+25\norm W^2\ \ge\ \Big(\tfrac{64\pi^4}{25}+8\pi^2+25\Big)\norm W^2>(18.79)^2\norm W^2 .
+\]
+With $E(h)^2\ge(25+\pi^2)\norm h^2$ the coupling $2\sigma\abs{(W,h)}$ is at most $\frac{74}{18.79\sqrt{25+\pi^2}}\big(E(u)^2+E(h)^2\big)<0.67\,E(F)^2$.
+
+(ii) Now $W$ and $h$ are odd about $\frac12$, so their sine series contain only even indices $n\ge2$. For one index the energies of $(W_n'/k,W_n)$ and $h_n$ are $k^{-2}(k^2+n^2\pi^2)^2\abs{W_n}^2$ and $(k^2+n^2\pi^2)\abs{h_n}^2$. So the coupling of this index costs at most the fraction $\sigma k(k^2+n^2\pi^2)^{-3/2}$ of its energy, which for $n\ge2$, $\sigma=74$ and the three values of $k$ is below $0.72$.
+
+At $k=0$, for the temperature alone, the form is $\norm{h'}^2=E(h)^2$.
+
+\paragraph{Trial functions and residuals.} Let $t=2z-1$. Trial profiles are polynomials: $W$ is $(1-t^2)^2$ times a combination of sixteen monomials of the required parity, $h$ is $(1-t^2)$ times such a combination, $Y$ is $(1-t^2)$ times a combination of sixteen monomials of the other parity, and $X=W'/k$. In the primary trial $U_0$ the first coefficient of $W$ is $1$, so $W(\frac12)=1$. The coefficients come from a Galerkin computation.
+
+A trial profile $F$ and a force $f$ define a functional $G\mapsto a(G,F)-(G,f)$. Integration by parts writes it as $(G,r)$ with $r=(r_X,r_Y,r_W,r_h)$ polynomial. Since $kG_X=G_W'$, we may add $(kp,0,p',0)$ to $r$ for any function $p$, because $(G_X,kp)+(G_W,p')=0$. The choice $p=-r_X/k$ removes the first component. So
+\begin{equation}\label{residual}
+ \abs{a(G,F)-(G,f)}\le\rho\,\norm G,\qquad \rho^2=\norm{r_Y}^2+\norm{r_W-r_X'/k}^2+\norm{r_h}^2 .
+\end{equation}
+Also $\norm G\le E(G)/5$, and $\norm G\le E(G)/3$ at $k=0$.
+
+\paragraph{The neutral profile.} Let $U_0$ be a trial with residual $\rho$ at the trial value $\sigma_0$ and let $\abs{\sigma-\sigma_0}\le\delta$. Then $\abs{a_\sigma(G,U_0)}\le\epsilon E(G)$ with $\epsilon=(\rho+\delta\norm{U_0})/5$. By \eqref{quarter}(i) and the Lax--Milgram lemma there is exactly one $F$ of primary parity with $F_W(\frac12)=0$ and $a_\sigma(G,U_0+F)=0$ for all $G$ in this constrained space, and $E(F)\le\mathsf e:=4\epsilon$. It depends continuously on $\sigma$. Every $G$ of primary parity is the sum of a multiple of $SU_0$ and a constrained function. So $U_0+F$ is a neutral profile if and only if
+\[
+ s(\sigma):=a_\sigma(SU_0,U_0+F)=0 .
+\]
+By \eqref{symm}, $\abs{a_\sigma(SU_0,F)}=\abs{a_\sigma(SF,U_0)}\le\epsilon\mathsf e$. Furthermore $a_\sigma(SU_0,U_0)=a_{\sigma_0}(SU_0,U_0)-2(\sigma-\sigma_0)\int W_0h_0$. If
+\begin{equation}\label{signs}
+ 2\delta\int W_0h_0>\abs{a_{\sigma_0}(SU_0,U_0)}+\epsilon\mathsf e ,
+\end{equation}
+then $s$ has opposite signs at $\sigma_0\pm\delta$ and vanishes in between. The value $\sigma^2$ is then a critical value of \eqref{quotient} below $74^2<10500$, hence equal to $R_c(5)$ by Lemma~\ref{lem:quotient}, and $U=U_0+F$ is its profile, with $E(U-U_0)\le\mathsf e$ and $W(\frac12)=1$.
+
+\paragraph{Integrals and the derivative.} Let $\Delta_2=\mathsf e(2E(U_0)+\mathsf e)$. It bounds the error of every product of two energies. The errors of $\int Wh$ and of $M$ are at most $\Delta_2/25$. For $R_c'$ regard $a_{k,\sigma}(SU,U)$ as a form in $(W,Y,h)$ with $X=W'/k$ inserted in both arguments, and differentiate the identity $a_{k,\sigma(k)}(SU(k),U(k))=0$. The derivatives of the profile drop out because $U$ and $SU$ are null vectors. Since
+\[
+ a(SU,U)=\tfrac{\norm{W''}^2}{k^2}+2\norm{W'}^2+k^2\norm W^2-\norm{Y'}^2-k^2\norm Y^2+\norm{h'}^2+k^2\norm h^2-\tfrac{2\tau}k\int W'Y-2\sigma\int Wh ,
+\]
+and $2\sigma'\int Wh=2\sigma\sigma'P=R_c'P$, this gives
+\begin{equation}\label{slope}
+ P\,R_c'=-\frac2{k^3}\norm{W''}^2+2k\int(W^2-Y^2+h^2)+\frac{2\tau}{k^2}\int W'Y .
+\end{equation}
+The form on the right is bounded by $2/k+\tau/(k(k^2+\pi^2))<2$ times the energy, so its error is at most $2\Delta_2$.
+
+\paragraph{Secondary profiles.} On an interval, $\abs{f(z)}\le\sqrt{z(1-z)}\norm{f'}\le\frac12\norm{f'}$ if $f(0)=f(1)=0$. Hence
+\begin{equation}\label{half}
+ \norm{\adv(U,V)}\le\tfrac12E(U)E(V)
+\end{equation}
+for one ordering in \eqref{advection}, because the bracket is the product of the vector $(H_U,W_U)$ with the full gradient of $V$. Let $V_0$ be a trial for a secondary profile, with residual $\rho_2$ relative to the force computed from $U_0$, and let $m=1$ for equal and $m=2$ for different waves. Replacing $U$ by $U_0$ in the force costs at most $\frac m2\Delta_2$. By \eqref{quarter}(ii)
+\[
+ E(V-V_0)\le\mathsf e_2:=\frac{\rho_2+\delta\norm{V_0}+\frac m2\Delta_2}{\ell\alpha},\qquad
+ (\ell,\alpha)=(5,\tfrac14),\ \text{ and } (3,1) \text{ at } k=0 .
+\]
+In $\gamma(a,b|j)$ both orders of advection occur, with total norm at most $E(V_{ab})E(U_j)$, tested with $SU$ whose norm is at most $E(U)/5$. So the error made by using trial profiles is at most
+\begin{equation}\label{cubicerr}
+ \tfrac15\big[\Delta_2(E(V_0)+\mathsf e_2)+E(U_0)^2\mathsf e_2\big].
+\end{equation}
+In the program the sum of the two orders is computed as the divergence of a symmetric tensor. This is the same by $\nabla\cdot u=0$.
+
+\paragraph{All rotation rates at once.} Let $s=(\tau-100)/5\in[-1,1]$. Take fits at the nine Chebyshev points of degree nine and interpolate $\sigma_0$ and all coefficients of the trial profiles by polynomials of degree eight in $s$. The linear constraints on the trials are preserved. The components of all residuals are then polynomials in $s$ of degree at most $16$, and their squared norms have degree at most $32$. All other scalars that are used, such as $a_{\sigma_0}(SU_0,U_0)$, $\int W_0h_0$ and the cubic pairings, also have degree at most $32$. A polynomial $p=\sum_{j\le32}c_jT_j$ of this kind is recovered exactly from its values at the $33$ Chebyshev points of degree $33$, by discrete orthogonality of cosines, and $\abs{p-c_0}\le\sum_{j\ge1}\abs{c_j}$ on $[-1,1]$. This yields bounds valid for every $\tau$ in the strip. The error terms \eqref{signs}--\eqref{cubicerr} are evaluated with the uniform bounds and added. No statement about the interpolation error of the exact profiles is needed, since \eqref{residual} measures the quality of the interpolated trials themselves. The value of $\delta$ is $10^{-11}$, and $10^{-15}$ for the separate computation at $\tau=100$.
+
+\paragraph{All Prandtl numbers at once.} The primary profile does not depend on $\In$. The secondary profiles are affine in $\In$, since the force is. So $g,g_B,g_C$ are polynomials in $\In$ of degree at most two, and $M$ is affine. A quadratic polynomial with values $v_0,v_1,v_2$ at $\In=0,\frac1{10},\frac15$ is a convex combination, on $[0,\frac15]$, of its Bernstein coefficients $v_0$, $2v_1-\frac12(v_0+v_2)$, $v_2$. The inequalities are linear in $(g,g_B,g_C)$, for example $0.85\,g-g_B>0$ and $2P^2-0.00030\,g>0$. They are tested on these three coefficients. It is important to bound the difference first and not to divide independent intervals, because the values vary with $\tau$ in a correlated way.
+
+The computation proves all inequalities in the first row of Table~\ref{tab:numbers} and in \eqref{common}. For orientation, its recorded output shows $\mathsf e<1.5\cdot10^{-11}$ and the ranges $4512.9<R_*<4945$, $90.6<R_c'<210.5$ and $K_H>0.000309$, which are a little sharper than what is tested. The computation at $\tau=100$ proves the last statement of Proposition~\ref{prop:numbers}.
+
+\subsection{Rigid plates at the minimum}\label{sec:minimum}
+Here $\tau=100$. We solve the differential equations by Taylor series. Use $\Theta=\theta$ without scaling. With horizontal velocity $\ii H$, pressure $p$ and a force $(\ii F_H,F_w,F_\theta)$ the stationary equations at wave vector $q$, $k=\abs q$, are
+\begin{equation}\label{ode}
+\begin{gathered}
+ H''=k^2H+\tau JH+qp-F_H,\qquad W'=q\cdot H,\qquad \Theta''=k^2\Theta-W-F_\theta,\\
+ p'=q\cdot H'-k^2W+R\Theta+F_w ,
+\end{gathered}
+\end{equation}
+where $J$ is the rotation by $+90^\circ$. The last equation is the vertical momentum equation with $W''=q\cdot H'$ inserted. This is a linear system for $(H_1,H_2,W,\Theta,H_1',H_2',\Theta',p)$. In the variable $t=2z-1$ we write it as $\dot v=\mathsf Lv+f$. For the primary parity the free data at $t=0$ are $W,\Theta,H_1',H_2'$, for the opposite parity the other four. By parity it suffices to satisfy the boundary conditions $H=0,W=0,\Theta=0$ at $t=1$. Let $\Det(k,R)$ be the determinant of the first four rows of $\ee^{\mathsf L}$ restricted to the four columns of the primary parity. A zero of $\Det$ gives a neutral wave.
+
+\paragraph{Existence of the minimum.} Let $I$ be the interval of radius $10^{-56}$ about a given number $4.78484688082847\ldots$ and $I'$ the interval of radius $10^{-46}$ about a given number $4712.04201173517\ldots$; all digits are in the program. The program proves the following.
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item $\Det$ has opposite signs at the ends of $I'$, for all $k\in I$; and $\partial_R\Det\ne0$ on $I\times I'$. With Lemma~\ref{lem:quotient} this gives $R_c(k)\in I'$ for $k\in I$, and $R_c'=-\partial_k\Det/\partial_R\Det$ there.
+\item At two points $k_-<k_+$ of $I$, at distance $9\cdot10^{-57}$ from its centre, $R_c'(k_-)<0<R_c'(k_+)$.
+\item $700<-\partial_k^2\Det/\partial_R\Det<710$ on $I\times I'$.
+\end{enumerate}
+By (2) there is a zero of $R_c'$ in $I$. Differentiating $\Det(k,R_c(k))=0$ twice shows that at \emph{every} zero of $R_c'$ in $I$ the quotient in (3) equals $R_c''$. So $R_c'$ crosses zero upwards wherever it vanishes, the zero $k_*$ is unique in $I$, and it is a local minimum with $700<R_c''(k_*)<710$. We do not claim that the minimum is global.
+
+The derivatives of $\ee^{\mathsf L}$ are taken from the exponential of the block matrix
+\[
+ \begin{pmatrix}\mathsf L&\mathsf L_k&\frac12\mathsf L_{kk}\\0&\mathsf L&\mathsf L_k\\0&0&\mathsf L\end{pmatrix},
+\]
+whose first block row contains the Taylor coefficients of $\ee^{\mathsf L(k+s)}$ up to $s^2$. This is seen by letting $s$ act as the nilpotent shift. The second-order coefficient of the determinant is the sum over the choices of one column of second order or two different columns of first order.
+
+\paragraph{Profiles.} At a zero of $\Det$ the primary profile with $W(\frac12)=1$ is found from the first three boundary conditions. The three-by-three minor for the remaining free data is checked to be invertible. The fourth condition then holds because $\Det=0$. For the secondary profiles we take a particular solution with zero data at $t=0$ and correct it with the four columns of the opposite parity. At $q=0$ we integrate $-\Theta''=F_\theta$ twice.
+
+\paragraph{Tails of the series.} Let $v=\sum v_nt^n$ solve $\dot v=\mathsf Lv+f$ with polynomial $f$, so $(n+1)v_{n+1}=\mathsf Lv_n+f_n$. The coefficients are computed for $n<N=168$. Use a weighted maximum norm, let $\beta$ be the norm of $\mathsf L$, let $\mathsf a=\norm{v_{N-1}}$ and let $\varphi$ bound $\sum_{n\ge N-1}\norm{f_n}$. The truncated sum satisfies the integrated equation up to an error of norm at most $t^N(\beta\mathsf a+\varphi)/N$ for $0\le t\le1$. In the norm $\sup_{0<t\le1}t^{-N}\norm{v(t)}$ the operator $v\mapsto\int_0^t\mathsf Lv$ has norm at most $\beta/(N+1)$. If $\beta<N$, the tail is therefore at most
+\begin{equation}\label{tail}
+ \frac{\beta\mathsf a+\varphi}{N}\Big(1-\frac\beta{N+1}\Big)^{-1}t^N\ \le\ \frac{\beta\mathsf a+\varphi}{N-\beta}\,t^N .
+\end{equation}
+The program checks $\beta<N$ and that this factor is below $10^{-42}$. The tail is represented by an interval coefficient of $t^N$, which may stand for a coefficient that varies with $t$. Products and integrals over $[0,1]$ preserve the inclusion. Derivatives are never taken of such a coefficient; they are read off from the state vector and \eqref{ode}. The integrals in \eqref{PM} and \eqref{gs} are integrals of even functions of $t$, so half of the interval suffices. In unscaled variables the thermal component of the left null vector is $R\Theta$. The dependence on $\In$ is treated as before. This proves the second row of the table.
+
+\subsection{Stress-free plates}\label{sec:slip}
+Here everything is explicit. Let $k=k_*=5$ and $D=k^2+\pi^2$. For $W=\sin\pi z$ the quotient \eqref{quotient} gives
+\begin{equation}\label{slipprofile}
+ R_c=\frac{D^3+\tau^2\pi^2}{k^2},\qquad h=\frac\sigma D\sin\pi z,\qquad H=H_q\cos\pi z,\quad H_q=\frac\pi{k^2}\Big(q-\frac\tau DJq\Big),
+\end{equation}
+and $R_c'=2(3D^2-R_c)/k$. (By Lemma~\ref{lem:quotient} the critical value is the minimum, and it is attained in the block of $\sin\pi z$ because the sine series diagonalises \eqref{quotient}.) Also $E(U)^2=R_c/D$ and $P=1/(2D)$. Put $h_1=\sigma/D$.
+
+For an ordered pair $a,b$ let $\kappa=q_b\cdot H_a$. By \eqref{advection} the horizontal force is $\In H_b(\kappa\cos^2\pi z+\pi\sin^2\pi z)$, and the vertical and thermal ones are $(\kappa-\pi)\sin\pi z\cos\pi z$ times $\In$ and $h_1$. So the force consists of a constant horizontal part $F_0=\frac\In2(\kappa+\pi)H_b$ and a second harmonic
+\[
+ F_2=\tfrac12(\kappa-\pi)\,(\In H_b,\In,h_1)
+\]
+with $\cos2\pi z$ in the horizontal and $\sin2\pi z$ in the vertical and thermal components. These are summed over the orders as in \eqref{secondary}. Let $\ell=\abs{q_a+q_b}>0$, let $e$ be the unit vector along $q_a+q_b$ and $f=Je$. Let $m=2\pi$, $r=m/\ell$ and $D_2=m^2+\ell^2$. A flow that does not depend on $z$ and has $w=0$ is transverse, by $\nabla\cdot u=0$. So the constant response is $H_0=f(f\cdot F_0)/\ell^2$; the longitudinal force and the Coriolis force of $H_0$, which is also longitudinal, are balanced by the pressure. For the second harmonic, divergence-free tests are spanned by $(re,1,0)$ and $(f,0,0)$, and the thermal unit vector. Eliminating the transverse velocity and the temperature gives
+\begin{align*}
+ W_2&=\frac{F_{2,w}+re\cdot F_{2,h}+\big(\tau r\,f\cdot F_{2,h}+\sigma F_{2,\theta}\big)/D_2}{D_2(1+r^2)+(\tau^2r^2-R_c)/D_2},\\
+ H_2&=rW_2\,e+\frac{f\cdot F_{2,h}-\tau rW_2}{D_2}\,f,\qquad h_2=\frac{F_{2,\theta}+\sigma W_2}{D_2},
+\end{align*}
+where $F_{2,h},F_{2,w},F_{2,\theta}$ are the horizontal, vertical and thermal components. At $\ell=0$ only $h_2=F_{2,\theta}/D_2$ remains.
+
+For the outer interaction with the wave $j$ let $\kappa_1=(q_a+q_b)\cdot H_j$, $\delta_0=\frac12q_j\cdot H_0$ and $\delta_2=\frac14(q_j\cdot H_2+\pi W_2)$. Using
+\[
+ \int\cos^2\pi z\cos2\pi z=\tfrac14,\qquad \int\sin^2\pi z\cos2\pi z=-\tfrac14,\qquad \int\sin\pi z\cos\pi z\sin2\pi z=\tfrac14 ,
+\]
+the integrals of the two orders of advection against $\cos\pi z$ (horizontal) and $\sin\pi z$ (vertical, thermal) are, before the factor $D_\In$,
+\[
+ \big(\tfrac{\kappa_1}2H_0,0,0\big)+\tfrac{\kappa_1+m}4(H_2,W_2,h_2)+\big((\delta_0+\delta_2)H_j,\ \delta_0-\delta_2,\ (\delta_0-\delta_2)h_1\big).
+\]
+The pairing with $SU_A$, that is, with $H_A$ after $\tau\mapsto-\tau$, the vertical entry $1$ and the thermal entry $h_1$, gives $-\gamma(a,b|j)$. The program evaluates these formulas on $500$ overlapping intervals of $\tau$ and uses the Bernstein coefficients in $\In$. This proves the third row of the table, the bounds \eqref{common}, and $b+c>2.8$. This completes the proof of Proposition~\ref{prop:numbers}.
+
+\subsection{Thresholds of the additional modes}\label{sec:addthr}
+\paragraph{Rigid plates.} We eliminate the pressure from \eqref{ode}. In terms of longitudinal and transverse components the stationary equations are
+\[
+ X''=k^2X-\tau Y+kp,\qquad Y''=k^2Y+\tau X,\qquad W'=kX,\qquad p'=W''-k^2W+R\Theta .
+\]
+Hence $W'''=k^2W'-k\tau Y+k^2p$, and
+\begin{equation}\label{eighth}
+ W''''=2k^2W''-k^4W-k\tau Y'+Rk^2\Theta,\qquad Y''=k^2Y+\frac\tau kW',\qquad\Theta''=k^2\Theta-W .
+\end{equation}
+Solutions of primary parity are determined by $W,W'',Y',\Theta$ at $z=\frac12$, while $W',W''',Y,\Theta'$ vanish there. Let $\mathsf D(k,R,\tau)$ be the determinant of the map that takes $(W,\Theta,W'',Y')$ at $z=\frac12$ to $(W',Y,W,\Theta)$ at $z=1$. It is computed as a minor of the exponential of an $8\times8$ matrix in ball arithmetic. If $\mathsf D$ has opposite signs at two values $R'<R''\le10^4$, it vanishes in between, and there is a stationary solution of primary parity. By Lemma~\ref{lem:quotient} there is only one critical value below $10500$, namely $R_c(k,\tau)$. So $R'<R_c(k,\tau)<R''$.
+
+Write $R_N(\tau)=R_c(k_*\sqrt N/2,\tau)$; thus $R_4=R_*$. For $k_*=5$ divide $[95,105]$ into the intervals $[\tau',\tau'']$ of length $\frac1{10}$. On each of them the program finds an integer $n$ with $n-1<R_4(\tau'')<n$, and proves
+\[
+ R_N(\tau')>n+h_N,\qquad h_1=2100,\quad h_3=14,\quad h_7=950,\quad h_9=2100 ,
+\]
+by opposite signs of $\mathsf D$ at $n+h_N$ and $9000$. Since all $R_N$ are nondecreasing in $\tau$, $R_N-R_4>h_N$ on the whole interval. At $\tau=100$, for instance, $R_4\in(4728,4729)$ and all four $R_N$ lie in $(4750,9000)$. The smallest margin belongs to $N=3$, the wave vectors $(0,\pm2\pi/L_2)$. At the minimum, with $k_*$ in the interval of Section~\ref{sec:minimum}, the same method gives
+\[
+ R_1>8100,\quad R_3>4860,\quad R_7>5500,\quad R_9>6600,\qquad\text{while }R_4<4713 .
+\]
+
+\paragraph{Stress-free plates.} By \eqref{slipprofile}, $R_c(k,\tau)=\mathsf F(k^2)$ with $\mathsf F(s)=((s+\pi^2)^3+\tau^2\pi^2)/s$. The differences $G_N=\mathsf F(25N/4)-\mathsf F(25)$ are affine in $\tau^2$, so it suffices to evaluate them at the ends of the interval. This gives $G_1>9600$, $G_3>740$, $G_9>1020$. The coefficient of $\tau^2$ in $G_7$ is $\pi^2(\frac4{175}-\frac1{25})<0$, and $G_7$ vanishes at
+\[
+ \tau_\times=\Big(\frac{25(s+\pi^2)^3-s(25+\pi^2)^3}{(s-25)\pi^2}\Big)^{1/2},\qquad s=\frac{175}4 .
+\]
+Evaluation gives the enclosure of $\tau_\times$, $G_7(103.5)>15$ and $G_7(105)>-38$. This proves Proposition~\ref{prop:addthr}. \qed
+
+\subsection{A second computation}\label{sec:second}
+A separately written second program checks the numerical conclusions of Propositions~\ref{prop:numbers} and \ref{prop:addthr}, the bounds for the examples in Table~\ref{tab:examples} and the inequalities \eqref{tie} below by a different method. It does not repeat the residual bounds of the first method or all auxiliary inequalities of this section. It uses that the equations at one wavenumber have constant coefficients. With $\zeta=z-\frac12$ the primary profile is a finite sum of terms $\cosh\ell\zeta$ and $\sinh\ell\zeta$. The exponents are the square roots $\ell$ of the solutions $s$ of
+\[
+ (s-k^2)^3+\tau^2s+k^2R=0 ,
+\]
+together with $\ell=k$, for which $W=X=0$. The neutral value is a zero of a $4\times4$ boundary determinant, enclosed by the interval Newton method. The secondary profiles are found by undetermined coefficients at sums and differences of these exponents, and all integrals are values of $2\ell^{-1}\sinh(\ell/2)$. So there are no trial functions or residuals. The vertical profiles are finite exponential sums. For small arguments the integral kernel $2\ell^{-1}\sinh(\ell/2)$ is evaluated by a Taylor sum with a bounded tail. For the first row of Table~\ref{tab:numbers} the interval of rotation rates is divided into $10000$ pieces; on each of them a Taylor polynomial of degree two is combined with a Lagrange remainder of order three. For \eqref{tie} a third formulation is used, with the full velocity, pressure and temperature in exponentials $\ee^{\ii\pi nz}$.
+
+The tests of the second program are those of Table~\ref{tab:numbers}. Its recorded run for rigid plates and $k_*=5$ reported sharper ranges, over all $\tau\in[95,105]$ and $\In\in[0,\frac15]$, which we summarise as
+\[
+ 0.639<b<0.820,\quad 1.98<c<2.20,\quad 94.8<R_c'<202.4,\quad 3.55<10^4K_H<3.81 .
+\]
+These rounded ranges are a summary of the output. They are not tested separately and are not used. The two programs share no code, but both rest on the ball arithmetic of the same library \cite{Arb}. An error in the library could affect both. The second computation concerns the numerical inequalities only, and not the analysis in the other sections.

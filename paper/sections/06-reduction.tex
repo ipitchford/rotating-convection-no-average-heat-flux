@@ -1,0 +1,128 @@
+\section{Reduction to three amplitudes}\label{sec:reduction}
+\subsection{An attracting invariant graph}
+In \eqref{evolution} we replace the prefactor $\mu$ of $\mathcal D$ by an independent real parameter $\kappa$, keeping $\Lo,\mathcal D,\bil$, that is, the cell, the profiles and the scaling \eqref{alpha}, fixed. At the end $\kappa=\mu$. Let $\rho\in(0,1]$, $F=\rho Y$ and $\kappa=\rho\zeta$ with $\abs\zeta\le1$. Let $\chi:\R\to[0,1]$ be of class $C^7$ with $\chi=1$ on $(-\infty,1]$ and $\chi=0$ on $[4,\infty)$. Consider the modified equation
+\begin{equation}\label{cutoff}
+ Y_t=\Lo Y+N(Y,\zeta),\qquad N(Y,\zeta)=\rho\,\chi(\norm Y_\Vs^2)\,[\zeta\mathcal DY+\bil(Y,Y)].
+\end{equation}
+If $\rho\zeta=\mu$, it agrees with \eqref{evolution}, after the change of scale, as long as $\norm F_\Vs\le\rho$. The function $N:\Vs\times[-1,1]\to\Xs$ is of class $C^7$, since $\norm\cdot_\Vs^2$ is a polynomial, and by Lemma~\ref{lem:bilinear} all its derivatives of order at most $7$ are bounded by $C\rho$. In particular the solutions of \eqref{cutoff} are global. Let $\beta=10^{-4}\eta$, where $\eta\in(0,1]$ is the number of Lemma~\ref{lem:margin} for rectangular cells and $\eta=1$ for triangular ones. In both cases $7\beta<\gamma$ in Proposition~\ref{prop:gap}.
+
+\begin{proposition}\label{prop:graph}
+If $\rho$ is small enough, depending only on $\eta$ and not on $\In$, the cell and $\mu$, there is a map $\mathcal G:\C^3\times[-1,1]\to\Qq\Vs$ of class $C^5$ (over the reals) with the following properties.
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item $\mathcal G(0,\zeta)=0$, and the derivatives of orders $1$ to $5$ are bounded by $C\rho$.
+\item The graph $\mathfrak G_\zeta=\{\mathsf H\xi+\mathcal G(\xi,\zeta)\}$ is invariant under \eqref{cutoff}, forwards and backwards, and contains every solution of \eqref{cutoff} that is defined and bounded on $\R$.
+\item $\mathcal G$ commutes with every bounded linear symmetry that commutes with $\Lo$, $\mathcal D$ and $\bil$, preserves the splitting $I=\Pp+\Qq$ and preserves $\norm\cdot_\Vs$; it acts on $\C^3$ through $\Pi$ and $\mathsf H$. (These are symmetries for all values of the parameter $\zeta$.) In a rectangular cell the graph contains only fields without additional modes; it is the graph of the corresponding triangular cell, constructed with the same $\rho$, $\beta$.
+\item There is a continuous map $\mathsf r:\Vs\to\mathfrak G_\zeta$, equal to the identity on $\mathfrak G_\zeta$, such that for every solution $Y$ of \eqref{cutoff} on $[0,\infty)$ the solution $\hat Y$ on the graph with $\hat Y(0)=\mathsf r(Y(0))$ satisfies
+\begin{equation}\label{tracking}
+ \norm{Y(t)-\hat Y(t)}_\Vs\le C\ee^{-\beta t}\,\norm{\Qq Y(0)-\mathcal G(\Pi Y(0),\zeta)}_\Vs .
+\end{equation}
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\emph{The integral equation.} For $j\ge1$ let $\mathcal E_j$ be the space of continuous $Y:(-\infty,0]\to\Vs$ with $\norm Y_j=\sup_{t\le0}\ee^{j\beta t}\norm{Y(t)}_\Vs<\infty$. These spaces increase with $j$. For a source $J:(-\infty,0]\to\Xs$ put
+\[
+ (\mathcal KJ)(t)=-\int_t^0\Pp J(v)\dd v+\int_{-\infty}^tS_f(t-v)\,\Qq J(v)\dd v .
+\]
+By Proposition~\ref{prop:gap}, and since $7\beta<\gamma$, $\mathcal K$ is bounded from sources with $\sup\ee^{j\beta t}\norm{J(t)}_\Xs<\infty$ to $\mathcal E_j$ for $1\le j\le7$, with a constant $C$. We solve
+\begin{equation}\label{LP}
+ Y=\mathsf H\xi+\mathcal K[N(Y,\zeta)] .
+\end{equation}
+The Lipschitz constant of $N$ is at most $C\rho$, so for small $\rho$ the right side is a contraction with factor at most $\frac14$ in every $\mathcal E_j$, $j\le7$. The solution $Y(\cdot;\xi,\zeta)$ lies in $\mathcal E_1$. It satisfies \eqref{cutoff} on $(-\infty,0]$ and $\Pi Y(0)=\xi$. Put
+\[
+ \mathcal G(\xi,\zeta)=\Qq Y(0;\xi,\zeta)=\int_{-\infty}^0S_f(-v)N(Y(v),\zeta)\dd v .
+\]
+Conversely, a solution of \eqref{cutoff} on $(-\infty,0]$ that belongs to $\mathcal E_1$ satisfies \eqref{LP} with $\xi=\Pi Y(0)$: write the variation-of-constants formula from time $s$ and let $s\to-\infty$; the term $S_f(t-s)Y(s)$ tends to zero.
+
+\emph{Invariance.} Let $Y$ be the solution of \eqref{LP}, continued forwards by \eqref{cutoff}. For $s\in\R$ the shifted function $t\mapsto Y(t+s)$, $t\le0$, belongs to $\mathcal E_1$ and solves \eqref{cutoff}. So it solves \eqref{LP} with $\xi=\Pi Y(s)$, and $Y(s)\in\mathfrak G_\zeta$. A bounded complete solution belongs to $\mathcal E_1$ and therefore to the graph. Since $Y=0$ solves \eqref{LP} for $\xi=0$, $\mathcal G(0,\zeta)=0$. The first part of (iii) follows from the uniqueness of the solution of \eqref{LP}. For a rectangle consider the translation $\mathcal T$ of \eqref{halfshift}. It fixes all three primary waves, so $\mathcal T\mathsf H\xi=\mathsf H\xi$ for \emph{every} $\xi$. If $Y$ solves \eqref{LP}, then so does $\mathcal TY$ with the same $\xi$. By uniqueness $\mathcal TY=Y$. So all additional modes of $Y(t)$ vanish, and \eqref{LP} is the equation of the triangular cell, because the norms agree on fields without additional modes.
+
+\emph{Differentiability.} The map $Y\mapsto N(Y,\zeta)$ is not differentiable in a single space $\mathcal E_j$, but it is if one allows larger weights. Write $\mathsf p=(\xi,\zeta)\in\R^7$. Formally, the $j$-th derivative $Y^{(j)}$ in $\mathsf p$ solves
+\begin{equation}\label{derivatives}
+ Y^{(j)}=\delta_{j1}\mathsf H\dd\xi+\mathcal K\Big[N_YY^{(j)}+\sum N^{(r)}\big(Y^{(i_1)},\ldots,Y^{(i_r)}\big)\Big],
+\end{equation}
+where the sum is over the remaining terms of the chain rule, in which $i_1+\ldots+i_r\le j$, all $i_l<j$, and derivatives in $\zeta$ appear as further bounded arguments. If $Y^{(i)}\in\mathcal E_i$ for $i<j$, the sum is a source with weight $\ee^{j\beta t}$. So \eqref{derivatives} has a unique solution $Y^{(j)}\in\mathcal E_j$ for $j=1,\ldots,6$, bounded uniformly in $\mathsf p$, by the contraction with factor $\frac14$. We claim, for $1\le j\le6$ and $\mathsf p,\mathsf p+\mathsf e$ in the domain,
+\begin{align}
+ \norm{Y^{(j-1)}(\mathsf p+\mathsf e)-Y^{(j-1)}(\mathsf p)}_{j}&\le C\abs{\mathsf e},\label{lip}\\
+ \norm{Y^{(j-1)}(\mathsf p+\mathsf e)-Y^{(j-1)}(\mathsf p)-Y^{(j)}(\mathsf p)\mathsf e}_{j+1}&\le C\abs{\mathsf e}^2 .\label{rem}
+\end{align}
+We use induction on $j$. Let $Y^{(0)}=Y$. For $j=1$, \eqref{lip} follows by subtracting the two equations \eqref{LP} in $\mathcal E_1$. In the difference of \eqref{LP} at $\mathsf p+\mathsf e$ and at $\mathsf p$ minus \eqref{derivatives} for $j=1$, the Taylor remainder of $N$ is bounded in $\Xs$ by $C(\norm{Y(\mathsf p+\mathsf e)-Y(\mathsf p)}_\Vs+\abs{\mathsf e})^2\le C\abs{\mathsf e}^2\ee^{-2\beta t}$. So the left side of \eqref{rem} solves a linear equation with contraction factor $\frac14$ in $\mathcal E_2$ and a source of size $C\abs{\mathsf e}^2$. For the step, apply the same subtraction to \eqref{derivatives} with $j-1$ in place of $j$. Every term is a product of a derivative of $N$ along $Y$ with factors $Y^{(i)}$ of total weight at most $j-1$. Replacing one factor by its increment adds one to the weight, by \eqref{lip} for lower orders and the bound for the derivatives of $N$. The second-order remainder consists of products with two increments, or with one factor replaced by a remainder of the type \eqref{rem}, or by the second-order Taylor remainder of a derivative of $N$ along $Y$. In each case the size is $C\abs{\mathsf e}^2$ and the weight is at most $j+1\le7$. The derivatives of $N$ of order at most $7$ suffice. The term with the unknown highest increment is absorbed by the contraction. This proves the claim.
+
+By \eqref{rem} and evaluation at $t=0$, $\mathcal G$ is five times differentiable, and by \eqref{lip} with $j=6$ the fifth derivative is Lipschitz continuous. The derivatives of $\mathcal G$ are integrals of $S_f$ against derivatives of $N(Y,\zeta)$, which are $O(\rho)$ in the weighted norms. This proves (i).
+
+\emph{Tracking.} Let $Y$ be a solution of \eqref{cutoff} on $[0,\infty)$. We look for $Z:[0,\infty)\to\Vs$ with $\sup\ee^{\beta t}\norm{Z(t)}_\Vs<\infty$ such that $Y+Z$ is a solution starting on the graph. With $J(t)=N(Y+Z,\zeta)-N(Y,\zeta)$ this is equivalent to
+\begin{equation}\label{shadow}
+\begin{aligned}
+ Z(t)={}&-\int_t^\infty\Pp J(v)\dd v+\int_0^tS_f(t-v)J(v)\dd v\\
+ &+S_f(t)\big[\mathcal G(\Pi(Y(0)+Z(0)),\zeta)-\Qq Y(0)\big].
+\end{aligned}
+\end{equation}
+Indeed the slow part of $Z$ is determined by its decay, and the fast part by the requirement at $t=0$. The Lipschitz constants in the weighted norm are $O(\rho)$ for the integrals and, by (i), for the last term. So there is a unique solution, bounded by a multiple of the bracket at $Z(0)=0$, which gives \eqref{tracking} with $\mathsf r(Y(0))=Y(0)+Z(0)$. If $Y(0)$ is on the graph, $Z=0$. To see that $\mathsf r$ is continuous, let $Y_n(0)\to Y(0)$ and compare the contractions for $Y_n$ and $Y$ in the norm with the weaker weight $\ee^{\beta t/2}$, in which they are contractions as well. Applied to the fixed point $Z$ of the limit, they differ by a quantity that tends to zero: on bounded time intervals by continuous dependence, and for large times because $\norm{J(t)}_\Xs\le C\rho\norm{Z(t)}_\Vs=O(\ee^{-\beta t})$ uniformly in $n$. Hence $Z_n\to Z$.
+\end{proof}
+
+\begin{remark}\label{rem:additional}
+No symmetry is assumed for the initial state in (iv). For a general state in a rectangle the additional modes are part of $\Qq Y(0)$. By \eqref{tracking} they decay like $\ee^{-\beta t}$ along every solution near the graph, during arbitrarily long visits as well as during the transitions. So the additional modes do not add unstable directions to the rolls or to the connections.
+\end{remark}
+
+From now on $\rho$ is fixed. Return to $F=\rho Y$ and write points of the graph as $F=\mathsf Ha+\Gamma(a,\kappa)$, $a=\Pi F\in\C^3$, $\Gamma(a,\kappa)=\rho\,\mathcal G(a/\rho,\kappa/\rho)$. As long as $\norm F_\Vs\le\rho$, the graph is invariant under the original equation \eqref{evolution} and the motion on it is
+\begin{equation}\label{reduced}
+ a_t=f(a,\kappa):=\Pi\big[\kappa\,\mathcal DF+\bil(F,F)\big],\qquad F=\mathsf Ha+\Gamma(a,\kappa).
+\end{equation}
+The function $f$ is $C^5$ for $\abs a,\abs\kappa\le c\rho$, with uniform bounds.
+
+\subsection{Symmetries}\label{sec:symmetry}
+The following symmetries hold for \emph{every} admissible cell, and they have the properties required in Proposition~\ref{prop:graph}(iii).
+\begin{itemize}[leftmargin=*]
+\item \emph{Horizontal translations.} They act by $a_j\mapsto\ee^{\ii\varphi_j}a_j$ with $\varphi_A+\varphi_B+\varphi_C=0$. Any two of the angles can be prescribed, because any two of the vectors $q_i$ are linearly independent.
+\item \emph{The half turn} $y\mapsto-y$, $u_h\mapsto-u_h$. The coefficient of $\ee^{\ii q\cdot y}$ in $u_h$ becomes minus the coefficient at $-q$. For $\ii H a\,\ee^{\ii q\cdot y}+$ c.c.\ this is $\ii H\bar a$. So the half turn acts by $a_j\mapsto\bar a_j$.
+\item \emph{The exchange of the plates} $(u_h,w,\theta)(y,z)\mapsto(u_h,-w,-\theta)(y,1-z)$. It respects the equations because the two plates are of the same kind and because the rotation term involves $u_h$ only. In the neutral profiles $W,h$ are even and $X,Y$ odd about the midplane. So it acts by $a\mapsto-a$.
+\end{itemize}
+Translations contain all changes of an even number of signs. Together with $a\mapsto-a$ we obtain, for each $j$, the symmetry
+\begin{equation}\label{flip}
+ \mathsf s_j:\ a_j\mapsto-a_j,\quad\text{the other two amplitudes unchanged.}
+\end{equation}
+In the full equations $\mathsf s_j$ is realised by the exchange of the plates followed by a translation that changes the phases of the two waves other than $j$ by $\pi$. Its fixed space is invariant under the full evolution. By Proposition~\ref{prop:graph}(iii) the graph meets it exactly in $\{a_j=0\}$. The fixed space of $\mathsf s_j$ does not consist of fields without the wave $q_j$. The two waves $q_A,q_B$, for example, force the opposite parity at the wave vector $q_A+q_B=-q_C$. The fixed space of $\mathsf s_C$ allows this response, and its projection $\Pi_C$ vanishes. On the other hand, the linear condition $\Pi_iF=0$ alone does not define an invariant set. Let $\In>0$, and take the horizontal shear $u_h=(q_i/\abs{q_i})\sin2\pi z$, $w=0$, together with $h=h_i\sin2\pi z\,\ee^{\ii q_i\cdot y}$ plus the complex conjugate, where $h_i$ is the thermal part of $U_i$. By parity $\Pi F=0$. The time derivative of $\Pi_iF$ is $-\ii k_iM_i^{-1}\int_0^1h_i^2\sin^2(2\pi z)\dd z\ne0$.
+
+A horizontal mirror reflection reverses the rotation term and is \emph{not} a symmetry. On the regular lattice the rotations by multiples of $\pi/3$ are symmetries; in general there is no symmetry of the cell that permutes the waves. The argument below does not use one.
+
+\begin{lemma}\label{lem:form}
+\emph{(a)} $f_j=0$ if $a_j=0$. If at least one amplitude vanishes, then along \eqref{reduced} the phases of the nonvanishing amplitudes are constant. \emph{(b)} At a point $a$ with $a_j\ne0$ and $a_i=0$ for $i\ne j$, the derivative of $f$ maps each complex line $\C e_i$, $i\ne j$, to itself and acts on it as multiplication by a real number. \emph{(c)} The Taylor expansion of $f_j$ in $a$ contains only odd degrees, and its terms of degree three are real multiples of $a_j\abs{a_i}^2$, $i=1,2,3$.
+\end{lemma}
+\begin{proof}
+(a) The first statement is the invariance of the fixed space of $\mathsf s_j$. If one amplitude is zero, a translation makes the other two real. The set of real amplitudes is fixed by the half turn, hence invariant. (b) The symmetries $\mathsf s_i$, $i\neq j$, fix $a$, and so the derivative commutes with them and is diagonal in the three lines. The translations with $\varphi_j=0$ fix $a$ and act on $\C e_i$ by all rotations. So the derivative on $\C e_i$ is multiplication by a complex number. After a translation $a_j$ is real, and then the derivative commutes with complex conjugation; so the number is real. (c) A monomial $\prod a_i^{m_i}\bar a_i^{n_i}$ in $f_j$ must satisfy, with $D_i=m_i-n_i$, $D=e_j+\ell(1,1,1)$ for some $\ell\in\Z$ by translations. The symmetries \eqref{flip} require $D_i$ to be odd exactly for $i=j$, so $\ell$ is even. If $\ell\ne0$ the degree is at least $\abs{1-2}+2+2=5$. For $\ell=0$ the degree is odd, and in degree three only $a_j\abs{a_i}^2$ remains. The half turn makes the coefficients real.
+\end{proof}
+
+\subsection{The leading terms}
+\begin{proposition}\label{prop:reduced}
+Let $\kappa=\mu$, and let $P,M,g,b,c$ be the numbers of Proposition~\ref{prop:numbers} at the regular reference lattice. In an admissible cell put
+\begin{equation}\label{scaling}
+ a_i=\sqrt{\mu P/g}\;z_i,\qquad \text{slow time}=\mu\,(P/M)\,t .
+\end{equation}
+Denote the derivative in slow time by a dot. Then on $\abs z\le3$ the reduced equation is
+\begin{equation}\label{main}
+ \dot z_i=z_i\big(d_i-\abs{z_i}^2-b\abs{z_{i-1}}^2-c\abs{z_{i+1}}^2\big)+\mathcal R_i(z),\qquad \norm{\mathcal R}_{C^1}\le\eps:=C(\mu+\Delta),
+\end{equation}
+where $C$ is uniform for fixed $\eta$: it does not depend on $\In\in[0,\frac15]$, the cell or $\mu$. Moreover $\abs{\mathcal R_i(z)}\le\eps\abs{z_i}$.
+\end{proposition}
+\begin{proof}
+\emph{Linear terms.} At $a=0$, $D_af(0,\kappa)=\kappa\,\Pi\mathcal D(\mathsf H+D_a\Gamma(0,\kappa))$, because $\bil$ is quadratic and $\Gamma(0,\kappa)=0$. At $\kappa=0$ the graph is tangent to $\mathsf Ha$: the linearisation of \eqref{LP} at $Y=0$, $\zeta=0$ has source zero. So $D_a\Gamma(0,\kappa)=O(\kappa)$. Since $\mathcal D$ adds $d_iw_i/\sigma_i$ to the thermal equation, $(\Pi\mathcal D\mathsf Ha)_i=M_i^{-1}\sigma_i^{-1}d_i\int h_iW_i\,a_i=(P_i/M_i)d_ia_i$.
+
+\emph{Cubic terms at $\kappa=0$.} Let $\Gamma_2(a)$ be the quadratic part of $\Gamma(\cdot,0)$. On the graph $F_t=D_aF\cdot f$ and $f=O(\abs a^3)$ at $\kappa=0$, since even terms vanish. The quadratic part of $F_t=\Lo F+\bil(F,F)$ is therefore, as we justify below,
+\begin{equation}\label{gamma2}
+ 0=\Lo\Gamma_2(a)+\bil(\mathsf Ha,\mathsf Ha),
+\end{equation}
+where $\Pi\bil(\mathsf Ha,\mathsf Ha)=0$ because this term has the opposite parity. To justify the expansion note that the points of the graph lie in the domain of $\Lo$, since the solutions on it extend backwards, and that $\Lo F=D_aF\cdot f-\bil(F,F)$ in $\Xs$. The right side is twice differentiable in $a$ at $a=0$ with values in $\Xs$. The second differences of $F$ at $a=0$ converge in $\Vs$, and their images under $\Lo$ converge in $\Xs$. Since $\Lo$ is closed, $\Gamma_2(a)$ is in its domain and \eqref{gamma2} holds. After multiplication by the mass $D_\In$, \eqref{gamma2} is the stationary problem \eqref{secondary} in each mode; for $\In=0$ it is the same problem without a force in the momentum equation. The cubic part of $f$ is $\Pi[\bil(\mathsf Ha,\Gamma_2(a))+\bil(\Gamma_2(a),\mathsf Ha)]$.
+
+Suppose first that the cell is regular with $\abs{q_i}=k_*$ and that $R=R_*$. Then all $\alpha_q$ are equal. By Proposition~\ref{prop:graph}(iii) we may compute in the triangular cell; in particular no additional mode occurs in $\Gamma_2$ or in the cubic terms. In $\bil(\mathsf Ha,\mathsf Ha)$ the coefficient of $a_ra_s$ for two different signed waves (with $a_{-A}=\bar a_A$, and so on) contains both orders and that of $a_r^2$ one. So $\Gamma_2$ has the profile $V_{rs}$ at $a_ra_s$. The coefficient of $a_A\abs{a_L}^2$ in $f_A$ collects the ways to split the three factors $a_A,a_L,\bar a_L$ into a pair and a remaining factor. These are the lists in \eqref{gs}, and the coefficients in the row of $A$ are $-g/M$, $-g_B/M$, $-g_C/M$ for $\abs{a_A}^2,\abs{a_B}^2,\abs{a_C}^2$. The rotation by $120^\circ$ is a symmetry of the regular triangular cell (though not of the rectangle) and maps $A\to B\to C\to A$. So the row of $B$ has the coefficients $g$ at $B$, $g_B$ at $C$, $g_C$ at $A$, and the row of $C$ has $g$ at $C$, $g_B$ at $A$, $g_C$ at $B$. In the order $1,2,3=A,C,B$ this says that in every row the coefficient of the wave $i-1$ is $g_B$ and that of the wave $i+1$ is $g_C$.
+
+Now consider the actual cell, with the actual $\sigma_q$ and $\alpha_q$. The coefficients of $\Lo$ and $\bil$ in the finitely many modes involved are smooth functions of the reciprocal basis and of $R$. The secondary problems have the opposite parity or are thermal means. By \eqref{Cn} with $C_2<0.77$ on the primary waves and $C_1<0.91$ on the other vectors of $\Lambda_0$ their forms are uniformly coercive. Therefore $V_{rs}$, $U_i$, $P_i$, $M_i$ and the cubic coefficients differ from those of the regular lattice by at most $C(\Delta+\mu)$, uniformly in $\In$, because $\In$ enters the forces linearly and not the forms.
+
+\emph{Remainder.} The function $f$ is odd in $a$ and $C^5$. Taylor's formula in $a$ gives
+\[
+ f(a,\kappa)=D_af(0,\kappa)a+\tfrac16D_a^3f(0,\kappa)a^3+O(\abs a^5),
+\]
+and in $\kappa$: $D_af(0,\kappa)=\kappa\diag(P_id_i/M_i)+O(\kappa^2)$, $D^3_af(0,\kappa)=D^3_af(0,0)+O(\kappa)$. So up to the terms already identified $f$ equals its leading part with an error
+\begin{equation}\label{taylor}
+ O\big(\abs a(\kappa^2+\abs\kappa\abs a^2+\abs a^4)\big),
+\end{equation}
+and the derivative in $a$ has an error $O(\kappa^2+\abs\kappa\abs a^2+\abs a^4)$. Insert $\kappa=\mu$ and \eqref{scaling}. The leading part of $a_t$ is of order $\mu^{3/2}$, the error \eqref{taylor} of order $\mu^{5/2}$, and the change of coefficients gives a relative error $C(\Delta+\mu)$. This proves \eqref{main}. The last statement follows from Lemma~\ref{lem:form}(a): $\mathcal R_i=0$ for $z_i=0$, and one integrates the derivative along the segment from $0$ to $z_i$.
+\end{proof}
+By Lemma~\ref{lem:cells}, $\eps\le C\mu$ for $k_*=5$ and $\eps\le C\sqrt\mu$ at the minimum. In both cases $\eps\to0$ uniformly for fixed $\eta$, and we assume from now on that $\eps\le10^{-12}$. On the range of $\mu$ in Appendix~\ref{app:explicit} this numerical tolerance holds uniformly, also when $\eta$ is small. All solutions considered below stay in $\abs z\le3$, where $\norm F_\Vs\le C\sqrt\mu<\rho/4$.

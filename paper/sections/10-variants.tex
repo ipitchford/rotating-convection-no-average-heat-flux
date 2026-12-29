@@ -1,0 +1,107 @@
+\section{Variants and remarks}\label{sec:variants}
+\subsection{Proof of Theorem~\ref{thm:variants}}\label{sec:bulk}
+All estimates in Sections~\ref{sec:cells}--\ref{sec:averages} were made for the three rows of Table~\ref{tab:numbers}, for $\In\in[0,\frac15]$ and for both kinds of cells, with the restriction $\tau<\tau_\times$ for stress-free plates and rectangles. It remains to discuss the points in which the cases differ.
+
+\emph{(a) Vanishing inertia.} The state is $h$. Lemmas~\ref{lem:projection}, \ref{lem:osc}, \ref{lem:bilinear}, \ref{lem:coercive}, \ref{lem:relative} and Proposition~\ref{prop:gap} include $\In=0$. The secondary problems have no force in the momentum equation, which is the value $\In=0$ in \eqref{advection}. The observables are continuous functions of the temperature, since the velocity depends boundedly on it.
+
+\emph{(b) The minimum.} By Lemma~\ref{lem:cells}(b), $\Delta\le C\sqrt\mu$. The smallness of $\eps$ and of the error in \eqref{Qi} is preserved, and the bounds \eqref{widths}, \eqref{triwidths} were derived for all rows of the table.
+
+\emph{(c) Stress-free plates.} Let $\In>0$ and let $U(t)\in\R^2$ be the volume mean of $u_h$. Integrate the horizontal momentum equation over the layer. Pressure and horizontal diffusion drop out by periodicity, vertical diffusion by $\partial_zu_h=0$, and advection by $\nabla\cdot u=0$ and $w=0$ at the plates. Hence $\In U'+\tau JU=0$: the mean velocity rotates with constant length. In particular $U=0$ is preserved. If $(u^0,\theta^0)$ is a solution with vanishing mean velocity and $x'(t)=U(t)$, $x(0)=0$, then
+\begin{equation}\label{frame}
+ u(y,z,t)=u^0(y-x(t),z,t)+(U(t),0),\qquad \theta(y,z,t)=\theta^0(y-x(t),z,t)
+\end{equation}
+is a solution with mean velocity $U$, as one checks by substitution, and every solution arises in this way. So the full evolution is the product of the evolution with zero mean, read in a moving frame, and a rotation of the plane that is neither damped nor excited. The theorems hold in the space $U=0$. In particular $\cyc$ is asymptotically stable there. (Each single roll has an unstable direction, towards the next one, already in this space.) In the product space with the norm \eqref{product}, $\cyc$ remains stable, since translations preserve it and $\abs{U(t)}$ is constant. But it cannot attract data with $U(0)\ne0$, whose distance from $\cyc$ is at least $\abs{U(0)}$ for all time. For these data Theorem~\ref{thm:cycle}(ii)--(iv) applies to the field $(u^0,\theta^0)$ from which the mean motion has been removed as in \eqref{frame}. If $\mathcal U$ is the open set found in the space $U=0$, the product of $\mathcal U$ and a small ball of values $U(0)$ is open in the product space. The observables \eqref{four} are translation invariant and do not involve $u_h$, so their averages are the same. For $\In=0$ the pressure is periodic and the mean momentum equation is $\tau JU=0$, so $U=0$. For rigid plates a constant horizontal velocity is excluded by the boundary conditions, and shear flows that depend on $z$ are contained in the decaying part. The value of $\mu_0$ is derived in Appendix~\ref{app:explicit}. \qed
+
+\subsection{Proof of Proposition~\ref{prop:limit}}\label{sec:limit}
+The rolls, the connections and the set $\cyc$ are constructed in the triangular cell, where there is no restriction on $\tau$. The question is whether they are stable with respect to the additional modes. Consider the wave vector
+\[
+ q_Z=\Big(\frac{4\pi}{L_1},-\frac{2\pi}{L_2}\Big)=(2,-1),\qquad \abs{q_Z}^2=\tfrac34\abs{q_A}^2+\abs{q_B}^2,
+\]
+which has $N=7$, and a roll $F_B\in\mathcal C_3$, with vector $q_B=(-1,1)$. Let $\mathsf M$ be the linearisation of \eqref{evolution} at $F_B$, that is,
+\[
+ \mathsf M=\Lo+\mu\mathcal D+\mathsf T,\qquad \mathsf TF=\bil(F_B,F)+\bil(F,F_B).
+\]
+Since $F_B$ contains only multiples of $q_B$, $\mathsf M$ maps the space $\mathcal H$ of (complex) fields with modes in $q_Z+\Z q_B$ into itself. These modes are additional modes. By Lemma~\ref{lem:bilinear}, $\norm{\mathsf T}_{\Vs\to\Xs}\le C\sqrt\mu$. The parameters $\tau,\In$ are now fixed, and constants may depend on them.
+
+\begin{lemma}\label{lem:unstable}
+Under the assumptions of Proposition~\ref{prop:limit}, $\mathsf M$ has an eigenvalue with positive real part in $\mathcal H$ if $\mu$ is small.
+\end{lemma}
+\begin{proof}
+\emph{First case: $\tau_\times<\tau\le105$.} Consider the mode $q_Z$ and the first vertical harmonic, $W=\sin\pi z$. With $s=\abs{q_Z}^2$, a growth rate $\lambda\ge0$ is an eigenvalue of $\Lo$ if
+\[
+ (s+\pi^2+\In\lambda)\Big(1+\frac{\pi^2}s\Big)+\frac{\tau^2\pi^2}{s\,(s+\pi^2+\In\lambda)}-\frac R{s+\pi^2+\lambda}=0 ;
+\]
+the three terms come from the longitudinal and vertical velocity, the transverse velocity and the temperature, as in Lemma~\ref{lem:quotient}. Consider first the regular cell with $R=R_*$, that is, $\mu=0$. At $\lambda=0$ the left side is $(\mathsf F(\frac{175}4)-R_*)/(\frac{175}4+\pi^2)$, with $\mathsf F$ from Section~\ref{sec:addthr}. It is negative for $\tau>\tau_\times$. For large $\lambda$ the left side is positive. So there is an eigenvalue $\lambda_0>0$. Take a small circle around $\lambda_0$ in the open right half-plane, on and inside which $\Lo$ has no other eigenvalue in $\mathcal H$ for $\mu=0$. The resolvent of $\Lo$ in $\mathcal H$ is bounded from $\Xs$ to $\Vs$ on this circle, uniformly for small $\mu$: for modes with large $\abs q$ this follows from the diffusion, and the remaining finitely many modes depend continuously on the cell and on $R$. By the Neumann series the resolvent of $\mathsf M$ exists on the circle, and the spectral projections of $\Lo$ and $\mathsf M$ for the interior differ by $O(\sqrt\mu)$. The projection of $\Lo$ depends continuously on $\mu$ and is not zero at $\mu=0$. So the projection of $\mathsf M$ is not zero for small $\mu$.
+
+\emph{Second case: $\tau=\tau_\times$ and $\frac1{50}\le\In\le\frac15$.} Now $\mathsf F(\frac{175}4)=\mathsf F(25)=R_*$. We compute the threshold distance $d_Z=(R-R_c(\abs{q_Z}))/\mu$. By \eqref{dist}, $\abs{q_i}^2=25+\mu(1-d_i)/\mathsf F'(25)+O(\mu^2)$. Hence
+\begin{equation}\label{dZ}
+ d_Z=1-\frac{\mathsf F'(\frac{175}4)}{\mathsf F'(25)}\Big[\tfrac34(1-d_1)+(1-d_2)\Big]+O(\mu).
+\end{equation}
+The bracket lies in $(-0.02,-0.0025)$ by \eqref{rectcells}, and the quotient of the derivatives in $(-0.66,0)$. So $d_Z>0.9868-O(\mu)$.
+
+For the mode $q_Z$ change the thermal scaling \eqref{alpha} as for the primary waves, with $\sigma_{q_Z}=\sqrt{R_c(\abs{q_Z})}$. Then $\Lo$ has the eigenvalue zero in $\mathcal H$, with the neutral profile $U_Z$, and $\mathcal D$ has an additional entry $d_Zw_{q_Z}/\sigma_{q_Z}$. The mode $q_Z+jq_B$ has $N=(2-j)^2+3(j-1)^2=4j^2-10j+7$. This is $7$ only for $j=0$; the other values are $1,3,13,21,\ldots$ The vector $-q_Z$ belongs to a different coset. The rotation coefficient $\tau_\times$ is not covered by the definition of admissible rectangles, so we argue directly. For $N=1,3$ the thresholds exceed $R_*$ by more than $740$ by Proposition~\ref{prop:addthr}, and for $N\ge13$ they exceed $8000$ by Lemma~\ref{lem:osc}. At $q_Z$ all critical values except the first are above $10500$ by Lemma~\ref{lem:quotient}. Lemma~\ref{lem:osc} excludes nonzero imaginary eigenvalues, and by continuity in the Rayleigh number from the state $R=0$, as in the proof of Proposition~\ref{prop:first}, there is no eigenvalue with positive real part. So by Lemma~\ref{lem:projection} zero is a simple eigenvalue of $\Lo$ in $\mathcal H$, with the projection $M_Z^{-1}(SU_Z,D_\In\,\cdot)$ if $M_Z\neq0$, which is part of \eqref{tie}, and the rest of the spectrum lies in $\Ree\lambda<-c$.
+
+We use the perturbation expansion for a simple eigenvalue. The perturbation $\mathsf E=\mu\mathcal D+\mathsf T$ satisfies $\norm{\mathsf E}_{\Vs\to\Xs}=O(\sqrt\mu)$. Let $\Qq_Z$ be the projection complementary to that of the eigenvalue. The part of the perturbed eigenvector in the range of $\Qq_Z$ is $(-\Lo|_{\Qq_Z})^{-1}\Qq_Z\mathsf EU_Z+O(\mu)$ in $\Vs$, because the resolvent near the isolated eigenvalue is bounded from $\Xs$ to $\Vs$. Let $a$ be the amplitude of $F_B$, so that $F_B=\mathsf Ha+\Gamma_2(a)+O(\mu^{3/2})$. We need the expansion up to order $\mu$:
+\begin{itemize}[leftmargin=*]
+\item $\mathsf Ha$ has the modes $\pm q_B$. Its first-order contribution vanishes, because it changes the mode. In second order it contributes the products in which $q_Z$ first interacts with $\pm q_B$ and the result with $\mp q_B$, once each. The inverse of $-\Lo$ in between, at the modes $q_Z\pm q_B$, gives the profiles $V_{Z,\pm B}$ of \eqref{secondary}.
+\item $\Gamma_2(a)$ contributes in first order, through its mean part $V_{B,-B}\abs a^2$ only; its other modes $\pm2q_B$ change the mode.
+\item $\mu\mathcal D$ contributes $\mu d_ZP_Z/M_Z$ in first order, as in Proposition~\ref{prop:reduced}.
+\end{itemize}
+All other terms are of order $\mu^{3/2}$. Therefore the perturbed eigenvalue is
+\begin{equation}\label{nu}
+ \nu=\frac1{M_Z}\big(\mu P_Zd_Z-g_{ZB}\abs a^2\big)+O(\mu^{3/2}),\quad
+ g_{ZB}=\gamma_Z(B,-B|Z)+\gamma_Z(Z,B|{-B})+\gamma_Z(Z,-B|B),
+\end{equation}
+where $\gamma_Z$ is formed like $\gamma$ in Section~\ref{sec:cubic} with the test function $SU_Z$, at $\mu=0$. By Proposition~\ref{prop:reduced} and Lemma~\ref{lem:rolls}, $\abs a^2=\mu P d_3/g+O(\mu^{3/2})$. Put $D_B=25+\pi^2$ and $D_Z=\frac{175}4+\pi^2$; then $P=1/(2D_B)$ and $P_Z=1/(2D_Z)$ by \eqref{slipprofile}. So
+\[
+ \nu=\mu\frac{P_Z}{M_Z}\Big(d_Z-\frac{D_Zg_{ZB}}{D_Bg}\,d_3\Big)+O(\mu^{3/2}).
+\]
+The numbers $g_{ZB}$ and $g$ are given by the formulas of Section~\ref{sec:slip}, in which $H_a$ and $h_1$ have to be replaced by the values $H_q=\frac\pi{\abs q^2}(q-\frac\tau{D}Jq)$, $h=\sigma_*/D$, $D=\abs q^2+\pi^2$, of the wave concerned. They are polynomials of degree at most two in $\In$, and $M_Z$ is affine. The program \texttt{tie.py} evaluates the Bernstein coefficients for the interval $\frac1{50}\le\In\le\frac15$ and proves
+\begin{equation}\label{tie}
+ M_Z>1,\qquad g>1,\qquad 0<D_Zg_{ZB}<0.93\,D_Bg,\qquad -0.66<\frac{\mathsf F'(\frac{175}4)}{\mathsf F'(25)}<0 .
+\end{equation}
+Since $d_3<1.05$, the parenthesis is at least $0.9868-0.93\cdot1.05-O(\sqrt\mu)>0.01$ for small $\mu$. Hence $\Ree\nu>0$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:limit}]
+Consider the evolution near the stationary point $F_B$ in the space with vanishing mean motion. The linearisation $\mathsf M$ has compact resolvent and only finitely many eigenvalues with positive real part. It also has the eigenvalue zero, because of the translations. Choose $c_0>0$ below the real part of the eigenvalue in Lemma~\ref{lem:unstable} such that no eigenvalue has real part $c_0$. We use the \emph{strong} unstable manifold of $F_B$ that belongs to the part of the spectrum in $\Ree\lambda>c_0$; compare \cite[Chapter~5]{Henry}. It is obtained by the integral equation of Section~\ref{sec:reduction}. Let $\Pp_+$ be the spectral projection for $\Ree\lambda>c_0$ and $\Pp_-=I-\Pp_+$. For small $\xi$ in the range of $\Pp_+$ solve
+\[
+ G(t)=\ee^{t\mathsf M}\xi-\int_t^0\ee^{(t-s)\mathsf M}\Pp_+\bil(G,G)\dd s+\int_{-\infty}^t\ee^{(t-s)\mathsf M}\Pp_-\bil(G,G)\dd s,\qquad t\le0,
+\]
+in the norm $\sup_{t\le0}\ee^{-c_0t}\norm{G(t)}_\Vs$, with the quadratic term cut off as in \eqref{cutoff}. Since the spectrum has a gap around $\Ree\lambda=c_0$, both integrals define bounded operators in this norm, and the cut-off quadratic term makes the map a contraction. The eigenvalue zero belongs to $\Pp_-$ and causes no difficulty. The solutions $F_B+G(t)$ solve the original equation for small $\xi$ and converge to $F_B$ as $t\to-\infty$, and $G(0)=\xi+O(\norm\xi^2)$.
+
+The real range of $\Pp_+$ contains a field $\xi$ with nonzero additional modes, by Lemma~\ref{lem:unstable}. For a small multiple of it, the point $F=F_B+G(0)$ satisfies $\mathcal TF\ne F$. All points of $\cyc$ are fixed by $\mathcal T$, and $\mathcal T$ is an isometry; so the distance of $F$ from $\cyc$ is at least $\frac12\norm{F-\mathcal TF}_\Vs>0$. The points $F_B+G(t)$ with $t\to-\infty$ come arbitrarily close to $\cyc$, and the solutions starting there reach $F$. Therefore $\cyc$ is not Lyapunov stable.
+\end{proof}
+
+The proposition does not say what the solutions do instead. It also shows that the condition $\tau<\tau_\times$ in Theorem~\ref{thm:variants}(c) is not an artefact of the method, except possibly at $\tau=\tau_\times$ for large Prandtl numbers.
+
+\subsection{Usual Sobolev spaces}
+The norm of $\Vs$ contains two additional horizontal derivatives. The set of initial states can also be chosen open in a more familiar space. Let $\mathcal A_0$ be the operator of Lemma~\ref{lem:stokes} without horizontal weights, that is, the Stokes operator and the Dirichlet Laplacian in $L^2$ with the given boundary conditions, and let $Y_0=D(\mathcal A_0^{7/8})$ with its natural norm. It is contained in $H^{7/4}$.
+
+\begin{proposition}\label{prop:isotropic}
+For fixed parameters, the assertions of Theorems~\ref{thm:heat}, \ref{thm:cycle} and \ref{thm:tri} hold with $Y_0$ in place of $\Vs$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:stokes} and interpolation, $Y_0\subset H^{7/4}\subset L^\infty\cap H^1$. So $(F,G)\mapsto\bil(F,G)$ is bounded from $Y_0\times Y_0$ to $L^2$; for $\In=0$ the velocity gains two derivatives. The contraction argument of Proposition~\ref{prop:wellposed}, with the kernel bound $C(1+t^{-7/8})$, gives a smooth local semiflow $\Phi_t$ on $Y_0$.
+
+\emph{$\Phi_t$ maps $Y_0$ continuously into $\Vs$ for $t>0$.} For $\beta\in\R^2$ add the term $\beta\cdot\nabla_h F$ to the equation. It is bounded from $Y_0$ to $L^2$, so the contraction argument still applies on a common time interval for small $\beta$, and the solution $\Phi^\beta_t(F_0)$ is a smooth function of $(\beta,F_0)$ with values in $Y_0$. All operators in the equation commute with translations. So $\Phi_t^\beta(F_0)$ is $\Phi_t(F_0)$ translated by $t\beta$. Differentiating twice in $\beta$ at $\beta=0$ shows that $\Phi_t(F_0)$ has two horizontal derivatives in $Y_0\subset H^1$, which depend continuously on $F_0$. This is the $\Vs$-norm. For longer times one uses the semigroup property.
+
+Conversely, the semiflow of $\Vs$ maps $\Vs$ continuously into $D(\mathcal A^{7/8})\subset Y_0$ for $t>0$. For initial data in $\Vs\cap Y_0$ the two solutions agree, by uniqueness in $Y_0$: with a bounded forcing in $L^2$ the $\Vs$-solution is continuous in $Y_0$ up to $t=0$.
+
+Choose a switching solution on the graph and a point $F_0$ on it. It lies in $D(\mathcal A^{7/8})\subset\Vs\cap Y_0$, because the solution on the graph extends to some negative times. For small $t>0$ we have $\Phi_t(F_0)\in\mathcal U$. The set of $F\in Y_0$ near $F_0$ with $\Phi_t(F)\in\mathcal U$ is open in $Y_0$ and not empty. Limit points of averages do not depend on a finite initial interval. The set $\cyc$ is a compact invariant subset of $Y_0$. For data in $Y_0$ close to $\cyc$, $\Phi_t(F)$ is close to $\cyc$ in $\Vs$, stays close and converges to $\cyc$ in $\Vs$, and then also in $Y_0$ after another short time, by the continuity of $\Phi_t:\Vs\to Y_0$ near the compact set $\cyc$. This gives asymptotic stability in $Y_0$.
+
+An observable in Theorem~\ref{thm:cycle}(iv) may now be defined and continuous on $Y_0$ only. Let $X$ be the solution and $\hat X$ its companion on the graph, and fix $s>0$. We have $X(t+s)=\Phi_s(X(t))$ and the same for $\hat X$, and $\Phi_s:\Vs\to Y_0$ is continuous near the compact set $\cyc$. So the two solutions approach one another and $\cyc$ in $Y_0$ as well, and the proof in Section~\ref{sec:averages} applies to them from the time $s$ on.
+\end{proof}
+
+\subsection{Remarks}
+\begin{remark}[Negative rotation]
+A reflection in a vertical plane that preserves the cell maps solutions for $\tau$ to solutions for $-\tau$. So the results for rectangles hold for $-105\le\tau\le-95$ as well, with the opposite order of the visits. For stress-free plates the restriction is $95\le\abs\tau<\tau_\times$, and the value of $\mu_0$ in Theorem~\ref{thm:variants}(c) is the one for $\abs\tau$.
+\end{remark}
+
+\begin{remark}[Why the cell depends on $\mu$]
+The lengths in Lemma~\ref{lem:cells} are taken in a fixed neighbourhood of $k_*$. If $R_c'(k_*)\ne0$, then $R_c$ is invertible in this neighbourhood, though not necessarily on a larger interval. So three waves with lengths there and thresholds within $O(\mu)$ of $R$ have lengths within $O(\mu)$ of each other. At a nondegenerate minimum the corresponding distance is $O(\sqrt\mu)$. In neither case is there a fixed cell with unequal lengths near $k_*$ for which the construction works for all small $\mu$.
+\end{remark}
+
+\begin{remark}[Attractors]
+Consider a solution $F(t)$ of Theorem~\ref{thm:heat} and restrict the phase space to the closure of its orbit $\{F(t):t\ge1\}$. This is a compact forward invariant set, and within it the set of limit points of the solution is a compact attractor, which attracts the whole restricted space uniformly. So a compact attractor, uniform attraction and continuity of the observable do not imply in general that averages along individual solutions converge. This concerns the restricted phase space. We make no statement about a compact global attractor for the three-dimensional equations with arbitrary data. Upper and lower limits always exist, and bounds on transport formulated with them are not affected.
+\end{remark}

@@ -1,0 +1,32 @@
+name: verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Digests of every shipped file
+        run: |
+          sha256sum -c --strict --quiet SHA256SUMS
+          cd package
+          sha256sum -c --strict --quiet SHA256SUMS
+      - name: Package (the version used before release)
+        run: |
+          python3 -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.9.0
+      - name: Fifteen of the sixteen programs, compared with the recorded output (the long second strip is not run here)
+        run: |
+          set -euo pipefail
+          python3 -I -B short_check.py "$RUNNER_TEMP/run" | tee "$RUNNER_TEMP/run.log"
+          test "$(tail -n 1 "$RUNNER_TEMP/run.log")" = "SHORT CHECK PASSED: 15 of 16 programs; second/certify.py strip was not run"

@@ -1,0 +1,144 @@
+\section{Neutral waves and interaction coefficients}\label{sec:neutral}
+\subsection{One horizontal wave}
+Consider a single wave vector $q$ with $k=\abs q>0$. Let $e=q/k$ and let $e^\perp$ be $e$ turned by $+90^\circ$. We write a field with this horizontal dependence as
+\[
+ u_h=\ii\,(Xe+Ye^\perp)\ee^{\ii q\cdot y},\qquad w=W\ee^{\ii q\cdot y},\qquad \theta=\sigma^{-1}h\,\ee^{\ii q\cdot y},\qquad \sigma>0 ,
+\]
+with the \emph{profile} $F=(X,Y,W,h)$ on $(0,1)$. Neutral profiles will be real. A prime denotes $\dd/\dd z$. Then $\nabla\cdot u=0$ means $X=W'/k$. We use $\norm\cdot$ and $(f,g)=\int_0^1\bar f g$ for the norm and the scalar product of $L^2(0,1)$, for vectors as well. For rigid plates the profile space is
+\[
+ \mathsf H_k=\{(W'/k,Y,W,h):\ W\in H^2_0,\ Y,h\in H^1_0\},
+\]
+and for stress-free plates, which are needed for Theorem~\ref{thm:variants}(c) and Proposition~\ref{prop:limit} only, $W\in H^2\cap H^1_0$, $Y\in H^1$, $h\in H^1_0$. The energy norm is $E_k(F)^2=\norm{F'}^2+k^2\norm F^2$, also for single components. We write $E$ if $k$ is clear.
+
+If $\sigma^2=R$, the linearised equations are, in weak form,
+\begin{equation}\label{weak}
+ (G,D_\In\partial_tF)+a_{k,\sigma}(G,F)=0\quad(G\in\mathsf H_k),\qquad D_\In=\diag(\In,\In,\In,1),
+\end{equation}
+\begin{equation}\label{form}
+ a_{k,\sigma}(G,F)=(G',F')+k^2(G,F)+\tau\big[(G_Y,F_X)-(G_X,F_Y)\big]-\sigma\big[(G_W,F_h)+(G_h,F_W)\big].
+\end{equation}
+Indeed $e_z\times u$ has components $(-\tau\ii Y,\tau\ii X)$ after multiplication by $\tau$, the pressure gradient is orthogonal to divergence-free tests, and the temperature equation has been multiplied by $\sigma$. The diffusion part of $a$ is positive. The form itself need not be. Let $S$ change the sign of $Y$. Then
+\begin{equation}\label{symm}
+ a(SF,G)=\overline{a(SG,F)}\qquad(F,G\in\mathsf H_k),
+\end{equation}
+because $S$ symmetrises the rotation terms and leaves the others alone.
+
+\begin{lemma}\label{lem:quotient}
+Let $K$ be the inverse of $-\partial_z^2+k^2$ with Dirichlet conditions, and let $K_1=K$ for rigid plates and $K_1$ be the inverse with Neumann conditions for stress-free plates. The equation $a_{k,\sigma}(\cdot,F)=0$ has a nonzero solution if and only if $\sigma^2$ is an eigenvalue of the quotient
+\begin{equation}\label{quotient}
+ \mathcal R_k(W)=\frac{k^{-2}\norm{W''}^2+2\norm{W'}^2+k^2\norm W^2+\tau^2k^{-2}(W',K_1W')}{(W,KW)} ,
+\end{equation}
+that is, a critical value; and then $h=\sigma KW$, $Y=-\tau K_1W'/k$. The critical values form a sequence tending to infinity. On the space of $W$ orthogonal to $\sin\pi z$ the quotient is at least $(k^2+4\pi^2)^3/k^2\ge\tfrac{27}4(4\pi^2)^2>10500$. Hence there is at most one critical value below $10500$, counted with multiplicity; if there is one, it is the minimum $R_c(k)$ of $\mathcal R_k$, and its $W,h$ are even about $z=\frac12$, while $X,Y$ are odd. The function $R_c(k,\tau)$ is nondecreasing in $\tau>0$, and $R_c(k)\ge(k^2+\pi^2)^2$.
+\end{lemma}
+\begin{proof}
+Testing with $h$ alone gives $-h''+k^2h=\sigma W$. Testing with $Y$ alone gives $-Y''+k^2Y+\tau X=0$, with the natural boundary condition $Y'=0$ for stress-free plates. Insert both into the equation tested by $(G_W'/k,0,G_W,0)$. Its diffusion part is $k^{-2}(G_W'',W'')+2(G_W',W')+k^2(G_W,W)$, since $X=W'/k$. The rotation term is $-\tau(G_X,Y)=\tau^2k^{-2}(G_W',K_1W')$, and the thermal term is $-\sigma^2(G_W,KW)$. This is the equation for critical points of \eqref{quotient}. The numerator is a closed positive form with compact embedding of its domain into the space normed by $(W,KW)^{1/2}$, which gives the discrete sequence and the min-max principle.
+
+Expand $W=\sum_{n\ge1}W_n\sqrt2\sin n\pi z$. Since $W$ vanishes at the plates, $\norm{W''}^2=\sum(n\pi)^4\abs{W_n}^2$ and $\norm{W'}^2=\sum(n\pi)^2\abs{W_n}^2$. The numerator without its last, nonnegative term is $\sum k^{-2}(k^2+n^2\pi^2)^2\abs{W_n}^2$ and the denominator is $\sum(k^2+n^2\pi^2)^{-1}\abs{W_n}^2$. If $W_1=0$, the quotient is at least $(k^2+4\pi^2)^3/k^2$. The minimum of this over $k$ is attained at $k^2=2\pi^2$. A subspace of codimension one on which the quotient is at least $\lambda$ forces the second min-max value to be at least $\lambda$. The reflection $z\mapsto1-z$ leaves the quotient invariant, so a simple critical function is even or odd, and an odd one is orthogonal to $\sin\pi z$. Monotonicity in $\tau$ is clear from \eqref{quotient}. The last inequality is part of the next lemma.
+\end{proof}
+
+We say that a profile or a field has the \emph{primary parity} if $W,h$ are even and $X,Y$ are odd about the midplane, and the \emph{opposite parity} if it is the other way round. The form $a$ does not couple the two.
+
+\subsection{Projection and growth rate}
+Let $\sigma=\sqrt{R_c(k)}$ and let $U$ be the neutral profile normalised by $W(\tfrac12)=1$. (That $W(\tfrac12)\ne0$ in the cases used is part of the verification.) By \eqref{symm}, $a(SU,G)=\overline{a(SG,U)}=0$ for all $G$, so $SU$ is the left null vector. Put
+\begin{equation}\label{PM}
+ P=\sigma^{-1}\int_0^1Wh,\qquad M=(SU,D_\In U)=\int_0^1\big[\In(X^2-Y^2+W^2)+h^2\big].
+\end{equation}
+
+\begin{lemma}\label{lem:projection}
+Suppose that the solutions of $a_{k,\sigma}(\cdot,F)=0$ are the multiples of $U$, and let $M\ne0$. Then zero is a simple eigenvalue of \eqref{weak} without generalised eigenvectors, the spectral projection is $F\mapsto M^{-1}(SU,D_\In F)\,U$, and the derivative of this eigenvalue with respect to $R$, at fixed $k$, is $P/M$. The same is true for $\In=0$ if the state is $h$ alone and the velocity is given by the stationary momentum equation; then $M=\norm h^2$.
+\end{lemma}
+The first assumption holds whenever $R_c(k)<10500$, by Lemma~\ref{lem:quotient}. For stress-free plates one also sees it from the separate vertical harmonics.
+\begin{proof}
+A generalised vector $G$ would satisfy $a(\cdot,G)=-(\cdot,D_\In U)$; testing with $SU$ gives $M=0$. Testing \eqref{weak} with $SU$ shows that $(SU,D_\In F)$ is constant in time, which gives the projection. For the derivative keep the scaling $h=\sigma\theta$ with the fixed value of $\sigma$ and change only the factor $R$ in the momentum equation. The buoyancy term becomes $-(R/\sigma)(G_W,F_h)$. If $\lambda(R)$ is the eigenvalue, differentiation at $\lambda=0$ and testing with $SU$ give $\lambda'M=\sigma^{-1}(W,h)=P$. For $\In=0$ the velocity part of the test annihilates the stationary momentum equation, also after differentiation, and the same computation applies.
+\end{proof}
+
+\subsection{No other neutral waves near onset}
+Let $L_k=k^2+\pi^2$.
+
+\begin{lemma}\label{lem:osc}
+Let $k>0$, $0\le\In\le\frac15$ and $0<R\le6061$. Suppose that \eqref{weak} with $\sigma^2=R$ has a nonzero solution $F\ee^{\ii\omega t}$ with $\omega$ real. Then $\omega=0$ and $R\ge L_k^2$. The last inequality holds for stationary solutions without any restriction on $R$. For $k=0$ all solutions decay, except the constant horizontal velocities for stress-free plates and $\In>0$.
+\end{lemma}
+\begin{proof}
+In the stress-free case the vertical Fourier series, sines for $W,h$ and cosines for $X,Y$, decouple. In the block of index $0$ only $Y$ is present, because $W=0$, and it is damped. So we may assume index at least one. In both cases $E(u)^2\ge L_k\norm u^2$ and $E(h)^2\ge L_k\norm h^2$, where $u=(X,Y,W)$. Test with $u$ and with $h$ separately. The real parts give
+\begin{equation}\label{real}
+ E(u)^2=\sigma\Ree(W,h)=E(h)^2 .
+\end{equation}
+So $L_k\norm u^2\le\sigma\norm W\norm h$ and $L_k\norm h^2\le\sigma\norm W\norm h$, hence $L_k^2\le\sigma^2=R$. Now test with $Y$ alone and with $(X,W)$ alone and take imaginary parts:
+\[
+ \omega\In\norm Y^2+\tau\Imm(Y,X)=0,\qquad
+ \omega\In(\norm X^2+\norm W^2)-\tau\Imm(X,Y)-\sigma\Imm(W,h)=0 .
+\]
+Since $\Imm(X,Y)=-\Imm(Y,X)$, the rotation terms cancel in the difference. The thermal equation gives $\omega\norm h^2=\sigma\Imm(h,W)=-\sigma\Imm(W,h)$. Therefore, if $\omega\ne0$,
+\begin{equation}\label{osc}
+ \norm h^2=\In\big(\norm Y^2-\norm X^2-\norm W^2\big)=\In(1-2p)\norm u^2,\qquad p=\frac{\norm X^2+\norm W^2}{\norm u^2} .
+\end{equation}
+This is impossible for $\In=0$. For $\In>0$ we use $W'=kX$ and $W=0$ at the plates:
+\begin{equation}\label{Wbound}
+ L_k\norm W^2\le\norm{W'}^2+k^2\norm W^2=k^2(\norm X^2+\norm W^2)=k^2p\norm u^2 .
+\end{equation}
+Square $L_k\norm u^2\le\sigma\norm W\norm h$ and insert \eqref{osc} and \eqref{Wbound}. We obtain
+\begin{equation}\label{cube}
+ L_k^3\le R\,\In\,k^2p(1-2p)\le\tfrac18R\,\In\,k^2 .
+\end{equation}
+But $\min_kL_k^3/k^2=\frac{27}4\pi^4>657$, attained at $k^2=\pi^2/2$, while $\frac18R\In\le152$. So $\omega=0$. For $k=0$ we have $w=0$, and $u_h$ and $\theta$ satisfy uncoupled damped equations, except for the constant horizontal velocities.
+\end{proof}
+
+\subsection{Cubic interactions on the regular lattice}\label{sec:cubic}
+Let now $\abs q=k_*$ for the three waves, $R=R_*$, $\sigma=\sigma_*=\sqrt{R_*}$, and let $U$ be the neutral profile. For a profile write $H=Xe+Ye^\perp\in\C^2$ for its horizontal part, so that the horizontal velocity is $\ii H\ee^{\ii q\cdot y}$. For each signed vector $q\in\{\pm A,\pm B,\pm C\}$ let $U_q$ be the profile $U$ with $e=q/k_*$. The field of $-q$ is then the complex conjugate of the field of $q$, since $H$ changes sign.
+
+If two fields have wave vectors $q_a,q_b$ and profiles $U,V$, then the \emph{negative} of the advection of the second by the first, multiplied by $D_\In$, has wave vector $q_a+q_b$ and profile
+\begin{equation}\label{advection}
+ \adv_{a,b}(U,V)=D_\In\big[(q_b\cdot H_U)V-W_UV'\big],
+\end{equation}
+since $-(\ii H_U)\cdot(\ii q_b)=H_U\cdot q_b$. Here $V$ stands for $(H_V,W_V,h_V)$, and the factor $\ii$ in the horizontal components is again omitted.
+
+For a pair of signed vectors $a,b$ let $V_{ab}$ be the solution of opposite parity, at wave vector $q=q_a+q_b\ne0$ and $\sigma=\sigma_*$, of
+\begin{equation}\label{secondary}
+ a_{\abs q,\sigma}(G,V_{ab})=(G,\adv_{a,b}(U_a,U_b)+\adv_{b,a}(U_b,U_a))\quad(a\ne b),\qquad
+ a_{\abs q,\sigma}(G,V_{aa})=(G,\adv_{a,a}(U_a,U_a)).
+\end{equation}
+The products have the opposite parity. We shall see that the form is coercive on that parity, so the solution exists and is unique there, even when $q$ is one of the six critical vectors. (Without the condition on the parity one could then add a multiple of $U_q$.) The case $q=0$ is treated separately. Here, that is, for a pair $a,-a$, we have $H_{-a}=-H_a$ and $q_a\cdot H_a=k_*X=W'$. The horizontal forces $(-W')(-H_a)+WH_a'$ and $-W'H_a-WH_a'$ of the two orders cancel, the vertical force is balanced by the pressure, and the thermal equation is $-h''=-2(Wh)'$ with the $W,h$ of $U$ on the right. So $V_{a,-a}$ consists of a temperature only.
+
+For a pair $\{a,b\}$ and a third signed vector $j$ with $q_a+q_b+q_j=A$ let
+\[
+ \gamma(a,b\,|\,j)=-\big(SU_A,\ \adv_{ab,j}(V_{ab},U_j)+\adv_{j,ab}(U_j,V_{ab})\big),
+\]
+where $ab$ stands for the vector $q_a+q_b$. The three interaction numbers at $A$ are
+\begin{equation}\label{gs}
+\begin{aligned}
+ g&=\gamma(A,-A\,|\,A)+\gamma(A,A\,|\,{-A}),\\
+ g_L&=\gamma(L,-L\,|\,A)+\gamma(A,L\,|\,{-L})+\gamma(A,-L\,|\,L),\qquad L=B,C .
+\end{aligned}
+\end{equation}
+Put
+\begin{equation}\label{KH}
+ b=g_B/g,\qquad c=g_C/g,\qquad K_H=2P^2/g .
+\end{equation}
+In Section~\ref{sec:reduction} we show that $-g/M,-g_B/M,-g_C/M$ are the coefficients of $a_A\abs{a_A}^2$, $a_A\abs{a_B}^2$, $a_A\abs{a_C}^2$ in the amplitude equation, and in Section~\ref{sec:heat} that $K_H\mu$ is the leading convective heat current of a roll with $d_i=1$. The factor $2$ in $K_H$ comes from the two conjugate waves.
+
+\subsection{The numerical input}
+\begin{proposition}[Computer-assisted]\label{prop:numbers}
+Let $0\le\In\le\frac15$, and let $\tau\in[95,105]$ in the first and third rows and $\tau=100$ in the second row of Table~\ref{tab:numbers}. In all three cases $W(\frac12)\neq0$, and
+\begin{equation}\label{common}
+ E(U)<30,\quad 0.01<P<0.02,\quad 1<M<3,\quad 0.5<g<2,\quad K_H>0.00030 ,
+\end{equation}
+and the entries of the table hold. For stress-free plates also $b+c>2.8$. For rigid plates with $\Pran=10$, $\tau=100$, $k_*=5$ we have $4728<R_*<4729$ and $4.01904630<(c-1)/(1-b)<4.01904632$.
+\end{proposition}
+\begin{table}[h]
+\centering
+\begin{tabular}{lllll}
+\toprule
+case & $R_*$ & $R_c$ at $k_*$ & $b$ & $c$\\\midrule
+rigid, $k_*=5$ & $(4512,4945)$ & $90<R_c'<211$ & $(0.60,0.85)$ & $(1.90,2.30)$\\
+rigid, minimum & $(4712,4713)$ & $R_c'=0$, $700<R_c''<710$ & $(0.60,0.85)$ & $(1.90,2.30)$\\
+stress-free, $k_*=5$ & $(5250,6060)$ & $-1000<R_c'<-600$ & $(0.10,0.70)$ & $(2.25,3)$\\
+\bottomrule
+\end{tabular}
+\caption{Bounds for the neutral value and the interaction ratios. In the second row $4.78484<k_*<4.78485$.}\label{tab:numbers}
+\end{table}
+\begin{proposition}[Computer-assisted]\label{prop:addthr}
+Let $N\in\{1,3,7,9\}$ and $G_N=R_c(k_*\sqrt N/2,\tau)-R_*$. In the first two rows of Table~\ref{tab:numbers} we have $G_N\ge14$ for all $\tau$ admitted there. For stress-free plates $G_N>740$ for $N\ne7$, and $G_7$ is strictly decreasing in $\tau$, vanishes at $\tau_\times\in(103.93612930,103.93612931)$ and is larger than $15$ at $\tau=103.5$.
+\end{proposition}
+The numbers $k_*\sqrt N/2$ are the lengths of the additional modes of a rectangle that are not covered by simple estimates; see Section~\ref{sec:cells}.
+
+The decisive inequalities in Table~\ref{tab:numbers} are $b<1<c$, together with a margin in $b+c$. They say that a roll suppresses the next pattern only weakly and the previous one strongly. The orientation of the lattice relative to the rotation enters here: a mirror reflection would exchange $b$ and $c$.

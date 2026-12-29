@@ -1,0 +1,68 @@
+\section{Admissible cells}\label{sec:cells}
+\begin{lemma}\label{lem:smooth}
+In each of the three cases there is a neighbourhood of $k_*$, independent of $\tau$ in the range considered, in which $R_c(k)$ is smooth in $k$ and the normalised profile $U(k)=(W'/k,Y,W,h)$ depends smoothly on $k$ in the energy norm. The derivatives are bounded uniformly in $\tau$.
+\end{lemma}
+\begin{proof}
+For stress-free plates this follows from \eqref{slipprofile}. Consider rigid plates. We describe profiles by $(W,Y,h)$, with the energy norm at $k_*$, and insert $X=W'/k$ in both arguments of the form. The forms $a_{k,\sigma}$ then depend smoothly on $(k,\sigma)$, with bounded derivatives. By \eqref{quarter}(i) and its analogue at the minimum, where the constants are not worse (Section~\ref{app:profiles}), the form is coercive with constant $\frac15$ on profiles of primary parity with $W(\frac12)=0$, for $(k,\sigma)$ near $(k_*,\sigma_*)$. Let $U_*$ be the neutral profile at $k_*$. The Lax--Milgram lemma gives a unique $U(k,\sigma)$ with $W(\frac12)=1$ that satisfies all constrained test equations, and it is smooth in $(k,\sigma)$. As in Section~\ref{sec:strip}, it is neutral if and only if
+\[
+ f(k,\sigma):=a_{k,\sigma}(SU_*,U(k,\sigma))=0 .
+\]
+At $(k_*,\sigma_*)$ we have $\partial_\sigma f=-2\int W_*h_*=-2\sigma_*P<0$, because the derivative of $U(k,\sigma)$ is annihilated by the left null vector. The implicit function theorem gives a smooth root $\sigma(k)$, and $R_c=\sigma^2$ by Lemma~\ref{lem:quotient}. All bounds are uniform by compactness of the range of $\tau$; the neutral value and profile depend continuously on $\tau$ by the same argument.
+\end{proof}
+
+\begin{lemma}\label{lem:cells}
+Let $\mu>0$ be small. \emph{(a)} Let $k_*=5$. For any $d\in[0.95,1.05]$ there is a length $k$ near $k_*$, unique in a fixed neighbourhood, with $R_c(k)=R-\mu d$, and $\abs{k-k_*}\le C\mu$. \emph{(b)} In the case of the minimum, with $R=R_*+1.1\mu$, there is exactly one such $k$ on each side of $k_*$, and $c\sqrt\mu\le\abs{k-k_*}\le C\sqrt\mu$. Three lengths chosen in this way determine a triangular cell, up to a rotation. Two lengths $\abs{q_A}$ and $\abs{q_B}=\abs{q_C}$ determine a rectangular cell. In both cases the cell depends smoothly on the lengths and is close to the regular one. The cells that satisfy \eqref{cells} form a nonempty open set of lattices, and the pairs $(L_1,L_2)$ that satisfy \eqref{rectcells} form a nonempty open set in $\R^2$.
+\end{lemma}
+\begin{proof}
+(a) By Proposition~\ref{prop:numbers}, $\abs{R_c'(k_*)}\ge90$, so $R_c$ has a smooth local inverse, and $R_c(k)-R_*=\mu(1-d)$. (b) Near $k_*$ we have $R_c''\in(600,800)$, so $300(k-k_*)^2\le R_c(k)-R_*\le400(k-k_*)^2$, and the prescribed difference $(1.1-d)\mu$ lies between $0.05\mu$ and $0.15\mu$. On each side of $k_*$ the function $R_c$ is strictly monotone.
+
+Three lengths close to $k_*$ satisfy the strict triangle inequalities. The angle $\phi\in(0,\pi)$ between $q_A$ and $q_B$ is determined by
+\[
+ \cos\phi=\frac{\abs{q_C}^2-\abs{q_A}^2-\abs{q_B}^2}{2\abs{q_A}\abs{q_B}},
+\]
+which is near $-\frac12$, where the arc cosine is smooth. In the rectangular case \eqref{rectq} gives
+\begin{equation}\label{sides}
+ L_1=\frac{4\pi}{\abs{q_A}},\qquad L_2=\frac{2\pi}{\sqrt{\abs{q_B}^2-\frac14\abs{q_A}^2}},
+\end{equation}
+a smooth map with smooth inverse near the regular values. The $d_i$ are continuous functions of the lengths, and strictly monotone on each branch, so the conditions define open nonempty sets.
+\end{proof}
+
+Let $\Delta=\max_i\abs{\abs{q_i}-k_*}$. We use the word \emph{admissible} for the triangular and rectangular cells of Lemma~\ref{lem:cells} with $d_i\in[0.95,1.05]$, in the cases of Table~\ref{tab:numbers}; for stress-free plates and rectangular cells we require $\tau<\tau_\times$. In the following statements on stability and reduction we also require $\mu$ to be sufficiently small, for rectangles depending on the number $\eta$ of Lemma~\ref{lem:margin}, and in particular
+\begin{equation}\label{small}
+ 10^7\Delta+1.1\mu\le2\eta .
+\end{equation}
+The range in Appendix~\ref{app:explicit} suffices. For stress-free plates this condition becomes more restrictive as $\tau$ approaches $\tau_\times$. The reciprocal lattice $\Lambda$ of a cell contains $\Lambda_0=\Z q_A+\Z q_B$. For a triangular cell $\Lambda=\Lambda_0$. For a rectangle
+\[
+ \Lambda=\Big\{\Big(\frac{2\pi m}{L_1},\frac{2\pi n}{L_2}\Big):m,n\in\Z\Big\},\qquad \Lambda_0=\{m+n\text{ even}\},
+\]
+since $(m,n)=\frac{m+n}2(2,0)+n(-1,1)$ for even $m+n$. The elements of $\Lambda\setminus\Lambda_0$ belong to the additional modes. Let
+\begin{equation}\label{halfshift}
+ \mathcal T:\ \text{translation by }(\tfrac12L_1,\tfrac12L_2).
+\end{equation}
+It multiplies the mode $(m,n)$ by $(-1)^{m+n}$. So its fixed space consists exactly of the fields without additional modes, and these are the fields that are periodic with respect to the triangular cell.
+
+For $q\in\Lambda$ let $\bar q$ be the corresponding vector for the regular cell with $\abs{q_i}=k_*$. The linear map $\bar q\mapsto q$ is within $C\Delta$ of a rotation. In $\Lambda_0$ the values of $\abs{\bar q}^2/k_*^2$ are $j^2-jn+n^2$, that is, $0,1,3,4,\ldots$ In a rectangle
+\[
+ \abs{\bar q}^2=\tfrac14k_*^2N,\qquad N=m^2+3n^2 .
+\]
+For $m+n$ odd, the values $N<12$ are $1,3,7,9$, attained by $2,2,4,2$ vectors: $(\pm1,0)$, $(0,\pm1)$, $(\pm2,\pm1)$, $(\pm3,0)$. So for small $\mu$ every vector of $\Lambda$ belongs to one of three classes:
+\begin{enumerate}[label=(\Alph*),leftmargin=*]
+\item $q=0$ and the six \emph{primary} vectors $\pm q_A,\pm q_B,\pm q_C$;
+\item the ten \emph{low additional} vectors of a rectangle with $N\in\{1,3,7,9\}$;
+\item all others, which have length at least $8.6$ if $k_*=5$, and at least $8.2$ at the minimum.
+\end{enumerate}
+
+\begin{lemma}\label{lem:margin}
+Define $\eta=1$ for rigid plates and $\eta=\min\{1,G_7/12\}$ for stress-free plates and rectangular cells. Under the condition \eqref{small}, with $\Delta$ small, $R_c(\abs q,\tau)-R\ge10\eta$ for all low additional vectors $q$.
+\end{lemma}
+\begin{proof}
+For $\Delta=0$ and $R=R_*$ Proposition~\ref{prop:addthr} gives at least $12\eta$. For all $\Delta$ we compare the quotients \eqref{quotient} at $k$ and at $\bar k$ with $\ee^{-\delta}\le k/\bar k\le\ee^{\delta}$, where $\delta\le C\Delta$. By the spectral theorem $K$ and $K_1$ change at most by factors $\ee^{\pm2\delta}$. So each term in the numerator changes by a factor between $\ee^{-4\delta}$ and $\ee^{4\delta}$, and the denominator by one between $\ee^{-2\delta}$ and $\ee^{2\delta}$. Hence $\ee^{-6\delta}\le R_c(k)/R_c(\bar k)\le\ee^{6\delta}$. The reference values are below $20000$. One can take $\delta=20\Delta$ (Appendix~\ref{app:explicit}). So the thresholds change by at most $20000(\ee^{120\Delta}-1)\le10^7\Delta$, and $R$ changes by at most $1.1\mu$. The sum is at most $2\eta$.
+\end{proof}
+
+\begin{proposition}[First instability of the cell]\label{prop:first}
+Fix an admissible cell, chosen for the excess $\mu$ and satisfying \eqref{small}, and let the Rayleigh number $R'$ in the linearised equations vary in $0\le R'\le R_*+1.1\mu$. Conduction is linearly stable for $R'<\min_iR_c(\abs{q_i})$, and is neutral with respect to the waves of smallest $R_c(\abs{q_i})$ at equality. For stress-free plates this refers to flows without mean horizontal motion. All modes of the classes (B) and (C) are damped in the whole range of $R'$.
+\end{proposition}
+\begin{proof}
+At $R'=0$ the momentum equation is not forced and decays, and then the temperature decays. In each mode the linear operator is negative self-adjoint diffusion plus a bounded perturbation that depends continuously on $R'$ (for $\In=0$ after elimination of the velocity). Hence its spectrum in $\Ree\lambda\ge-1$ stays in a bounded set for bounded $R'$, consists of eigenvalues of finite multiplicity and depends continuously on $R'$. An instability can only arise through an eigenvalue on the imaginary axis. All values of $R'$ considered are below $6061$. By Lemma~\ref{lem:osc} the eigenvalue is then zero, and Lemma~\ref{lem:quotient} gives $R'\ge R_c(\abs q)$. For the class (B) this is excluded by Lemma~\ref{lem:margin}: $R_c(\abs q)$ exceeds $R$ by at least $10\eta$, and $R_*+1.1\mu\le R+0.1\mu<R+10\eta$. For the class (C) it is excluded by $R_c(k)\ge L_k^2$, which is above $7000$ for $k\ge8.6$ and above $5900$ for $k\ge8.2$, more than the bounds for $R_*$ in the respective rows of Table~\ref{tab:numbers}.
+\end{proof}
+The proposition is not used below. It justifies the words \emph{threshold} and \emph{onset}. In a rectangle with \eqref{rectcells} the first instability is at $R-\mu d_2$. The condition \eqref{small} cannot be dropped. For stress-free plates and the regular rectangle, choose $\tau<\tau_\times$ with $G_7=\mu/2$. Then the modes with $N=7$ are neutral already at $R'=R_*+\mu/2$. What is used below are the quantitative decay estimates of the next section.

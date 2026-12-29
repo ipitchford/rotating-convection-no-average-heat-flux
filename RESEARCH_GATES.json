@@ -1,0 +1,211 @@
+{
+ "schemaVersion": "1.0",
+ "note": "Compiled at publication from Section 1.5 of the paper and the searches of December 2026. The comparison rests on searches of limited scope; it is not a proof of novelty. Limits: zbMATH and MathSciNet were not searched; most hits were judged by title or abstract. The thesis of Clune (1993) has not been read; it is credited through the survey of Krupa (1997). Clune and Knobloch (1993) and Busse and Heikes (1980) were consulted in abstract or metadata only. Küppers and Lortz (1969) and Takens (1994) are cited through later work. Other sources were read in the relevant parts.",
+ "contributionMap": [
+  {
+   "claim": "For the rotating Boussinesq equations the long-time mean of the heat transport does not exist for an open set of initial states; the exact interval of limit points",
+   "unit": "statement",
+   "paperLocation": "Theorems A and C",
+   "searches": [
+    {
+     "date": "2026-12-29",
+     "query": "time average heat transport does not converge convection",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    },
+    {
+     "date": "2026-12-29",
+     "query": "Nusselt number long-time average existence",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    },
+    {
+     "date": "2026-12-29",
+     "query": "historic behavior rotating convection",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    },
+    {
+     "date": "2026-12-29",
+     "query": "heteroclinic cycle Boussinesq time averages",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    }
+   ],
+   "closestPriorWork": "Doering and Constantin (2001) allow for the case that the limit does not exist and use an upper limit. Krupa (1997) describes the cycle in rotating convection and, separately, the failure of averages along such cycles, and does not combine them. No earlier proof was found.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "Unequal wavelengths make the switching rolls carry different heat while the connections stay protected",
+   "unit": "method",
+   "paperLocation": "Sections 4, 7 and 9",
+   "searches": [
+    {
+     "date": "2026-12-29",
+     "query": "detuned hexagonal lattice heteroclinic cycle convection",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    },
+    {
+     "date": "2026-12-29",
+     "query": "anisotropy Küppers-Lortz heat transport rolls",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    }
+   ],
+   "closestPriorWork": "Chossat, Krupa, Melbourne and Scheel (1999) state that the cycle persists under perturbations that preserve the lattice. No use for the heat current was found.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "A proof in the full equations, with all phases and all Fourier modes of a rectangle, and explicit inequalities for rigid plates",
+   "unit": "statement",
+   "paperLocation": "Theorem B; Sections 3, 5, 6 and 8",
+   "searches": [
+    {
+     "date": "2026-12-29",
+     "query": "robust heteroclinic cycle rotating convection proof rigid plates",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    },
+    {
+     "date": "2026-12-29",
+     "query": "Küppers-Lortz instability rigorous",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    }
+   ],
+   "closestPriorWork": "Goldstein, Knobloch and Silber (1992): amplitude equations, connections, coefficients for stress-free plates. Clune (1993, not read): coefficients for rigid plates, according to Krupa. Chossat and others (1999): the attracting cycle for stress-free plates as a starting point.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "Rolls in three directions replace one another in a rotating layer",
+   "unit": "object",
+   "paperLocation": "Section 1.5",
+   "searches": [
+    {
+     "date": "2026-12-29",
+     "query": "Küppers-Lortz instability heteroclinic cycle",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    }
+   ],
+   "closestPriorWork": "Küppers and Lortz (1969); Busse and Heikes (1980); Goldstein, Knobloch and Silber (1992); Clune (1993). Not new.",
+   "verdict": "known-cited"
+  },
+  {
+   "claim": "Time averages along orbits that approach such a cycle do not converge; the limit points form a polygon",
+   "unit": "object",
+   "paperLocation": "Section 1.5",
+   "searches": [
+    {
+     "date": "2026-12-29",
+     "query": "time averages heteroclinic attractors",
+     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+    }
+   ],
+   "closestPriorWork": "Gaunersdorfer (1992); Gaunersdorfer and Hofbauer (1995); Takens (1994); Labouriau and Rodrigues (2017). For geometric Lorenz flows, Kiriki, Li and Soma. Not new.",
+   "verdict": "known-cited"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "M. Krupa, Robust heteroclinic cycles, J. Nonlinear Sci. 7 (1997)",
+   "usedFor": "credit for the cycle and for the thesis of Clune; averages along cycles",
+   "readWhat": "Sections 2, 7 and 10",
+   "date": "2026-12-29",
+   "evidenceLocator": "https://doi.org/10.1007/BF02677976"
+  },
+  {
+   "citation": "C. R. Doering, P. Constantin, On upper bounds for infinite Prandtl number convection with or without rotation, J. Math. Phys. 42 (2001)",
+   "usedFor": "definition of the mean heat transport",
+   "readWhat": "Section 2, equations (2.21) to (2.23)",
+   "date": "2026-12-29",
+   "evidenceLocator": "https://doi.org/10.1063/1.1336157"
+  },
+  {
+   "citation": "A. Gaunersdorfer, Time averages for heteroclinic attractors, SIAM J. Appl. Math. 52 (1992)",
+   "usedFor": "averages along cycles",
+   "readWhat": "Section 2, Lemma 1 and Theorem 1, in the working-paper version",
+   "date": "2026-12-29",
+   "evidenceLocator": "https://doi.org/10.1137/0152085"
+  },
+  {
+   "citation": "J. Guckenheimer, P. Holmes, Structurally stable heteroclinic cycles, Math. Proc. Cambridge Philos. Soc. 103 (1988)",
+   "usedFor": "the cycle in the real system",
+   "readWhat": "Theorems A and B",
+   "date": "2026-12-29",
+   "evidenceLocator": "https://doi.org/10.1017/S0305004100064732"
+  },
+  {
+   "citation": "H. F. Goldstein, E. Knobloch, M. Silber, Planform selection in rotating convection: hexagonal symmetry, Phys. Rev. A 46 (1992)",
+   "usedFor": "amplitude equations and connections",
+   "readWhat": "relevant parts, in an indexed scan",
+   "date": "2026-12-29",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevA.46.4755"
+  },
+  {
+   "citation": "T. Clune, E. Knobloch, Pattern selection in rotating convection with experimental boundary conditions, Phys. Rev. E 47 (1993)",
+   "usedFor": "comparison; no theorem used",
+   "readWhat": "abstract only",
+   "date": "2026-12-29",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevE.47.2536"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "Stability is stability within one periodic cell.",
+   "closingQuestion": "Does the switching survive in a cell that is many wavelengths long?",
+   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "Longer cells admit more modes, and Proposition 1.1 shows that such modes can destroy the cycle.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Side walls and noise are not covered.",
+   "closingQuestion": "Do they bound the duration of the visits and so restore the average?",
+   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "The connections are protected by exact periodicity and by the equality of the two plates.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The regime is extremely close to onset and the cell is tuned to the excess.",
+   "closingQuestion": "Is there a fixed cell and a moderate Rayleigh number with the same behaviour?",
+   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "The proof is a reduction near onset; other methods would be needed.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The thesis of Clune (1993) has not been read.",
+   "closingQuestion": "Does it already treat the heat transport of the switching state?",
+   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "No open copy was found.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Both sets of programs use the same library for ball arithmetic.",
+   "closingQuestion": "Do the inequalities hold when recomputed with another library?",
+   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "A further implementation has not been written.",
+   "whyNotClosedNow": ""
+  }
+ ],
+ "extensionScout": {
+  "by": "Evidence Press (AI-assisted)",
+  "date": "2026-12-29",
+  "proposals": [
+   "an ordinary rectangle with all its modes",
+   "vanishing inertia, stress-free plates and a minimum of the neutral curve",
+   "an explicit range of mu",
+   "larger cells and noise"
+  ],
+  "actions": [
+   "the first three were carried out and are parts of the theorems",
+   "the last is not pursued in this release"
+  ]
+ }
+}

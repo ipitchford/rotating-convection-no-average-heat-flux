@@ -1,0 +1,17 @@
+python 3.13.5 python-flint 0.9.0 FLINT 3.6.0
+ACCEPTED  undamaged piece at tau=100
+ACCEPTED  undamaged pieces at tau=95, 105
+ACCEPTED  undamaged slip piece
+REJECTED  neutral R shifted by 1e-6                            fourth boundary condition fails
+REJECTED  tau=106 against strip bounds                         R=[4989.2 +/- 0.0618] not in (4512.00,4945.00)
+REJECTED  rotation reversed (b and c exchange)                 b=[2.0162 +/- 7.33e-5] not in ([0.600000 +/- 3e-11],[0.850000 +/- 3e-11])
+REJECTED  1/Pr allowed up to 1/2                               b=[0.5095 +/- 4.23e-5] not in ([0.600000 +/- 3e-11],[0.850000 +/- 3e-11])
+REJECTED  false claim b<.80 at tau=95                          b=[0.8191 +/- 5.63e-5] not in ([0.600000 +/- 3e-11],[0.800000 +/- 3e-11])
+REJECTED  false claim R_c'>95 at tau=105                       Rk=[94.89 +/- 5.59e-3] not in (95.0000,211.000)
+REJECTED  piece too wide (radius .02) for the remainder        leading term in denominator is not nonzero
+REJECTED  rigid bounds applied to slip plates                  R=[5643.7 +/- 0.0845] not in (4512.00,4945.00)
+ACCEPTED  undamaged central example
+REJECTED  left null vector without reversal S in example       (c-1)/(1-b)=[4.1215808 +/- 3.84e-8] not in ([4.01905 +/- 3.71e-6],[4.01905 +/- 3.69e-6])
+REJECTED  second-harmonic (A,A|-A) term dropped in example     (c-1)/(1-b)=[4.0232163 +/- 4.31e-8] not in ([4.01905 +/- 3.71e-6],[4.01905 +/- 3.69e-6])
+damage controls: ALL REJECTED
+wall 1.8 s, peak RSS of largest process 30 MB

@@ -1,0 +1,11 @@
+python 3.13.5 python-flint 0.9.0 FLINT 3.6.0
+min p_i rigid 1.5729166666666667
+min p_i slip 1.5863874345549738
+width/mu lower bound 4.7996e-06
+relative width lower bound 0.01523670386017577
+onset rigid5 oscillatory bound [6075.9604 +/- 4.36e-5] other waves [7027.4026 +/- 2.60e-5]
+onset minimum oscillatory bound [5321.1390 +/- 3.31e-5] other waves [5945.8911 +/- 9.11e-6]
+onset slip5 oscillatory bound [6075.9604 +/- 4.36e-5] other waves [7027.4026 +/- 2.60e-5]
+inf over k of second-eigenvalue bound [10520.182 +/- 1.69e-4]
+arithmetic: ALL TESTS PASSED
+wall 0.0 s, peak RSS of largest process 28 MB

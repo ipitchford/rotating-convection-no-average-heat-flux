@@ -1,0 +1,7 @@
+tie, slopes, slope ratio [103.93612930941 +/- 4.44e-12] [-92.5191099025 +/- 4.90e-11] [60.9037770871 +/- 1.49e-11] [-0.658283214693 +/- 6.02e-14]
+g, scaled cross/g, mass at Bernstein control [1.22543478369 +/- 3.12e-12] [0.929697270565 +/- 2.31e-13] [1.04039127075 +/- 2.59e-12]
+g, scaled cross/g, mass at Bernstein control [1.22418854560 +/- 2.57e-12] [0.625327372864 +/- 1.55e-13] [1.05739940527 +/- 2.94e-12]
+g, scaled cross/g, mass at Bernstein control [1.21172616470 +/- 2.99e-12] [0.329657852875 +/- 3.64e-13] [1.07440753979 +/- 3.29e-12]
+REJECTED cap .92 at .02
+REJECTED cap .93 at zero
+PASS tie

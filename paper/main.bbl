@@ -1,0 +1,155 @@
+\begin{thebibliography}{10}
+
+\bibitem{BusseHeikes}
+F.~H. Busse and K.~E. Heikes.
+\newblock Convection in a rotating layer: a simple case of turbulence.
+\newblock {\em Science}, 208:173--175, 1980.
+\newblock \href {https://doi.org/10.1126/science.208.4440.173}
+  {\path{doi:10.1126/science.208.4440.173}}.
+
+\bibitem{CKMS}
+Pascal Chossat, Martin Krupa, Ian Melbourne, and Arnd Scheel.
+\newblock Magnetic dynamos in rotating convection---a dynamical systems
+  approach.
+\newblock {\em Dynamics of Continuous, Discrete and Impulsive Systems},
+  5:327--340, 1999.
+
+\bibitem{Clune}
+T.~Clune.
+\newblock {\em Pattern selection in convective systems}.
+\newblock PhD thesis, University of California, Berkeley, 1993.
+
+\bibitem{CluneKnobloch}
+Thomas Clune and Edgar Knobloch.
+\newblock Pattern selection in rotating convection with experimental boundary
+  conditions.
+\newblock {\em Physical Review E}, 47:2536--2550, 1993.
+\newblock \href {https://doi.org/10.1103/PhysRevE.47.2536}
+  {\path{doi:10.1103/PhysRevE.47.2536}}.
+
+\bibitem{Ding}
+Zijing Ding, Xiaowei Jin, Hui Li, and Baole Wen.
+\newblock Rigorous {$\mathrm{Ra}^{2/5}$} bound on heat transport in stress-free
+  {Rayleigh--B{\'e}nard} convection.
+\newblock Preprint, 2026.
+\newblock arXiv:2612.03184.
+
+\bibitem{DoeringConstantin}
+Charles~R. Doering and Peter Constantin.
+\newblock On upper bounds for infinite {Prandtl} number convection with or
+  without rotation.
+\newblock {\em Journal of Mathematical Physics}, 42:784--795, 2001.
+\newblock \href {https://doi.org/10.1063/1.1336157}
+  {\path{doi:10.1063/1.1336157}}.
+
+\bibitem{FoiasRosaTemam}
+Ciprian Foias, Ricardo M.~S. Rosa, and Roger~M. Temam.
+\newblock Convergence of time averages of weak solutions of the
+  three-dimensional {Navier--Stokes} equations.
+\newblock {\em Journal of Statistical Physics}, 160:519--531, 2015.
+\newblock arXiv:1411.3391.
+\newblock \href {https://doi.org/10.1007/s10955-015-1248-3}
+  {\path{doi:10.1007/s10955-015-1248-3}}.
+
+\bibitem{FoldesPark}
+Juraj F{\"o}ldes and Jun~Hyun Park.
+\newblock A lower bound on the {Nusselt} number in stochastically forced
+  {Rayleigh--B{\'e}nard} convection.
+\newblock Preprint, 2026.
+\newblock arXiv:2611.32984.
+
+\bibitem{Gaunersdorfer}
+Andrea Gaunersdorfer.
+\newblock Time averages for heteroclinic attractors.
+\newblock {\em SIAM Journal on Applied Mathematics}, 52:1476--1489, 1992.
+\newblock \href {https://doi.org/10.1137/0152085} {\path{doi:10.1137/0152085}}.
+
+\bibitem{GaunersdorferHofbauer}
+Andrea Gaunersdorfer and Josef Hofbauer.
+\newblock Fictitious play, {Shapley} polygons, and the replicator equation.
+\newblock {\em Games and Economic Behavior}, 11:279--303, 1995.
+\newblock \href {https://doi.org/10.1006/game.1995.1052}
+  {\path{doi:10.1006/game.1995.1052}}.
+
+\bibitem{GKS}
+H.~F. Goldstein, E.~Knobloch, and M.~Silber.
+\newblock Planform selection in rotating convection: Hexagonal symmetry.
+\newblock {\em Physical Review A}, 46:4755--4761, 1992.
+\newblock \href {https://doi.org/10.1103/PhysRevA.46.4755}
+  {\path{doi:10.1103/PhysRevA.46.4755}}.
+
+\bibitem{GuckenheimerHolmes}
+John Guckenheimer and Philip Holmes.
+\newblock Structurally stable heteroclinic cycles.
+\newblock {\em Mathematical Proceedings of the Cambridge Philosophical
+  Society}, 103:189--192, 1988.
+\newblock \href {https://doi.org/10.1017/S0305004100064732}
+  {\path{doi:10.1017/S0305004100064732}}.
+
+\bibitem{Henry}
+Daniel Henry.
+\newblock {\em Geometric theory of semilinear parabolic equations}, volume 840
+  of {\em Lecture Notes in Mathematics}.
+\newblock Springer, 1981.
+\newblock \href {https://doi.org/10.1007/BFb0089647}
+  {\path{doi:10.1007/BFb0089647}}.
+
+\bibitem{Arb}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Transactions on Computers}, 66:1281--1292, 2017.
+\newblock \href {https://doi.org/10.1109/TC.2017.2690633}
+  {\path{doi:10.1109/TC.2017.2690633}}.
+
+\bibitem{KirikiLiSoma}
+Shin Kiriki, Ming-Chia Li, and Teruhiko Soma.
+\newblock Geometric {Lorenz} flows with historic behavior.
+\newblock {\em Discrete and Continuous Dynamical Systems}, 36:7021--7028, 2016.
+\newblock arXiv:1511.05257.
+\newblock \href {https://doi.org/10.3934/dcds.2016105}
+  {\path{doi:10.3934/dcds.2016105}}.
+
+\bibitem{Krupa}
+M.~Krupa.
+\newblock Robust heteroclinic cycles.
+\newblock {\em Journal of Nonlinear Science}, 7:129--176, 1997.
+\newblock \href {https://doi.org/10.1007/BF02677976}
+  {\path{doi:10.1007/BF02677976}}.
+
+\bibitem{KuppersLortz}
+G.~K{\"u}ppers and D.~Lortz.
+\newblock Transition from laminar convection to thermal turbulence in a
+  rotating fluid layer.
+\newblock {\em Journal of Fluid Mechanics}, 35:609--620, 1969.
+\newblock \href {https://doi.org/10.1017/S0022112069001327}
+  {\path{doi:10.1017/S0022112069001327}}.
+
+\bibitem{LabouriauRodrigues}
+Isabel~S. Labouriau and Alexandre A.~P. Rodrigues.
+\newblock On {Takens'} last problem: tangencies and time averages near
+  heteroclinic networks.
+\newblock {\em Nonlinearity}, 30:1876--1910, 2017.
+\newblock arXiv:1606.07017.
+\newblock \href {https://doi.org/10.1088/1361-6544/aa64e9}
+  {\path{doi:10.1088/1361-6544/aa64e9}}.
+
+\bibitem{Takens}
+Floris Takens.
+\newblock Heteroclinic attractors: time averages and moduli of topological
+  conjugacy.
+\newblock {\em Boletim da Sociedade Brasileira de Matem{\'a}tica}, 25:107--120,
+  1994.
+\newblock \href {https://doi.org/10.1007/BF01232938}
+  {\path{doi:10.1007/BF01232938}}.
+
+\bibitem{Welter}
+Roland Welter.
+\newblock Rotating {Rayleigh--B{\'e}nard} convection: attractors, bifurcations,
+  and heat transport via a {Galerkin} hierarchy.
+\newblock {\em SIAM Journal on Applied Dynamical Systems}, 24:1851--1890, 2025.
+\newblock arXiv:2402.14724.
+\newblock \href {https://doi.org/10.1137/24M1641245}
+  {\path{doi:10.1137/24M1641245}}.
+
+\end{thebibliography}

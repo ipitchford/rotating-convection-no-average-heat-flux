@@ -1,0 +1,21 @@
+Fonts embedded in the PDF file of the paper
+
+paper/main.pdf embeds subsets of the following fonts. They are not covered by LICENSE and keep their own licences.
+Everything else in the archive is under CC0 1.0 (../LICENSE).
+
+Latin Modern (LMRoman, LMSans, LMMono, LMMathItalic, LMMathSymbols, LMMathExtension), the text and mathematics fonts of
+the paper. Copyright 2003--2009 by B. Jackowski and J. M. Nowacki (on behalf of TeX Users Groups). Released under the
+GUST Font License, a licence based on the LaTeX Project Public License (LPPL). The licence text is distributed with the
+fonts, in the Latin Modern package on CTAN (fonts/lm). It is not copied into this archive.
+
+The AMS fonts MSBM10 and EUFM10. Copyright 2001--2009 by the American Mathematical Society, with Reserved Font Names.
+Released under the SIL Open Font License, version 1.1; the licence text is distributed with the fonts, in the amsfonts
+package on CTAN (fonts/amsfonts). It is not copied into this archive.
+
+RSFS10, a formal script font designed by Ralph Smith. Its README on CTAN (fonts/rsfs) allows the files to be used and
+distributed, and asks that modified files change the name and give credit to the original author.
+
+DejaVu Sans, used for the labels in Figure 1. Its glyphs come from the Bitstream Vera fonts, copyright 2003 by Bitstream,
+Inc., with changes that the DejaVu project placed in the public domain. The Bitstream Vera licence allows the fonts to be
+used, embedded and distributed freely, and asks that modified fonts change the name. The licence text is distributed with
+the fonts (https://dejavu-fonts.github.io/License.html). It is not copied into this archive.

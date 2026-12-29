@@ -1,0 +1,47 @@
+\section{The cycle}\label{sec:cycle}
+We work with \eqref{main}. Let $r_i=\abs{z_i}$. As long as $r_i>0$,
+\begin{equation}\label{log}
+ (\log r_i)^{\textstyle\cdot}=d_i-r_i^2-b\,r_{i-1}^2-c\,r_{i+1}^2+O_\eps ,
+\end{equation}
+where $O_\eps$ stands for a quantity of absolute value at most $\eps$. A nonzero amplitude does not vanish in finite time. By Proposition~\ref{prop:numbers}, in all cases
+\begin{equation}\label{bc}
+ 0.1<b<0.85,\qquad c>1.9,\qquad 2.35<b+c<4,\qquad c+\tfrac32b\ge2.8 .
+\end{equation}
+For rigid plates the last inequality is $1.9+0.9$. For stress-free plates $c+\frac32b\ge(b+c)+\frac12b>2.85$.
+
+\begin{lemma}[Trapping]\label{lem:trap}
+Let $\Sigma=\sum r_i^2$. The set $\frac14\le\Sigma\le4$ is forward invariant, and solutions on its boundary enter the interior.
+\end{lemma}
+\begin{proof}
+By \eqref{log}, $\frac12\dot\Sigma=\sum d_ir_i^2-\mathsf q+O_\eps\Sigma$ with $\mathsf q=\sum r_i^4+(b+c)\sum_{i<j}r_i^2r_j^2$. Since $2\le b+c\le4$ and $\sum_{i<j}r_i^2r_j^2\le\Sigma^2/3$, we have $\Sigma^2\le\mathsf q\le2\Sigma^2$. At $\Sigma=\frac14$ the derivative is at least $0.95\cdot\frac14-\frac18-\eps>0$, at $\Sigma=4$ at most $4.2-16+4\eps<0$.
+\end{proof}
+
+\begin{lemma}[Rolls]\label{lem:rolls}
+On each axis $\C e_i$ the stationary points of \eqref{main} in the annulus $\frac14\le\Sigma\le4$ form one circle $\mathcal C_i$, of radius $\varrho_i$ with $\abs{\varrho_i^2-d_i}\le\eps$. The linearisation at a point of $\mathcal C_i$ has the eigenvalue $0$ along the circle, a real eigenvalue within $5\eps$ of $-2d_i$ in the radial direction, and acts on $\C e_{i+1}$ and $\C e_{i-1}$ as multiplication by real numbers $e_i$ and $-s_i$ with
+\begin{equation}\label{rates}
+ \abs{e_i-(d_{i+1}-b\,d_i)}\le5\eps,\qquad \abs{s_i-(c\,d_i-d_{i-1})}\le5\eps .
+\end{equation}
+We have $e_i\ge0.05$, $s_i\ge0.75$, $s_i>1.1\,e_i$, and $p_i:=s_i/e_{i+1}>\frac32$.
+\end{lemma}
+\begin{proof}
+On the axis the phase is constant by Lemma~\ref{lem:form}(a). The radius satisfies $\dot r=r(d_i-r^2)+\mathcal R$ with $\abs{\mathcal R}\le\eps r$, $\abs{\mathcal R'}\le\eps$. For $r\ge\frac12$ the function $d_i-r^2+\mathcal R/r$ has derivative at most $-1+4\eps<0$, it is positive at $r^2=d_i-2\eps$ and negative at $d_i+2\eps$. So it has one zero, and there $\abs{r^2-d_i}\le\eps$. The derivatives of the leading part of \eqref{main} at this point are $d_i-3\varrho_i^2$ in the radial direction, $d_{i+1}-b\varrho_i^2$ on $\C e_{i+1}$ and $d_{i-1}-c\varrho_i^2$ on $\C e_{i-1}$; note that the wave $i$ precedes $i+1$ and follows $i-1$. The remainder changes them by at most $\eps$, and $c\le3$. The transverse derivatives are real numbers by Lemma~\ref{lem:form}(b).
+
+With $0.95\le d_i\le1.05$: $e_i\ge0.95-0.85\cdot1.05-5\eps>0.05$. For rigid plates $s_i\ge1.9\cdot0.95-1.05-5\eps>0.75$ and $e_i\le1.05-0.6\cdot0.95+5\eps<0.49$; for stress-free plates $s_i\ge2.25\cdot0.95-1.05-5\eps>1.08$ and $e_i\le1.05-0.1\cdot0.95+5\eps<0.96$. So $s_i>1.1e_i$ in all cases. Finally $e_{i+1}$ is close to $d_{i+2}-b\,d_{i+1}=d_{i-1}-b\,d_{i+1}$, and
+\[
+ s_i-\tfrac32e_{i+1}\ge c\,d_i+\tfrac32b\,d_{i+1}-\tfrac52d_{i-1}-13\eps\ge0.95\,(c+\tfrac32b)-2.625-13\eps\ge0.035-13\eps>0
+\]
+by \eqref{bc}.
+\end{proof}
+
+\begin{proposition}[Connections]\label{prop:connect}
+For each $i$ and each choice of the phases of $z_i$ and $z_{i+1}$ there is, up to a shift of time, exactly one solution with these phases and with $z_{i-1}=0$, $z_i,z_{i+1}\ne0$, which converges to a point of $\mathcal C_i$ as $t\to-\infty$. It converges to a point of $\mathcal C_{i+1}$ as $t\to\infty$, and remains in the annulus of Lemma~\ref{lem:trap}.
+\end{proposition}
+\begin{proof}
+Let $j=i+1$. The plane $z_{i-1}=0$ is invariant and the phases in it are constant, so we have a system for $(r_i,r_j)$ in the quadrant $r_i,r_j\ge0$. At $(\varrho_i,0)$ it has the eigenvalues $\approx-2d_i$ along the axis and $e_i>0$ transversally. The unstable manifold theorem gives one orbit leaving into the open quadrant, unique up to time shift. It starts in the interior of the annulus and stays there. Consider $\Psi=d_j^{-1}\log r_j-d_i^{-1}\log r_i$. In \eqref{log} the wave $j$ is suppressed by $i$ with the factor $b$, and $i$ by $j$ with the factor $c$. Hence
+\begin{equation}\label{drift}
+ \dot\Psi=\Big(\frac1{d_i}-\frac b{d_j}\Big)r_i^2+\Big(\frac c{d_i}-\frac1{d_j}\Big)r_j^2+O(3\eps)\ \ge\ 0.057\,r_i^2+0.75\,r_j^2-3\eps\ \ge\ 0.01,
+\end{equation}
+since $\frac1{1.05}-\frac{0.85}{0.95}>0.057$, $\frac{1.9}{1.05}-\frac1{0.95}>0.75$ and $r_i^2+r_j^2\ge\frac14$. So $\Psi\to\infty$. As $r_j\le2$, this forces $r_i\to0$. Then $r_j^2\ge\frac14-r_i^2$ stays away from zero, and its equation is asymptotically the one on the axis, which on $r_j>0.4$ points strictly towards $\varrho_j$ outside any neighbourhood of $\varrho_j$. So $r_j\to\varrho_j$.
+\end{proof}
+
+Let $\cyc_0\subset\C^3$ be the union of the three circles and all these connections. All connections from $\mathcal C_i$ are translates of one of them. An orbit with its two end points is a compact arc, and the translations form a compact group. So $\cyc_0$ is compact, and it is invariant. No symmetry between the three waves has been used. The connections persist in the whole range of the $d_i$ because they lie in invariant planes, in which the target is attracting.

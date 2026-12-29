@@ -1,0 +1,96 @@
+\section{An explicit range of the excess}\label{app:explicit}
+We show that all smallness conditions hold for $0<\mu\le10^{-600}\eta^{20}$, where $\eta\in(0,1]$ is the number of Lemma~\ref{lem:margin} for rectangular cells and $\eta=1$ for triangular ones. For rigid plates $\eta=1$. For stress-free plates and rectangles, $\eta=1$ if $\tau\le103.5$, since $G_7$ is decreasing and $G_7(103.5)>15>12$. The powers of ten are deliberately generous. The aim is a chain of estimates that is easy to check, not a good number. We write $\mathbb E$ for the energy norm $E_{k_*}$ on $(W,Y,h)$, with $X=W'/k$ inserted, as in Lemma~\ref{lem:smooth}.
+
+\subsection{Profiles and thresholds near \texorpdfstring{$k_*$}{k*}}\label{app:profiles}
+For $4.77<k<5.01$ and $\sigma<71$ the form \eqref{form} is coercive with constant $\frac15$ on rigid profiles of primary parity with $W(\frac12)=0$. The argument of Section~\ref{sec:strip}(i) applies: the poloidal energy is at least
+\[
+ \Big(\frac{64\pi^4}{k^2}+8\pi^2+k^2\Big)\norm W^2>(18.7)^2\norm W^2,\qquad E(h)^2>(5.71)^2\norm h^2,
+\]
+and $71/(18.7\cdot5.71)<0.67$.
+
+Let $\abs{k-k_*},\abs{\sigma-\sigma_*}\le10^{-10}$. The form depends on $k,\sigma$ through the factors $k^{-2},k^2,\tau/k$ and $\sigma$, and its derivatives up to order three have norm less than $100$ with respect to $\mathbb E$. (Each differentiated factor is paired with $W''/k_*$, $W'$, $k_*W$, $Y'$, $k_*Y$, $h'$ or $k_*h$, all of which are controlled by $\mathbb E$.) The constrained solution $U(k,\sigma)$ of Lemma~\ref{lem:smooth} differs from $U_*$ by at most $5\cdot100\cdot30\cdot2\cdot10^{-10}$, so it has norm less than $31$. Differentiating its test equations $j$ times, we find that its derivatives of order $j$ are bounded by
+\[
+ B_j=500\sum_{l=1}^j\binom jlB_{j-l},\quad B_0=31,\qquad\text{so}\quad B_1<2\cdot10^4,\ B_2<3\cdot10^7,\ B_3<10^{11}.
+\]
+For $f(k,\sigma)=a_{k,\sigma}(SU_*,U(k,\sigma))$ the product rule gives, if we use $100$ also as a bound for the form itself,
+\[
+ \abs{D^jf}\le30\cdot100\sum_{l=0}^j\binom jlB_{j-l},\qquad\text{so}\quad\abs{D^2f}<4.7\cdot10^{10}<10^{12},\quad\abs{D^3f}<7.1\cdot10^{13}<10^{16}
+\]
+in the box. At the base point the left null vector removes the derivative of the profile, so $f_\sigma=-2\sigma_*P<-2\sqrt{4512}\cdot0.01<-1.3$ and $\abs{f_k}\le100\cdot30^2$. On $\abs{k-k_*}\le10^{-50}$, $\abs{\sigma-\sigma_*}\le10^{-16}$ we have $\abs{f_\sigma}>1$ and $\abs{f_k}<10^6$. The change of $f$ in $\sigma$ up to the edges $\sigma=\sigma_*\pm10^{-16}$ is at least $10^{-16}$ and dominates the change in $k$, at most $10^{-44}$. So $f$ has opposite signs at the two edges. With $D=1+10^6$ implicit differentiation gives for the root
+\[
+ \abs{\sigma'}<10^6,\qquad\abs{\sigma''}\le10^{12}D^2<10^{25},\qquad\abs{\sigma'''}\le10^{16}D^3+3\cdot10^{12}D\cdot10^{12}D^2<10^{44}.
+\]
+Since $R_c=\sigma^2$ and $\sigma<71$, for $\abs{k-k_*}\le10^{-50}$
+\begin{equation}\label{A1}
+ \abs{R_c''}<10^{40},\qquad\abs{R_c'''}<10^{47},\qquad\mathbb E(U(k))<40,\qquad\mathbb E(\partial_kU(k))<10^{16}.
+\end{equation}
+For stress-free plates these bounds follow from \eqref{slipprofile}. So $R_c'$ changes by less than $10^{-9}$ on this interval, and at the minimum $R_c''$ changes by less than $10^{-2}$. At the ends of the interval $\abs{R_c-R_*}$ is at least $89\cdot10^{-50}$ if $k_*=5$, and at least $300\cdot10^{-100}$ at the minimum. Both numbers are much larger than $0.15\mu$, so the inversions of Lemma~\ref{lem:cells} take place inside the interval, and we get $\Delta\le\mu$ if $k_*=5$, and $\Delta\le\sqrt\mu$ at the minimum. In all cases $\Delta\le10^{-300}\eta^{10}$.
+
+\subsection{Margin of the additional modes}
+By \eqref{sides} the numbers $2\pi/L_1=\frac12\abs{q_A}$ and $2\pi/L_2=(\abs{q_B}^2-\frac14\abs{q_A}^2)^{1/2}$ change by relative amounts of at most $10\Delta$. So one can take $\delta=20\Delta$ in the proof of Lemma~\ref{lem:margin}, and the thresholds, being below $20000$, change by at most $20000(\ee^{120\Delta}-1)\le10^7\Delta$. Here $10^7\Delta+1.1\mu\le10^{-292}\eta\le2\eta$, which is \eqref{small}, and Lemma~\ref{lem:margin} holds.
+
+\subsection{Constants of the evolution}
+For both kinds of cells the sum over $\Lambda$ is at most the sum over the lattice of a rectangle, where $\omega_q=1+\frac14(m^2+3n^2)$. The square shell $\max(\abs m,\abs n)=j$ contains $8j$ points, and on it $\omega_q\ge1+\frac14j^2$. Hence
+\[
+ \sum_{q\in\Lambda}\omega_q^{-2}\le1+\frac{128}{25}+128\sum_{j\ge2}j^{-3}<39 .
+\]
+Also $60<\alpha_q<90$, so the ratios in \eqref{ratio} are at most $\frac32$, and at $\In=0$ the velocity satisfies $E(u_q)\le40\norm{h_q}$. With \eqref{poincare} and Young's inequality, Lemma~\ref{lem:bilinear} holds with the constant $10^8$ for $\bil$, including $\In=0$, and $10^3$ for $\mathcal D$. By \eqref{common} and \eqref{A1}, $M_i>\frac12$ and $\norm{\Pi}_{\Xs\to\C^3},\norm{\mathsf H}_{\C^3\to\Vs}<10^3$.
+
+In \eqref{gap} we may take $C=10^{16}/\eta$. For the classes (A) and (C) the source term in the proof of Proposition~\ref{prop:gap} contributes at most $200\cdot20\cdot2$ before the projection. For the class (B) we have $L>15$ on the coupled part, and $\mathscr E\le(1+4(80/L)^2)E(F)^2<400E(F)^2$, so $\sqrt{\mathscr E}\le20E(F)$. Conversely
+\[
+ \norm h\le\tfrac12E(h)\le16\,\eta^{-1/2}\sqrt{\mathscr E},\qquad\norm u\le\norm v+9\norm h\le145\,\eta^{-1/2}\sqrt{\mathscr E}.
+\]
+So the constant in \eqref{VtoX} is less than $10^4$. On $[0,t_0]$ the smoothing argument gives $E(F(t_0))\le(t_0^{-1/2}+200\cdot30\cdot2)\norm{F(0)}<10^5\norm{F(0)}$. Hence $\norm{F(t)}\le10^{10}\eta^{-1/2}\ee^{-0.002\,\eta t}\norm{F(0)}$, and a second use of the smoothing argument, started at time $t_0$ as before, gives a constant less than $10^{13}\eta^{-1/2}$. The constant part of $Y$ for stress-free plates has the explicit multiplier $\ee^{-k^2t/\In}$ and satisfies these bounds, as shown in the proof of Proposition~\ref{prop:gap}.
+
+\subsection{The graph}
+Let $\rho=10^{-90}\eta^4$, and let $\chi$ be the $C^7$ cut-off which on $1\le s\le4$ is the normalised integral of $t^7(1-t)^7$ from $(s-1)/3$ to $1$. The proof of Proposition~\ref{prop:graph} uses only seven derivatives. The normalising factor is $15!/(7!)^2=51480$, the sum of the absolute values of the coefficients of the polynomial is $128$, its degree is $14$, and each derivative in $s$ costs a factor $\frac13$ from the change of variable. So the derivative of $\chi$ of order $j$ is bounded by
+\[
+ c_0=1,\qquad c_j=51480\cdot\frac{128}3\Big(\frac{14}3\Big)^{j-1}\quad(1\le j\le7).
+\]
+On the support $\norm Y_\Vs\le2$ the first and second derivatives of $\norm Y_\Vs^2$ are bounded by $4$ and $2$, and higher ones vanish. In the chain rule for $\chi(\norm Y_\Vs^2)$ the terms with $b$ second and $j-2b$ first derivatives are $j!/((j-2b)!\,b!\,2^b)$ in number. So its derivative of order $j$ is bounded by
+\[
+ S_j=\sum_{b=0}^{\lfloor j/2\rfloor}\frac{j!\,4^{j-2b}}{(j-2b)!\,b!}\,c_{j-b}.
+\]
+The source $\zeta\mathcal DY+\bil(Y,Y)$ and its derivatives of orders one and two are bounded by $5\cdot10^8$ there, and the higher ones vanish. Hence, for $j\le6$,
+\[
+ \rho^{-1}\norm{N^{(j)}}\le5\cdot10^8\sum_{r\le\min(j,2)}\binom jrS_{j-r}<2\cdot10^{22}.
+\]
+We use the weaker bound $\norm{N^{(j)}}\le10^{32}\rho=10^{-58}\eta^4$. The seventh derivative exists and is bounded, which is all that is needed of it.
+
+Replace $\xi$ by $10^{-4}\xi$ in \eqref{LP}, so that the first term has norm at most $0.1\abs\xi$. The operator $\mathcal K$ has norm less than $10^{20}\eta^{-2}$ in all the weighted spaces: the slow part gives $10^6/\beta=10^{10}/\eta$, and the fast part, with $\gamma-7\beta\ge0.0013\,\eta$,
+\[
+ 10^{16}\eta^{-1}\int_0^\infty(1+t^{-1/2})\ee^{-0.0013\,\eta t}\dd t\le10^{16}\Big(\frac1{0.0013}+\sqrt{\frac\pi{0.0013}}\Big)\eta^{-2}<10^{19}\eta^{-2}.
+\]
+So \eqref{LP} is a contraction with factor $10^{-38}\eta^2$. The first derivative of the solution in $(\xi,\zeta)$ is therefore bounded by $(0.1+10^{-38})/(1-10^{-38})<0.11$ in its weighted norm. In \eqref{derivatives} for $j=2,3,4,5$ the chain rule has one term for each partition of a set of $j$ elements, that is, $2,5,15,52$ terms. If we let the first derivatives include the parameter $\zeta$ itself, they are bounded by two. So if the lower derivatives are bounded by one, the terms of lower order have norm at most $10^{-38}\cdot52\cdot2^5<10^{-34}$. By induction all derivatives up to order five are bounded by one in their weighted norms, and all derivatives of $\mathcal G$ up to order five are smaller than $10^{-30}$. For the first derivative of $\mathcal G$ only the fast integral contributes, and the source contains the factor $1+0.11$; so it is smaller than $2\cdot10^{-38}\eta^2$. In \eqref{shadow} the variable $\Pi(Y+Z)$ has to be multiplied by $10^4$ to give the argument of $\mathcal G$. So the last term has a Lipschitz constant of at most $10^{16}\eta^{-1}\cdot10^4\cdot2\cdot10^{-38}\eta^2\cdot10^3=2\cdot10^{-15}\eta$, and the integrals one of at most $10^{-38}\eta^2$. So the tracking estimate holds with $C=2\cdot10^{16}/\eta$.
+
+\subsection{Taylor remainder}
+In the original variables $\Gamma(a,\kappa)=\rho\,\mathcal G(10^4a/\rho,\kappa/\rho)$. Each derivative costs a factor of at most $10^4/\rho=10^{94}\eta^{-4}$. For $\abs a\le10^{-5}\rho$ and $\abs\kappa\le\rho$ the vector field is $f=\rho\,\Pi N$, evaluated on the scaled graph. With the same count of partitions as above, its fifth derivative is at most
+\[
+ 52\cdot2^5\cdot10^3\cdot\rho\cdot10^{-58}\eta^4\cdot(10^{94}\eta^{-4})^5<10^{329}\eta^{-12},
+\]
+and the derivatives of lower order are smaller. We use the weaker bound $10^{400}\eta^{-16}$ for all orders up to five. Since $f$ is odd in $a$, we expand its linear part in $a$ to first order in $\kappa$ and its cubic part to order zero. So the error \eqref{taylor} is at most
+\[
+ 10^{405}\eta^{-16}\,\abs a\,(\kappa^2+\abs\kappa\abs a^2+\abs a^4),
+\]
+and its derivative satisfies the same estimate without the factor $\abs a$.
+
+\subsection{Change of the coefficients}
+By Proposition~\ref{prop:graph}(iii) only vectors of $\Lambda_0$ are involved. Rotate the cell so that $q_A$ has the direction of $A$, interpolate linearly between the lengths and $R$ of the regular cell with $R=R_*$ and the actual ones, and let $\mathsf d=\Delta+\mu$. The mode $q=0$, a thermal mean, is treated separately. By the cosine law, near the value $-\frac12$ of the cosine, the finitely many nonzero reciprocal vectors that occur in \eqref{gs}, their lengths (all above $4.7$) and their directions have derivatives of at most $10^4\mathsf d$ along this path. The three primary lengths change by at most $\Delta$, and $\abs{\sigma'}<10^6$ as a function of the length. So the numbers $\sigma,\alpha$ have derivatives of at most $10^9\mathsf d$. By \eqref{A1} the primary profiles have derivatives of at most $10^{20}\mathsf d$ in energy, and $P_i,M_i$ at most $10^{24}\mathsf d$. The forms of the secondary problems are coercive with constant $0.08$, since $C_2<0.77$, $C_1<0.91$. So their inverses are bounded by $100$. In the fixed coordinates $(W,Y,h)$ the product rule for $W'/k$, the rotation terms and $\sigma$ shows that the forms have derivatives of at most $10^9\mathsf d$. One product \eqref{advection}, with the ratios in \eqref{ratio}, is bounded by $100$ with derivative $10^{14}\mathsf d$ for fixed arguments. The primary profiles are bounded by $40$ in energy. Consequently the secondary forces are bounded by $2\cdot100\cdot40^2<10^7$ and have derivatives of at most $10^{30}\mathsf d$. The secondary profiles are bounded by $10^9$ and, by differentiation of the linear equation, have derivatives of at most
+\[
+ 100\,\big(10^{30}+10^9\cdot10^9\big)\mathsf d<10^{34}\mathsf d .
+\]
+The outer products, the test with $SU_i$, the division by $M_i$ and the sum over at most three pairs give a change of less than $10^{100}\mathsf d$ for all linear and cubic coefficients. No derivative of the infinite-dimensional operator with respect to the lattice is used.
+
+\subsection{Conclusion}
+We have $0.07<\sqrt{P/g}<0.21$ and $M/P<300$. Inserting \eqref{scaling}, we may take in Proposition~\ref{prop:reduced}
+\[
+ \eps=10^{420}\eta^{-16}\mu+10^{115}(\Delta+\mu).
+\]
+Here the division by the slow rate has been carried out, with the factor $\abs a$ in \eqref{taylor} retained. For $\mu\le10^{-600}\eta^{20}$ and $\Delta\le10^{-300}\eta^{10}$ we have $\Delta+\mu\le2\cdot10^{-300}\eta^{10}$, so
+\[
+ \eps\le10^{-180}\eta^4+2\cdot10^{-185}\eta^{10}<10^{-179}.
+\] Similarly, the derivatives of the heat current on the graph up to order four are smaller than $10^{400}\eta^{-16}$, and the error in \eqref{Qi}, divided by $\mu$ and including the error of the radius of the roll, is at most
+\[
+ 10^{430}\eta^{-16}\mu+10^{125}(\Delta+\mu)\le10^{-170}\eta^4+2\cdot10^{-175}\eta^{10}<10^{-169}<10^{-9}.
+\]
+Also $\mu/\rho\le10^{-510}\eta^{16}\le1$. On $\abs z\le3$ we have $\abs a\le0.63\cdot10^{-300}\eta^{10}<10^{-5}\rho$, and the point of the graph has $\norm F_\Vs\le1001\,\abs a<\rho/4$. So the cut-off is never active. The strict inequalities used in Sections~\ref{sec:cycle}--\ref{sec:averages} were stated for $\eps\le10^{-12}$. The sizes $h_0$, $\delta_0$, $s_0$ in Section~\ref{sec:attraction} are chosen for fixed parameters and impose no condition on $\mu$. The neighbourhood of $\cyc$ in which the statements hold may shrink as $\mu\to0$. This proves the statements about $\mu_0$ in Theorems~\ref{thm:heat}--\ref{thm:variants}.

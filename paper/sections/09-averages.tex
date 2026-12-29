@@ -1,0 +1,123 @@
+\section{Averages and the heat current}\label{sec:averages}
+Time is now physical time $t$. A visit that lasts $T$ in slow time lasts $T/(\mu P/M)$ in physical time; we use the letter $T_n$ for the physical duration of the $n$-th visit. The flights have bounded duration.
+
+\subsection{Limit points of the averages}
+\begin{proof}[Proof of Theorem~\ref{thm:cycle}\textnormal{(iv)}]
+Let $F:\Vs\to\R^n$ be continuous and invariant under translations. Since translations act transitively on $\mathcal C_i$, $F$ has one value $F_i$ there. Let $X(t)$ be a solution starting in $\mathcal U$ and $\hat X(t)$ its companion on the graph. Both converge to the compact set $\cyc$, so the closures of their orbits are compact, $F$ is uniformly continuous there, and $F(X(t))-F(\hat X(t))\to0$. So we may replace $X$ by $\hat X$.
+
+\emph{One visit.} Let the $n$-th visit, to $\mathcal C_i$, begin at time $t_n$. We claim that
+\begin{equation}\label{onevisit}
+ \int_{t_n}^{t_n+\vartheta}F(\hat X)\dd t=\vartheta F_i+o(T_n)\qquad\text{uniformly for }0\le\vartheta\le T_n .
+\end{equation}
+Given $\nu>0$ there is $\nu'>0$ such that $\abs{F-F_i}<\nu$ where $\abs y+l+v<\nu'$. By \eqref{passage} the time during which $\abs y+l+v\ge\nu'$ is bounded independently of $n$. So the error is at most $\nu T_n+C_\nu$.
+
+\emph{At the end of a visit.} Divide all durations up to the end of the $n$-th visit, to $\mathcal C_i$, by $T_n$. By (iii) the visits $n,n-1,n-2$ have the relative lengths $1$, $1/p_{i-1}$, $1/(p_{i-1}p_{i-2})$ in the limit, and each earlier group of three has another factor $1/(p_1p_2p_3)$. Since $T_m/T_{m+1}\le\frac23+o(1)$, the series are dominated by a geometric one, and limits may be taken term by term. The flights, their number being $n$, and the errors in \eqref{onevisit} contribute $o(T_n)$. The averages at these times therefore converge to
+\[
+ \frac{F_i+F_{i-1}/p_{i-1}+F_{i-2}/(p_{i-1}p_{i-2})}{1+1/p_{i-1}+1/(p_{i-1}p_{i-2})}=V_i ,
+\]
+the common factor $(1-1/(p_1p_2p_3))^{-1}$ having cancelled. This is \eqref{vertices}.
+
+\emph{During a visit.} At time $t_n+\vartheta$ the average is, up to $o(1)$ uniformly in $\vartheta\in[0,T_n]$,
+\[
+ \frac{t_nV_{i-1}+\vartheta F_i}{t_n+\vartheta},
+\]
+a point of the line through $V_{i-1}$ and $F_i$. Since $T_n/t_n$ converges to a positive limit, these points run continuously from $V_{i-1}$ to a point that tends to $V_i$. So the limit points obtained from the visits to $\mathcal C_i$ are exactly the points of $[V_{i-1},V_i]$. The flights add nothing.
+\end{proof}
+
+\begin{remark}\label{rem:triangle}
+Let $F_j$, $j=1,2,3$, now denote the coordinates of the vector of the vertical energies $\int_0^1\abs{w_{q_j}}^2\dd z$, each divided by its value on its own roll. On the roll $j$ all $w_{q_i}$ with $i\ne j$ vanish. So the values on the three rolls are the unit vectors. The matrix with rows $(p_{i-2}p_{i-1},p_{i-2},1)$, placed in the columns $i,i-1,i-2$, has determinant $(p_1p_2p_3-1)^2\neq0$. So the limit set is the boundary of a nondegenerate triangle, for every cell admitted in Theorem~\ref{thm:cycle}, also for the regular triangular one, where $p_i\to(c-1)/(1-b)$ as $\mu\to0$. In the example $\Pran=10$, $\tau=100$ this limit is $4.019046\ldots$ If the three wave vectors have the same length, in a triangular cell or in a rectangle, the three rolls are rotations of one another, as in the proof of Lemma~\ref{lem:equal} below. Then all $Q_i$ are equal and the average heat current converges. If the lengths differ, the order of the $Q_i$ depends on the cell: for $d=(1.045,0.955,0.955)$, for example, \eqref{Qi} gives $Q_1>Q_2=Q_3$.
+\end{remark}
+
+\subsection{The heat carried by the rolls}\label{sec:heat}
+\begin{proposition}\label{prop:heat}
+The heat current $Q_i=1+\ang{w\theta}$ on $\mathcal C_i$ satisfies
+\begin{equation}\label{Qi}
+ Q_i=1+K_H\mu d_i+\mu\,O(\mu+\Delta),
+\end{equation}
+with a constant that is uniform in the parameters, also as $\eta\to0$. We take $\mu_0$ so small that the last term is at most $10^{-9}\mu$.
+\end{proposition}
+\begin{proof}
+Let $q(a,\kappa)$ be the value of $\ang{w\theta}$ at the point $\mathsf Ha+\Gamma(a,\kappa)$. It is a bounded quadratic form composed with a $C^5$ map. It is even under $a\mapsto-a$, since the exchange of the plates changes the signs of $w$ and $\theta$. At $\kappa=0$ the graph is tangent to $\mathsf Ha$. There $\theta=h/\alpha_i$, and the two conjugate waves give
+\[
+ q(a,0)=2\abs{a_i}^2\,\alpha_i^{-1}\int_0^1W_ih_i+O(\abs a^4)=2\abs{a_i}^2P_i\frac{\sigma_i}{\alpha_i}+O(\abs a^4)
+\]
+for $a$ on the axis $i$, by \eqref{PM}. Also $\sigma_i/\alpha_i=R_c(k_i)/R=1-\mu d_i/R$. The quadratic coefficient changes by $O(\kappa)$ with $\kappa$. Insert $\kappa=\mu$ and $\abs{a_i}^2=(\mu P/g)\varrho_i^2=(\mu P/g)(d_i+O(\eps))$, and use $P_i=P+O(\Delta)$. The leading term is $2P^2\mu d_i/g=K_H\mu d_i$.
+
+For rectangular cells and stress-free plates this argument with the cut-off of Section~\ref{sec:reduction} gives a constant that depends on $\eta$. But a roll has no additional modes. It is a stationary, hence bounded and complete, solution in the triangular cell, and its norm is so small that it also lies in the region where the cut-off belonging to $\eta=1$ is inactive. By Proposition~\ref{prop:graph}(ii) it lies on the graph constructed in the triangular cell with $\eta=1$. The argument applied there gives a constant independent of $\eta$.
+\end{proof}
+
+\begin{lemma}\label{lem:equal}
+In a rectangular cell $Q_2=Q_3$.
+\end{lemma}
+\begin{proof}
+A roll in the direction $q_C$ is invariant under all translations $y$ with $q_C\cdot y\in2\pi\Z$. These include the lines orthogonal to $q_C$. So only modes that are integer multiples $nq_C$ occur. Let $\varrho$ be the rotation of the plane that takes $q_C$ to $q_B$. Apply $\varrho$ to the roll, that is, to the positions and to the horizontal velocity. This is a proper rotation, so the result satisfies the equations and the boundary conditions, and since its modes are $nq_B$, it is a field in the same cell. It is stationary, and it has the same norm in $\Vs$, also in the variable $h$, because $\omega_{nq_B}=\omega_{nq_C}$ and $\sigma_{q_B}=\sigma_{q_C}$. By Proposition~\ref{prop:graph}(ii) it lies on the graph. Its only nonzero amplitude is the one of $q_B$, with the same modulus. By Lemma~\ref{lem:rolls} it is a point of the circle of rolls in the direction $q_B$. The mean $\ang{w\theta}$ is not changed by the rotation.
+\end{proof}
+This argument rotates single rolls. The cell itself has no such symmetry, and a reflection would reverse the sense of rotation.
+
+\begin{proof}[Proof of Theorems~\ref{thm:heat} and \ref{thm:tri} for $F=1+\ang{w\theta}$]
+The cells exist and form an open set by Lemma~\ref{lem:cells}. The function $1+\ang{w\theta}$ is continuous on $\Vs$ and translation invariant. By Theorem~\ref{thm:cycle}(iv) the set of limit points is a union of the three segments between the numbers $V_i$, that is, $[\min V_i,\max V_i]$. Each $V_i$ is a convex combination of the $Q_i$, and $Q_i>1$ by \eqref{Qi}. So $m_->1$. Let $\mathsf w=m_+-m_-$. In both theorems $d_3-d_1>0.08$, so by \eqref{Qi} and $K_H>0.00030$
+\begin{equation}\label{spread}
+ Q_3-Q_1\ge(0.08K_H-2\cdot10^{-9})\mu>2.39\cdot10^{-5}\mu .
+\end{equation}
+Also $m_+-1\le\max Q_i-1\le(1.05K_H+10^{-9})\mu$. Dividing numerator and denominator by $K_H\mu$ we get
+\begin{equation}\label{ratioQ}
+ \frac{Q_3-Q_1}{m_+-1}\ge\frac{0.08-7\cdot10^{-6}}{1.05+4\cdot10^{-6}} .
+\end{equation}
+
+\emph{Rectangular cells.} Here $Q_2=Q_3$ by Lemma~\ref{lem:equal}, and $Q_1<Q_3$ by \eqref{spread}, which uses \eqref{rectcells}. Let $w_i$ be the weight of $F_1$ in $V_i$ in \eqref{vertices}, so $V_i=Q_3-w_i(Q_3-Q_1)$. Since all $p_i>\frac32$,
+\[
+ w_1=\frac1{1+1/p_3+1/(p_2p_3)}>\frac9{19},\qquad w_3=\frac1{1+p_1+p_1p_2}<\frac4{19} .
+\]
+By the recursion $V_i=(1-\lambda_i)V_{i-1}+\lambda_iQ_i$ with $\lambda_i\in(0,1)$, the weight of the last visit including all earlier ones, and $Q_2=Q_3>V_i$, we have $V_1<V_2<V_3$. So $[m_-,m_+]=[V_1,V_3]$ and $\mathsf w=(w_1-w_3)(Q_3-Q_1)>\frac5{19}(Q_3-Q_1)$. With \eqref{spread} and \eqref{ratioQ},
+\[
+ \mathsf w>\tfrac5{19}(0.08\cdot0.00030-2\cdot10^{-9})\mu>6.3\cdot10^{-6}\mu,\qquad
+ \frac{\mathsf w}{m_+-1}>\frac5{19}\cdot\frac{0.08-7\cdot10^{-6}}{1.05+4\cdot10^{-6}}>0.0200 .
+\]
+
+\emph{Triangular cells.} Let $\lambda_i$ be as before, that is, $\lambda_i=\lim T_n/(t_n+T_n)$ along the visits to $\mathcal C_i$. Since the durations increase in the limit by factors at least $\frac32$, $\lambda_i\ge(\sum_{j\ge0}(2/3)^j)^{-1}=\frac13$. The recursion gives
+\[
+ \abs{Q_i-V_i}=\frac{1-\lambda_i}{\lambda_i}\abs{V_i-V_{i-1}}\le2\mathsf w .
+\]
+Hence $Q_3-Q_1\le5\mathsf w$, and
+\[
+ \mathsf w>4.7\cdot10^{-6}\mu,\qquad
+ \frac{\mathsf w}{m_+-1}\ge\frac{0.08-7\cdot10^{-6}}{5\,(1.05+4\cdot10^{-6})}>0.0152 .\qedhere
+\]
+\end{proof}
+Since $0.08<d_3-d_1<0.10$, the difference between the heat currents of the strongest and the weakest rolls is, to leading order, $8$ to $10$ per cent of the reference value $K_H\mu$.
+
+\paragraph{The examples.} Let $\Pran=10$, $\tau=100$, $k_*=5$ with rigid plates. As $\mu\to0$,
+\[
+ p_i\to\frac{c\,d_i-d_{i-1}}{d_{i-1}-b\,d_{i+1}},\qquad \frac{Q_i-1}{K_H\mu}\to d_i .
+\]
+Interval evaluation of \eqref{vertices} with the coefficients of Section~\ref{sec:verification} gives Table~\ref{tab:examples}.
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcc}
+\toprule
+ & rectangular cell & triangular cell\\\midrule
+$(d_1,d_2,d_3)$ & $(0.955,\,1.045,\,1.045)$ & $(0.955,\,1,\,1.045)$\\
+$\lim(p_1,p_2,p_3)$ & $(3.3536\ldots,\,6.3724\ldots,\,3.2593\ldots)$ & $(3.0036\ldots,\,5.8837\ldots,\,3.8926\ldots)$\\
+$\lim(V_i-1)/(K_H\mu)$ & $0.97857\ldots,\ 1.02568\ldots,\ 1.04150\ldots$ & $0.97428\ldots,\ 0.99215\ldots,\ 1.03461\ldots$\\
+$\lim(m_+-m_-)/(m_+-1)$ & in $(0.0604167,\,0.0604168)$ & in $(0.05830,\,0.05831)$\\
+$\lim(m_+-m_-)/\mu$ & in $(2.310,\,2.312)\cdot10^{-5}$ & in $(2.215,\,2.216)\cdot10^{-5}$\\
+\bottomrule
+\end{tabular}
+\caption{Two examples with $\Pran=10$, $\tau=100$, rigid plates and $k_*=5$. First the set of limit points as $t\to\infty$ is formed at fixed $\mu$, then $\mu\to0$.}\label{tab:examples}
+\end{table}
+
+\subsection{The two plates and the dissipation}\label{sec:plates}
+\begin{proof}[End of the proofs of Theorems~\ref{thm:heat} and \ref{thm:tri}]
+Let $J(z,t)=\ang{wT-\partial_zT}_h$. By $\nabla\cdot u=0$ and $w=0$ at the plates, $\ang w_h=0$, so $J=\ang{w\theta-\partial_z\theta}_h+1$ and $\int_0^1J\dd z=1+\ang{w\theta}$. The horizontal mean of the heat equation is $\partial_t\ang T_h=-\partial_zJ$. Integrate over $(0,z)$ and over time:
+\begin{equation}\label{conservation}
+ \frac1t\int_0^tJ(z,s)\dd s-\frac1t\int_0^tJ(0,s)\dd s=\frac1t\int_0^z\ang{T(\cdot,0)-T(\cdot,t)}_h\dd z' .
+\end{equation}
+One first integrates from a positive time, where the solution is strong, and then uses Proposition~\ref{prop:wellposed}: the fluxes at the plates are $O(s^{-3/8})$ as $s\to0$. The right side is $O(1/t)$, uniformly in $z$, because $\theta$ is bounded in $L^2$. At $z=0$ and $z=1$ we have $w=0$, so $J=-\ang{\partial_zT}_h$. Integration of \eqref{conservation} over $z$ shows that the averages of $1+\ang{w\theta}$ and of the two plate fluxes differ by $O(1/t)$. They have the same limit points. The instantaneous values may differ.
+
+Multiply the temperature equation by $\theta$ and integrate:
+\[
+ \tfrac12\,\frac{\dd}{\dd t}\ang{\theta^2}=\ang{w\theta}-\ang{\abs{\nabla\theta}^2} .
+\]
+Also $\ang{\abs{\nabla T}^2}=1-2\ang{\partial_z\theta}+\ang{\abs{\nabla\theta}^2}=1+\ang{\abs{\nabla\theta}^2}$, since $\theta$ vanishes at the plates. So the averages of $\ang{\abs{\nabla T}^2}$ and $1+\ang{w\theta}$ also differ by $O(1/t)$.
+\end{proof}
+The averages start at a fixed time. Changing this time by a finite amount does not change the limit points.

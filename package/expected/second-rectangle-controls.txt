@@ -1,0 +1,10 @@
+python 3.13.5 python-flint 0.9.0 FLINT 3.6.0
+ACCEPTED  undamaged tie
+REJECTED  tie bound .93 lowered to .929 | D_Z g_ZB < .93 D_B g: [39.6965659 +/- 2.85e-8] > [39.7263605 +/- 3.99e-8] not proved
+REJECTED  (A,-L|L) dropped in the comparison of slip formulations | two slip formulations: [1.00000000e-30 +/- 3e-43] > [0.215988251 +/- 1.84e-10] not proved
+REJECTED  strip gap h_3 raised from 14 to 40 | R_3-R_4 at tau=[95.000078 +/- 1.26e-7]: [19.5 +/- 0.0292] > 40.0000000 not proved
+REJECTED  minimum bound N=3 raised to 4900 | minimum shell: [4.867e+3 +/- 0.535] > 4900.00000 not proved
+REJECTED  even shell used as an odd one | even shell in place of N=3: [+/- 0.856] > 14.0000000 not proved
+REJECTED  tie primary at non-neutral R | not neutral
+controls: ALL REJECTED
+wall 6.0 s, peak RSS 29 MB
