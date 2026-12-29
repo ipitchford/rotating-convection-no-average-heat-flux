@@ -1,7 +1,7 @@
 # Rotating convection in which the time-averaged heat flux does not converge
 
-Release name: `rotating-convection-no-average-heat-flux` · version 0.1.0-candidate · author: Anonymous (Evidence Press) ·
-doi:[10.5281/zenodo.25748603](https://doi.org/10.5281/zenodo.25748603) (all versions: doi:[10.5281/zenodo.25748602](https://doi.org/10.5281/zenodo.25748602)) · unrefereed: **not peer reviewed**.
+Release name: `rotating-convection-no-average-heat-flux` · version 0.1.1-candidate · author: Anonymous (Evidence Press) ·
+doi:[10.5281/zenodo.25756939](https://doi.org/10.5281/zenodo.25756939) (all versions: doi:[10.5281/zenodo.25748602](https://doi.org/10.5281/zenodo.25748602)) · unrefereed: **not peer reviewed**.
 
 How much heat passes, on average, through a warmed and rotating layer of fluid if one measures for ever? One expects a number. This paper gives an exact case in which there is none: the running average of the heat current rises and falls
 for ever between two different values. Rolls of fluid in three directions replace one another in a fixed order, and each spell eventually lasts longer than the one before. One of the three carries less heat, so the average keeps being pulled. The mechanism requires no chaotic motion.
@@ -34,6 +34,14 @@ All Fourier modes of the cell may be present in the initial state, and no symmet
 The work is AI-assisted: the proof, the paper and the programs were developed with AI systems. It was checked by AI-assisted adversarial review. A reader with no part in the work then read the complete paper, found every theorem supported and recommended minor revision. The author made all requested changes. They include longer arguments for Proposition 1.1, Lemma 10.1 and parts of Appendix A, and they were not read by a further reader. No
 human specialist has read it. **Not peer reviewed; not formally verified.** Clune's thesis of 1993, to which the switching cycle for rigid plates is credited, has not been read. Details: [ASSURANCE.md](ASSURANCE.md).
 
+## Change since version 0.1.0-candidate
+
+Version 0.1.0-candidate (doi:10.5281/zenodo.25748603) contains an incorrect search record. Its file RESEARCH_GATES.json lists ten phrases as search queries, dates them 29 December 2026 and names every service against each of them. None of the ten was sent to any service. They describe topics and were written when the file was compiled. The comparison with earlier work rested on other searches made on the same day.
+
+In this version the file lists as queries only strings that were matched with a logged call that sent them, each with its time, the one service that received it and what the search returned. The other statements about searches, reading and review were compared with the logs and the review reports. Four were changed. All searches for this paper were made on 29 December 2026, and lists of citing papers in Semantic Scholar were used as well. For the survey of Krupa the record now names only the parts whose reading is documented. Two standard references, Henry (1981) and Johansson (2017), were not read again for the comparison. The review made before the paper was written covered nearly hexagonal cells only; the description of the archive and CITATION.cff did not say so.
+
+The theorems, the proofs and the programs are unchanged. Every file in package/ is identical to version 0.1.0-candidate, and the text of the paper differs only in the version and the DOI.
+
 ## Repeating the programs
 
 With Python 3.13, on macOS or Linux:
@@ -59,7 +67,7 @@ Both compare the output with the recorded one, and both must end with exit statu
 | `ASSURANCE.md` | What rests on what, the review record, and what is not checked |
 | `CLAIMS.json` | The claims, their scope and what is not claimed, in machine-readable form |
 | `PROVENANCE.md` | How the files were made, and the changes at publication |
-| `RESEARCH_GATES.json` | Comparison with earlier work, how far each source was read, and limitations (machine-readable) |
+| `RESEARCH_GATES.json` | Comparison with earlier work, how far the main sources were read, and limitations (machine-readable) |
 | `ENVIRONMENT.md`, `REPLAY_RECEIPT.md` | Environment, and runs before release |
 | `AI_INDEX.md` | Guide for machine readers |
 | `LICENSE`, `licences/FONTS.txt` | Licences |
@@ -74,5 +82,5 @@ licences (`licences/FONTS.txt`). Cited works keep their own rights.
 
 ## Citation
 
-Anonymous (2026). *Rotating convection in which the time-averaged heat flux does not converge.* Evidence Press, version 0.1.0-candidate (unrefereed). Zenodo. doi:[10.5281/zenodo.25748603](https://doi.org/10.5281/zenodo.25748603).
+Anonymous (2026). *Rotating convection in which the time-averaged heat flux does not converge.* Evidence Press, version 0.1.1-candidate (unrefereed). Zenodo. doi:[10.5281/zenodo.25756939](https://doi.org/10.5281/zenodo.25756939).
 Repository: https://github.com/ipitchford/rotating-convection-no-average-heat-flux. Page: https://evidencepress.org/releases/rotating-convection-no-average-heat-flux/.

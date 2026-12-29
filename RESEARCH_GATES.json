@@ -1,6 +1,7 @@
 {
  "schemaVersion": "1.0",
- "note": "Compiled at publication from Section 1.5 of the paper and the searches of December 2026. The comparison rests on searches of limited scope; it is not a proof of novelty. Limits: zbMATH and MathSciNet were not searched; most hits were judged by title or abstract. The thesis of Clune (1993) has not been read; it is credited through the survey of Krupa (1997). Clune and Knobloch (1993) and Busse and Heikes (1980) were consulted in abstract or metadata only. Küppers and Lortz (1969) and Takens (1994) are cited through later work. Other sources were read in the relevant parts.",
+ "note": "Compiled at publication from Section 1.5 of the paper and the searches of 29 December 2026. The comparison rests on searches of limited scope; it is not a proof of novelty. Limits: zbMATH and MathSciNet were not searched; most hits were judged by title or abstract. How to read the entries under searches: \"query\" is the string as it was sent, \"corpus\" the one service that received it, \"filter\" a restriction sent with it, \"timeUtc\" the start of the call, and \"returned\" what that search returned, as far as its output was kept. Each string was matched with a logged call that sent it. The entries are the queries that bear on the claim; look-ups of single papers and queries on side topics are left out. The field name sourcesReadInFull is fixed by the file format; the list includes some sources that were read only in part, and readWhat says how far each was read. The thesis of Clune (1993) has not been read; it is credited through the survey of Krupa (1997). Clune and Knobloch (1993) and Busse and Heikes (1980) were consulted in abstract or metadata only. Küppers and Lortz (1969) and Takens (1994) are cited through later work. The other papers compared in Section 1.5 were read in the relevant parts. Henry (1981) and Johansson (2017) are cited as standard references and were not read again for this comparison.",
+ "correctionOfPreviousVersion": "Version 0.1.0-candidate (doi:10.5281/zenodo.25748603) contains an incorrect search record. Its file RESEARCH_GATES.json lists ten phrases as search queries, dates them 29 December 2026 and names every service against each of them. None of the ten was sent to any service. They describe topics and were written when the file was compiled. The comparison with earlier work rested on other searches made on the same day. In this version the file lists as queries only strings that were matched with a logged call that sent them, each with its time, the one service that received it and what the search returned. The other statements about searches, reading and review were compared with the logs and the review reports. Four were changed. All searches for this paper were made on 29 December 2026, and lists of citing papers in Semantic Scholar were used as well. For the survey of Krupa the record now names only the parts whose reading is documented. Two standard references, Henry (1981) and Johansson (2017), were not read again for the comparison. The review made before the paper was written covered nearly hexagonal cells only; the description of the archive and CITATION.cff did not say so. The theorems, the proofs and the programs are unchanged. Every file in package/ is identical to version 0.1.0-candidate, and the text of the paper differs only in the version and the DOI.",
  "contributionMap": [
   {
    "claim": "For the rotating Boussinesq equations the long-time mean of the heat transport does not exist for an open set of initial states; the exact interval of limit points",
@@ -9,26 +10,90 @@
    "searches": [
     {
      "date": "2026-12-29",
-     "query": "time average heat transport does not converge convection",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:34",
+     "query": "title_and_abstract.search:\"time averages\" AND (\"do not converge\" OR \"not converge\" OR \"fail to converge\" OR \"does not exist\" OR \"nonconvergence\" OR divergent) AND (fluid OR \"Navier-Stokes\" OR convection OR turbulence OR PDE)",
+     "corpus": "OpenAlex",
+     "returned": "50 found, 30 titles shown: measurements and computations of flows; by title, none on whether the mean heat transport exists"
     },
     {
      "date": "2026-12-29",
-     "query": "Nusselt number long-time average existence",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:34",
+     "query": "title_and_abstract.search:(\"Nusselt number\" OR \"heat transport\") AND (\"time average\" OR \"long-time average\") AND (\"does not exist\" OR \"limit superior\" OR \"need not exist\" OR \"well-defined\" OR historic)",
+     "corpus": "OpenAlex",
+     "returned": "4 found: a bound on heat transport in stress-free convection (arXiv 2612.03184) and three that are unrelated by title"
     },
     {
      "date": "2026-12-29",
-     "query": "historic behavior rotating convection",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:34",
+     "query": "title_and_abstract.search:(\"historic behavior\" OR \"historic behaviour\") AND (fluid OR \"Navier-Stokes\" OR Euler OR PDE OR \"partial differential\" OR convection OR \"infinite-dimensional\" OR semiflow)",
+     "corpus": "OpenAlex",
+     "returned": "5 found: two on dynamical systems without a fluid, three unrelated"
     },
     {
      "date": "2026-12-29",
-     "query": "heteroclinic cycle Boussinesq time averages",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:34",
+     "query": "fulltext.search:\"historic behavior\" AND \"Navier-Stokes\"",
+     "corpus": "OpenAlex",
+     "returned": "3 found, all unrelated by title"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:34",
+     "query": "fulltext.search:\"Nusselt number\" AND \"heteroclinic cycle\" AND \"time average\" AND \"does not converge\"",
+     "corpus": "OpenAlex",
+     "returned": "nothing found"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:34",
+     "query": "historic behaviour non-convergence of time averages Navier-Stokes OR Euler OR Boussinesq open set of initial data heteroclinic cycle proof",
+     "corpus": "web search",
+     "returned": "9 results: time averages near heteroclinic networks and in other finite-dimensional systems, and papers on the Navier-Stokes and Euler equations; none states such a result for convection"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:34",
+     "query": "long-time average heat transport Rayleigh-Bénard Nusselt number limit may not exist limsup \"time average\" existence of limit statistical solutions convection rigorous",
+     "corpus": "web search",
+     "returned": "9 results: bounds on the heat transport that use an upper or a lower limit in place of a limit; none with a proof that the limit fails to exist"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:34",
+     "query": "Nusselt number time average",
+     "corpus": "GitHub repositories, issues and pull requests",
+     "returned": "nothing found"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "\"time averages\" AND convection AND heteroclinic",
+     "corpus": "DataCite",
+     "returned": "nothing found"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "\"Nusselt number\" AND \"time average\" AND theorem",
+     "corpus": "DataCite",
+     "returned": "nothing found"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "Nusselt number time average limit",
+     "corpus": "arXiv listing search",
+     "returned": "3 found: arXiv 2612.03184 (a bound), 2407.17822 (flow control) and 1804.02310 (computations)"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "Birkhoff averages Navier-Stokes",
+     "corpus": "arXiv listing search",
+     "returned": "1 found: ergodic theory for compressible flows (arXiv 2006.02278)"
     }
    ],
-   "closestPriorWork": "Doering and Constantin (2001) allow for the case that the limit does not exist and use an upper limit. Krupa (1997) describes the cycle in rotating convection and, separately, the failure of averages along such cycles, and does not combine them. No earlier proof was found.",
+   "closestPriorWork": "Doering and Constantin (2001) allow for the case that the limit does not exist and use an upper limit. Krupa (1997) describes the cycle in rotating convection and, separately, the failure of averages along such cycles, and does not combine them. Judged by title and abstract, none of the searches listed here returned an earlier proof.",
    "verdict": "new-in-bounded-search"
   },
   {
@@ -38,16 +103,34 @@
    "searches": [
     {
      "date": "2026-12-29",
-     "query": "detuned hexagonal lattice heteroclinic cycle convection",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:17",
+     "query": "\"Küppers-Lortz\" hexagonal lattice \"phase\" detuning convection stable heteroclinic cycles non-Boussinesq oblique lattice rotation angle attracting",
+     "corpus": "web search",
+     "returned": "titles only: oscillating hexagons and planforms in rotating convection, convection with surface tension and rotation, a textbook; none on the heat current of rolls with unequal wavelengths"
     },
     {
      "date": "2026-12-29",
-     "query": "anisotropy Küppers-Lortz heat transport rolls",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:18",
+     "query": "\"heat transport\" \"Busse-Heikes\" anisotropic Kuppers Lortz \"Nusselt\" rotating oblique symmetry breaking Küppers-Lortz rolls different wavenumbers rhombic lattice",
+     "corpus": "web search",
+     "returned": "titles only: heat transfer in a rotating conducting fluid, a book on convection in rotating fluids, planetary dynamos, general articles; none on time averages"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:18",
+     "query": "\"rotating convection\" anisotropic \"heteroclinic\" Busse-Heikes symmetry breaking domains inequivalent rolls persistence oblique angles switching",
+     "corpus": "web search",
+     "returned": "titles only, among them Rotating convection in an anisotropic system (Phys. Rev. E 65, 2002); its abstract says that anisotropy can stabilise rolls, and does not mention time averages or the heat current"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:34",
+     "query": "title_and_abstract.search:(\"Kuppers-Lortz\" OR \"Küppers-Lortz\" OR \"Busse-Heikes\") AND (heat OR Nusselt OR average OR theorem OR rigorous OR \"no-slip\" OR rigid)",
+     "corpus": "OpenAlex",
+     "returned": "19 found: the instability with other boundaries, fluids and Prandtl numbers, and Pattern dynamics and heat transport in rotating Rayleigh-Benard convection (1992); by title, none on the existence of averages"
     }
    ],
-   "closestPriorWork": "Chossat, Krupa, Melbourne and Scheel (1999) state that the cycle persists under perturbations that preserve the lattice. No use for the heat current was found.",
+   "closestPriorWork": "Chossat, Krupa, Melbourne and Scheel (1999) state that the cycle persists under perturbations that preserve the lattice. Judged by title and abstract, none of the searches listed here returned a use for the heat current.",
    "verdict": "new-in-bounded-search"
   },
   {
@@ -57,13 +140,38 @@
    "searches": [
     {
      "date": "2026-12-29",
-     "query": "robust heteroclinic cycle rotating convection proof rigid plates",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:34",
+     "query": "title_and_abstract.search:heteroclinic AND (convection OR \"Navier-Stokes\" OR Boussinesq) AND (rigorous OR theorem OR prove OR proof OR \"center manifold\")",
+     "corpus": "OpenAlex",
+     "returned": "43 found: mode interactions, domain walls and robust cycles, among them the survey of Krupa; by title, no proof of an attracting cycle in the equations of rotating convection between rigid plates"
     },
     {
      "date": "2026-12-29",
-     "query": "Küppers-Lortz instability rigorous",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:36",
+     "query": "robust heteroclinic cycles partial differential equation asymptotically stable time averages do not converge \"infinite-dimensional\" center manifold historic behavior hydrodynamic Bénard Taylor-Couette",
+     "corpus": "web search",
+     "returned": "9 results: robust cycles and averages in ordinary differential equations, the survey of Krupa among them; none for the full equations of convection"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "\"rotating convection\" AND heteroclinic",
+     "corpus": "DataCite",
+     "returned": "1 found: a simple model of rotating convection (arXiv 2102.06549)"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "heteroclinic Boussinesq convection",
+     "corpus": "arXiv listing search",
+     "returned": "3 found: inclined convection (2612.24032), convection in a vertical channel (2403.18563) and the stability of a heteroclinic network from Boussinesq convection (1712.04270)"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "rotating convection heteroclinic",
+     "corpus": "arXiv listing search",
+     "returned": "4 found: arXiv 2102.06549, 1905.01746, 0906.5380 and chao-dyn/9605016; judged by title"
     }
    ],
    "closestPriorWork": "Goldstein, Knobloch and Silber (1992): amplitude equations, connections, coefficients for stress-free plates. Clune (1993, not read): coefficients for rigid plates, according to Krupa. Chossat and others (1999): the attracting cycle for stress-free plates as a starting point.",
@@ -76,8 +184,31 @@
    "searches": [
     {
      "date": "2026-12-29",
-     "query": "Küppers-Lortz instability heteroclinic cycle",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:34",
+     "query": "title_and_abstract.search:(\"Kuppers-Lortz\" OR \"Küppers-Lortz\" OR \"Busse-Heikes\") AND (heat OR Nusselt OR average OR theorem OR rigorous OR \"no-slip\" OR rigid)",
+     "corpus": "OpenAlex",
+     "returned": "19 found: the instability with other boundaries, fluids and Prandtl numbers, and Pattern dynamics and heat transport in rotating Rayleigh-Benard convection (1992); by title, none on the existence of averages"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "\"rotating convection\" AND heteroclinic",
+     "corpus": "DataCite",
+     "returned": "1 found: a simple model of rotating convection (arXiv 2102.06549)"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "rotating convection heteroclinic",
+     "corpus": "arXiv listing search",
+     "returned": "4 found: arXiv 2102.06549, 1905.01746, 0906.5380 and chao-dyn/9605016; judged by title"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "Busse-Heikes",
+     "corpus": "arXiv listing search",
+     "returned": "3 found, on the model of Busse and Heikes: arXiv 0804.4251, nlin/0001049 and cond-mat/9711217"
     }
    ],
    "closestPriorWork": "Küppers and Lortz (1969); Busse and Heikes (1980); Goldstein, Knobloch and Silber (1992); Clune (1993). Not new.",
@@ -90,8 +221,31 @@
    "searches": [
     {
      "date": "2026-12-29",
-     "query": "time averages heteroclinic attractors",
-     "corpus": "arXiv listings and searches, OpenAlex (titles, abstracts and indexed text of papers; papers citing the main sources), DataCite, GitHub repositories, issues and pull requests, and web searches; December 2026, last searches 29 December 2026"
+     "timeUtc": "07:34",
+     "query": "title_and_abstract.search:\"heteroclinic\" AND (\"time averages\" OR \"Birkhoff averages\" OR \"ergodic averages\")",
+     "corpus": "OpenAlex",
+     "returned": "25 found, among them Gaunersdorfer (1992), Takens (1994) and Labouriau and Rodrigues (2017); by title, none on the heat transport of a fluid"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "\"historic behavior\"",
+     "corpus": "DataCite",
+     "returned": "18 found: papers on dynamical systems; by title, none on convection"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:38",
+     "query": "\"historic behaviour\"",
+     "corpus": "DataCite",
+     "returned": "12 found: papers on dynamical systems; by title, none on convection"
+    },
+    {
+     "date": "2026-12-29",
+     "timeUtc": "07:40",
+     "query": "\"time averages\" heteroclinic",
+     "corpus": "arXiv listing search",
+     "returned": "7 found: papers on dynamical systems and replicator equations; by title, none on convection"
     }
    ],
    "closestPriorWork": "Gaunersdorfer (1992); Gaunersdorfer and Hofbauer (1995); Takens (1994); Labouriau and Rodrigues (2017). For geometric Lorenz flows, Kiriki, Li and Soma. Not new.",
@@ -102,7 +256,7 @@
   {
    "citation": "M. Krupa, Robust heteroclinic cycles, J. Nonlinear Sci. 7 (1997)",
    "usedFor": "credit for the cycle and for the thesis of Clune; averages along cycles",
-   "readWhat": "Sections 2, 7 and 10",
+   "readWhat": "Section 10, and the parts of Section 7 on averages along cycles",
    "date": "2026-12-29",
    "evidenceLocator": "https://doi.org/10.1007/BF02677976"
   },
@@ -146,7 +300,7 @@
   {
    "limitation": "Stability is stability within one periodic cell.",
    "closingQuestion": "Does the switching survive in a cell that is many wavelengths long?",
-   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "triedOrSearched": "No result in this release; see Section 1.4 of the paper.",
    "estimatedCost": "new research",
    "cheap": false,
    "decision": "OPEN",
@@ -156,7 +310,7 @@
   {
    "limitation": "Side walls and noise are not covered.",
    "closingQuestion": "Do they bound the duration of the visits and so restore the average?",
-   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "triedOrSearched": "No result in this release; see Section 1.4 of the paper.",
    "estimatedCost": "new research",
    "cheap": false,
    "decision": "OPEN",
@@ -166,7 +320,7 @@
   {
    "limitation": "The regime is extremely close to onset and the cell is tuned to the excess.",
    "closingQuestion": "Is there a fixed cell and a moderate Rayleigh number with the same behaviour?",
-   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "triedOrSearched": "No result in this release; see Section 1.4 of the paper.",
    "estimatedCost": "new research",
    "cheap": false,
    "decision": "OPEN",
@@ -176,7 +330,7 @@
   {
    "limitation": "The thesis of Clune (1993) has not been read.",
    "closingQuestion": "Does it already treat the heat transport of the switching state?",
-   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "triedOrSearched": "Searches on the web and in OpenAlex for a copy, 29 December 2026.",
    "estimatedCost": "new research",
    "cheap": false,
    "decision": "OPEN",
@@ -186,7 +340,7 @@
   {
    "limitation": "Both sets of programs use the same library for ball arithmetic.",
    "closingQuestion": "Do the inequalities hold when recomputed with another library?",
-   "triedOrSearched": "Section 1.4 of the paper; the searches listed above",
+   "triedOrSearched": "Not tried; both sets of programs use Arb/FLINT.",
    "estimatedCost": "new research",
    "cheap": false,
    "decision": "OPEN",

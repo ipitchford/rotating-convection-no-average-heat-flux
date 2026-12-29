@@ -1,8 +1,8 @@
 {
  "schemaVersion": "1.0",
  "release": "rotating-convection-no-average-heat-flux",
- "version": "0.1.0-candidate",
- "doi": "10.5281/zenodo.25748603",
+ "version": "0.1.1-candidate",
+ "doi": "10.5281/zenodo.25756939",
  "conceptDoi": "10.5281/zenodo.25748602",
  "authors": [
   "Anonymous"

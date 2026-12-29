@@ -19,7 +19,7 @@ Assurance: AI-assisted; computer-assisted proof (interval arithmetic by two sepa
 
 Reading record: Clune's thesis (1993) has not been read; it is credited through Krupa's survey (1997). Clune and Knobloch (1993) was read in abstract only.
 
-Version 0.1.0-candidate, doi:[10.5281/zenodo.25748603](https://doi.org/10.5281/zenodo.25748603) (all versions: doi:[10.5281/zenodo.25748602](https://doi.org/10.5281/zenodo.25748602)); repository
+Version 0.1.1-candidate (corrects the search record of 0.1.0-candidate; theorems, proofs and programs unchanged), doi:[10.5281/zenodo.25756939](https://doi.org/10.5281/zenodo.25756939) (all versions: doi:[10.5281/zenodo.25748602](https://doi.org/10.5281/zenodo.25748602)); repository
 https://github.com/ipitchford/rotating-convection-no-average-heat-flux; author: Anonymous (Evidence Press).
 
 Start with [README.md](README.md), then [ASSURANCE.md](ASSURANCE.md) and [CLAIMS.json](CLAIMS.json).
